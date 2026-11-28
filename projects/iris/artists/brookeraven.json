@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/brookeraven",
  "pieces": [
   {
+   "id": "speed-date",
+   "slug": "speed-date",
+   "title": "Speed Date",
+   "artistId": "brookeraven",
+   "artistName": "Brooke Elizabeth Raven",
+   "medium": "Graphite on paper",
+   "createdAt": "2026-11-28T20:01:07.441825+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/eec3b877-7f76-4a5a-8f7a-b7994cf6fd00/public",
+   "year": 2026,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=speed-date",
+   "artistUrl": "https://iris.ooo/artists/brookeraven"
+  },
+  {
    "id": "alternate",
    "slug": "alternate",
    "title": "Alternate",
@@ -111,22 +127,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=new-toy",
-   "artistUrl": "https://iris.ooo/artists/brookeraven"
-  },
-  {
-   "id": "fine-motor-skills",
-   "slug": "fine-motor-skills",
-   "title": "Fine Motor Skills",
-   "artistId": "brookeraven",
-   "artistName": "Brooke Elizabeth Raven",
-   "medium": "oil on linen",
-   "createdAt": "2026-10-19T21:34:08.862430+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/686a02e3-5142-4897-ee25-e0cfa0993d00/public",
-   "year": 2026,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=fine-motor-skills",
    "artistUrl": "https://iris.ooo/artists/brookeraven"
   },
   {
