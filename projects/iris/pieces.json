@@ -18,6 +18,22 @@
    "artistUrl": "https://iris.ooo/artists/sophia-menoche"
   },
   {
+   "id": "your-house-in-whittier-1",
+   "slug": "your-house-in-whittier-1",
+   "title": "your house in whittier",
+   "artistId": "caroline-grace-stephen",
+   "artistName": "Caroline Grace Stephen",
+   "medium": "Archival Inkjet Print",
+   "createdAt": "2026-11-23T03:32:58.709882+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8a761e82-7af4-44eb-7a85-6d0b171ef700/public",
+   "year": 2026,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=your-house-in-whittier-1",
+   "artistUrl": "https://iris.ooo/artists/caroline-grace-stephen"
+  },
+  {
    "id": "fight-cloud",
    "slug": "fight-cloud",
    "title": "fight cloud",
@@ -319,6 +335,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=houndstooth-in-the-pavement",
+   "artistUrl": "https://iris.ooo/artists/ella-shubert"
+  },
+  {
+   "id": "peggy",
+   "slug": "peggy",
+   "title": "Peggy",
+   "artistId": "ella-shubert",
+   "artistName": "Ella Frances Shubert",
+   "medium": "bra straps",
+   "createdAt": "2026-11-12T22:24:14.923495+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6fe41810-68c9-4c7c-8a0c-66e8862ea000/public",
+   "year": 2026,
+   "price": 480,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=peggy",
    "artistUrl": "https://iris.ooo/artists/ella-shubert"
   },
   {
@@ -1314,6 +1346,22 @@
    "artistUrl": "https://iris.ooo/artists/nick-sardo"
   },
   {
+   "id": "internal-external",
+   "slug": "internal-external",
+   "title": "Internal External",
+   "artistId": "nick-sardo",
+   "artistName": "Nick Sardo",
+   "medium": "oil on wall mounted plywood pedestal",
+   "createdAt": "2026-09-14T17:29:28.279996+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a829a780-fa48-437e-2fb7-ea2c24717500/public",
+   "year": 2025,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=internal-external",
+   "artistUrl": "https://iris.ooo/artists/nick-sardo"
+  },
+  {
    "id": "what-do-you-get-when-a-grasshopper-touches-the-sky-in-d-major",
    "slug": "what-do-you-get-when-a-grasshopper-touches-the-sky-in-d-major",
    "title": "What do you get when a grasshopper touches the sky? In D major",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=old-barn-market-1",
    "artistUrl": "https://iris.ooo/artists/mia-hause"
-  },
-  {
-   "id": "collection-i",
-   "slug": "collection-i",
-   "title": "Collection I",
-   "artistId": "mia-hause",
-   "artistName": "Mia Hause",
-   "medium": "oil on canvas",
-   "createdAt": "2026-07-17T16:59:52.178557+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/629c574c-ad96-4064-5715-275f10e0df00/public",
-   "year": 2022,
-   "price": 150,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=collection-i",
-   "artistUrl": "https://iris.ooo/artists/mia-hause"
-  },
-  {
-   "id": "field-trip-to-the-field-museum",
-   "slug": "field-trip-to-the-field-museum",
-   "title": "Field Trip to the Field Museum",
-   "artistId": "lauren-johnston",
-   "artistName": "Lauren Johnston",
-   "medium": "oil on canvas",
-   "createdAt": "2026-07-13T01:20:02.678762+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c978025a-6fcd-4746-1c37-fb759df63f00/public",
-   "year": 2026,
-   "price": 2500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=field-trip-to-the-field-museum",
-   "artistUrl": "https://iris.ooo/artists/lauren-johnston"
-  },
-  {
-   "id": "practice260330-k-in-those-clothes",
-   "slug": "practice260330-k-in-those-clothes",
-   "title": "Practice260330, K in those clothes",
-   "artistId": "hanfang-xue",
-   "artistName": "Hanfang Xue",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-07-11T00:43:09.438979+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ff4fa5ad-a3b6-4c87-9f21-1231691a8d00/public",
-   "year": 2026,
-   "price": 88,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=practice260330-k-in-those-clothes",
-   "artistUrl": "https://iris.ooo/artists/hanfang-xue"
   }
  ]
 }
