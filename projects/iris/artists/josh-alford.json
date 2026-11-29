@@ -1,0 +1,69 @@
+{
+ "source": "https://iris.ooo/artists/josh-alford",
+ "pieces": [
+  {
+   "id": "rubrik",
+   "slug": "rubrik",
+   "title": "Rubrik",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Oil pastel and collage in paper",
+   "createdAt": "2026-11-22T17:31:51.889967+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0d391300-99a7-4d28-fbf4-1d78b9ab1800/public",
+   "year": 2025,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=rubrik",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  },
+  {
+   "id": "bunker",
+   "slug": "bunker",
+   "title": "Bunker",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Oil pastel and pen on paper in artists' frame",
+   "createdAt": "2026-11-15T17:37:12.736348+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ed3042ab-0187-44bb-ff73-ab67e0005000/public",
+   "year": 2024,
+   "price": 750,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bunker",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  },
+  {
+   "id": "target-array",
+   "slug": "target-array",
+   "title": "Target Array",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Colored pencil on paper in artists' frame",
+   "createdAt": "2026-11-15T15:45:32.349499+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/af11b5be-aef7-444d-1a63-e647c05e2400/public",
+   "year": 2025,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=target-array",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  },
+  {
+   "id": "oxen",
+   "slug": "oxen",
+   "title": "Oxen",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Oil pastel on paper in artists' frame",
+   "createdAt": "2026-11-15T15:11:03.198193+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/193b47c5-950a-4690-33cf-85fd09561a00/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=oxen",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  }
+ ]
+}

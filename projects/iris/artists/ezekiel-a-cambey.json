@@ -61,7 +61,7 @@
    "year": 2025,
    "price": 300,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=zombie",
    "artistUrl": "https://iris.ooo/artists/ezekiel-a-cambey"
   },

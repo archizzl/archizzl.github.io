@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/amira-priest",
  "pieces": [
   {
+   "id": "two-figures-embracing-1",
+   "slug": "two-figures-embracing-1",
+   "title": "two figures embracing",
+   "artistId": "amira-priest",
+   "artistName": "Amira Priest",
+   "medium": "oil on canvas",
+   "createdAt": "2026-11-28T21:24:33.414408+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2ae80541-8800-4477-7e95-f44209cef400/public",
+   "year": 2026,
+   "price": 535,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=two-figures-embracing-1",
+   "artistUrl": "https://iris.ooo/artists/amira-priest"
+  },
+  {
    "id": "figure-back",
    "slug": "figure-back",
    "title": "figure (back)",

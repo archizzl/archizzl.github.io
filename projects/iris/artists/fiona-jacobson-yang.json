@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/fiona-jacobson-yang",
+ "pieces": [
+  {
+   "id": "recital-1",
+   "slug": "recital-1",
+   "title": "Recital",
+   "artistId": "fiona-jacobson-yang",
+   "artistName": "Fiona Jacobson-Yang",
+   "medium": "plastic sleeve, ribbon, ink jet prints",
+   "createdAt": "2026-08-09T20:32:06.177125+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a89dd298-7f12-4980-12eb-25a0788d2c00/public",
+   "year": 2026,
+   "price": 60,
+   "offersOnly": false,
+   "isSold": true,
+   "url": "https://iris.ooo/artwork?id=recital-1",
+   "artistUrl": "https://iris.ooo/artists/fiona-jacobson-yang"
+  },
+  {
+   "id": "glamour-girl-chic-cutie",
+   "slug": "glamour-girl-chic-cutie",
+   "title": "Glamour Girl Chic Cutie",
+   "artistId": "fiona-jacobson-yang",
+   "artistName": "Fiona Jacobson-Yang",
+   "medium": "gift bag, ribbon, hair clip, wire headphones, toy horse",
+   "createdAt": "2026-08-09T20:25:52.298364+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/99cf2e15-ada3-49ec-858c-38e2dc978c00/public",
+   "year": 2026,
+   "price": 125,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=glamour-girl-chic-cutie",
+   "artistUrl": "https://iris.ooo/artists/fiona-jacobson-yang"
+  },
+  {
+   "id": "im-thinking-of-you-every-second-1",
+   "slug": "im-thinking-of-you-every-second-1",
+   "title": "I'm thinking of you every second",
+   "artistId": "fiona-jacobson-yang",
+   "artistName": "Fiona Jacobson-Yang",
+   "medium": "found board, plastic bag, ink jet print, plastic stars, sticker, Pikachu toy",
+   "createdAt": "2026-08-09T20:12:22.689719+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f62ede21-40af-4e03-c6eb-fc5f24b56900/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=im-thinking-of-you-every-second-1",
+   "artistUrl": "https://iris.ooo/artists/fiona-jacobson-yang"
+  }
+ ]
+}

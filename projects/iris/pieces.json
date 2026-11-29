@@ -178,6 +178,22 @@
    "artistUrl": "https://iris.ooo/artists/dante-slomp"
   },
   {
+   "id": "oxen",
+   "slug": "oxen",
+   "title": "Oxen",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Oil pastel on paper in artists' frame",
+   "createdAt": "2026-11-15T15:11:03.198193+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/193b47c5-950a-4690-33cf-85fd09561a00/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=oxen",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  },
+  {
    "id": "blue-teeth",
    "slug": "blue-teeth",
    "title": "Blue Teeth",
@@ -1474,6 +1490,22 @@
    "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
   },
   {
+   "id": "strike-3",
+   "slug": "strike-3",
+   "title": "Strike 3",
+   "artistId": "alyson-petruncio",
+   "artistName": "Alyson Petruncio",
+   "medium": "colored pencil on paper",
+   "createdAt": "2026-08-28T20:47:24.443308+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/34c812f5-42c4-4260-767d-828870116800/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=strike-3",
+   "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
+  },
+  {
    "id": "flies-by",
    "slug": "flies-by",
    "title": "flies by",
@@ -1632,6 +1664,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=sitting-in-wait",
    "artistUrl": "https://iris.ooo/artists/nico-lown-heitz"
+  },
+  {
+   "id": "glamour-girl-chic-cutie",
+   "slug": "glamour-girl-chic-cutie",
+   "title": "Glamour Girl Chic Cutie",
+   "artistId": "fiona-jacobson-yang",
+   "artistName": "Fiona Jacobson-Yang",
+   "medium": "gift bag, ribbon, hair clip, wire headphones, toy horse",
+   "createdAt": "2026-08-09T20:25:52.298364+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/99cf2e15-ada3-49ec-858c-38e2dc978c00/public",
+   "year": 2026,
+   "price": 125,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=glamour-girl-chic-cutie",
+   "artistUrl": "https://iris.ooo/artists/fiona-jacobson-yang"
   },
   {
    "id": "irving",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=practice260330-k-in-those-clothes",
    "artistUrl": "https://iris.ooo/artists/hanfang-xue"
-  },
-  {
-   "id": "on-the-run-1",
-   "slug": "on-the-run-1",
-   "title": "on the run",
-   "artistId": "madeline-penzel",
-   "artistName": "Madeline Penzel",
-   "medium": "hand dyed and woven yarn with embellishments",
-   "createdAt": "2026-07-10T22:20:37.877070+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f29ae580-9f95-4f9f-f1fb-d6d16b662a00/public",
-   "year": 2026,
-   "price": 325,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=on-the-run-1",
-   "artistUrl": "https://iris.ooo/artists/madeline-penzel"
-  },
-  {
-   "id": "convection-cells-1",
-   "slug": "convection-cells-1",
-   "title": "Convection Cells",
-   "artistId": "organicsnakeoil",
-   "artistName": "organicsnakeoil",
-   "medium": "Acrylic on wood",
-   "createdAt": "2026-07-10T21:34:56.481482+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/40dddc52-3286-432e-46c3-8a956c02f500/public",
-   "year": 2025,
-   "price": 150,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=convection-cells-1",
-   "artistUrl": "https://iris.ooo/artists/organicsnakeoil"
-  },
-  {
-   "id": "customs-of-collection",
-   "slug": "customs-of-collection",
-   "title": "Customs of Collection",
-   "artistId": "lola-reed",
-   "artistName": "Lola Reed",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-07-07T17:08:36.366452+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9a373046-2a69-4d67-b622-6c057d424f00/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=customs-of-collection",
-   "artistUrl": "https://iris.ooo/artists/lola-reed"
   }
  ]
 }
