@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/lenora-pousland",
  "pieces": [
   {
+   "id": "pedestrian",
+   "slug": "pedestrian",
+   "title": "pedestrian",
+   "artistId": "lenora-pousland",
+   "artistName": "Lenora Pousland",
+   "medium": "oil, acrylic, and spray paint on canvas",
+   "createdAt": "2026-11-30T01:14:56.886384+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/72c35451-ae0d-45a9-9cd1-0e64c1b5bf00/public",
+   "year": 2026,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pedestrian",
+   "artistUrl": "https://iris.ooo/artists/lenora-pousland"
+  },
+  {
    "id": "the-tutorial",
    "slug": "the-tutorial",
    "title": "the tutorial",
