@@ -66,6 +66,22 @@
    "artistUrl": "https://iris.ooo/artists/bri-cene"
   },
   {
+   "id": "happy-to-be-here",
+   "slug": "happy-to-be-here",
+   "title": "happy to be here",
+   "artistId": "kate-sherman",
+   "artistName": "Kate Sherman",
+   "medium": "oil and cold wax on etched metal with fasteners over canvas support",
+   "createdAt": "2026-11-22T20:02:00.275467+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0f1e3f9e-041c-4afb-50a0-3cb1698fbe00/public",
+   "year": 2024,
+   "price": 1200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=happy-to-be-here",
+   "artistUrl": "https://iris.ooo/artists/kate-sherman"
+  },
+  {
    "id": "the-tutorial",
    "slug": "the-tutorial",
    "title": "the tutorial",
@@ -95,6 +111,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=mantra-3",
+   "artistUrl": "https://iris.ooo/artists/jennaferayo"
+  },
+  {
+   "id": "mantra-2",
+   "slug": "mantra-2",
+   "title": "Mantra (2)",
+   "artistId": "jennaferayo",
+   "artistName": "Jenna Ferayo",
+   "medium": "Lenticular Print",
+   "createdAt": "2026-11-19T22:15:30.034293+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d5e400b1-9c02-41d9-eb00-ded63e6d0d00/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=mantra-2",
    "artistUrl": "https://iris.ooo/artists/jennaferayo"
   },
   {
@@ -592,6 +624,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=soil-from-the-winter-ad-1221",
    "artistUrl": "https://iris.ooo/artists/emptysource"
+  },
+  {
+   "id": "vestigial",
+   "slug": "vestigial",
+   "title": "vestigial",
+   "artistId": "walker-smith",
+   "artistName": "walker smith",
+   "medium": "oil and molding paste on sculpted board",
+   "createdAt": "2026-11-04T21:19:58.707407+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ab0279a2-5849-4e7f-2563-338650f27d00/public",
+   "year": 2025,
+   "price": 475,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=vestigial",
+   "artistUrl": "https://iris.ooo/artists/walker-smith"
   },
   {
    "id": "the-station-1",
@@ -1538,6 +1586,22 @@
    "artistUrl": "https://iris.ooo/artists/pippi-nola"
   },
   {
+   "id": "lump-hypertrophy",
+   "slug": "lump-hypertrophy",
+   "title": "Lump / Hypertrophy",
+   "artistId": "isabella-covert",
+   "artistName": "Isabella Covert",
+   "medium": "Nylon, latex",
+   "createdAt": "2026-08-31T14:23:46.390198+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/76238e4d-6cba-46cf-ad1d-148f30420d00/public",
+   "year": 2026,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lump-hypertrophy",
+   "artistUrl": "https://iris.ooo/artists/isabella-covert"
+  },
+  {
    "id": "light-spilling-through-bone",
    "slug": "light-spilling-through-bone",
    "title": "light spilling through bone",
@@ -1856,70 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=euie",
    "artistUrl": "https://iris.ooo/artists/elianna-kalman"
-  },
-  {
-   "id": "doginwindow",
-   "slug": "doginwindow",
-   "title": "DogInWindow",
-   "artistId": "pasha-smelyantsev",
-   "artistName": "Pasha Smelyantsev",
-   "medium": "acrylic on panel",
-   "createdAt": "2026-07-29T05:41:37.481987+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ec618273-64ea-4522-36b4-3ca19ba87b00/public",
-   "year": 2026,
-   "price": 1600,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=doginwindow",
-   "artistUrl": "https://iris.ooo/artists/pasha-smelyantsev"
-  },
-  {
-   "id": "biped",
-   "slug": "biped",
-   "title": "biped",
-   "artistId": "sofia-belen-criswell",
-   "artistName": "Sofia Belen Criswell",
-   "medium": "acrylic on wood",
-   "createdAt": "2026-07-28T00:50:02.496464+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/02e251a1-83fa-45b2-69d2-862549798600/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=biped",
-   "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
-  },
-  {
-   "id": "best-in-class",
-   "slug": "best-in-class",
-   "title": "Best in class",
-   "artistId": "sofia-belen-criswell",
-   "artistName": "Sofia Belen Criswell",
-   "medium": "acrylic on wood",
-   "createdAt": "2026-07-28T00:37:11.271682+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/7f635484-e2b4-4e56-7dee-d86970035200/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=best-in-class",
-   "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
-  },
-  {
-   "id": "fox-his-friends",
-   "slug": "fox-his-friends",
-   "title": "fox & his friends",
-   "artistId": "alex-wettrich",
-   "artistName": "Alex Wettrich",
-   "medium": "Oil and acrylic on canvas",
-   "createdAt": "2026-07-23T06:22:22.572874+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/902f3ce2-46b7-4be6-7d99-0f3050dbcf00/public",
-   "year": 2026,
-   "price": 75,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=fox-his-friends",
-   "artistUrl": "https://iris.ooo/artists/alex-wettrich"
   }
  ]
 }

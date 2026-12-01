@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/kate-sherman",
+ "pieces": [
+  {
+   "id": "happy-to-be-here",
+   "slug": "happy-to-be-here",
+   "title": "happy to be here",
+   "artistId": "kate-sherman",
+   "artistName": "Kate Sherman",
+   "medium": "oil and cold wax on etched metal with fasteners over canvas support",
+   "createdAt": "2026-11-22T20:02:00.275467+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0f1e3f9e-041c-4afb-50a0-3cb1698fbe00/public",
+   "year": 2024,
+   "price": 1200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=happy-to-be-here",
+   "artistUrl": "https://iris.ooo/artists/kate-sherman"
+  },
+  {
+   "id": "battery",
+   "slug": "battery",
+   "title": "Battery",
+   "artistId": "kate-sherman",
+   "artistName": "Kate Sherman",
+   "medium": "oil on etched metal with fasteners and grommets",
+   "createdAt": "2026-11-22T19:57:51.765791+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/dc05937d-a6d1-461c-770e-e0391159b100/public",
+   "year": 2025,
+   "price": 3000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=battery",
+   "artistUrl": "https://iris.ooo/artists/kate-sherman"
+  }
+ ]
+}
