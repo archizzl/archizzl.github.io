@@ -34,6 +34,22 @@
    "artistUrl": "https://iris.ooo/artists/sophia-menoche"
   },
   {
+   "id": "the-highest-male-standard",
+   "slug": "the-highest-male-standard",
+   "title": "The Highest Male Standard",
+   "artistId": "polly-torian",
+   "artistName": "Polly Torian",
+   "medium": "Bunting, image transfer paper, fence post",
+   "createdAt": "2026-11-23T20:18:21.701564+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/217a5fb8-01b4-4407-c9e1-70dfcfae1d00/public",
+   "year": 2026,
+   "price": 1000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-highest-male-standard",
+   "artistUrl": "https://iris.ooo/artists/polly-torian"
+  },
+  {
    "id": "your-house-in-whittier-1",
    "slug": "your-house-in-whittier-1",
    "title": "your house in whittier",
@@ -59,11 +75,27 @@
    "createdAt": "2026-11-23T00:52:45.681033+00:00",
    "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ebdeb3ac-7263-4544-c581-3896a2b36100/public",
    "year": 2026,
-   "price": 700,
+   "price": 650,
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=fight-cloud",
    "artistUrl": "https://iris.ooo/artists/bri-cene"
+  },
+  {
+   "id": "hotdogs",
+   "slug": "hotdogs",
+   "title": "Hotdogs",
+   "artistId": "ellie-works",
+   "artistName": "Ellie Works",
+   "medium": "Oils on canvas",
+   "createdAt": "2026-11-22T20:09:48.563608+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3de18e03-af37-464d-6922-7040daa39f00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=hotdogs",
+   "artistUrl": "https://iris.ooo/artists/ellie-works"
   },
   {
    "id": "happy-to-be-here",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=battle-of-los-angeles",
    "artistUrl": "https://iris.ooo/artists/hugo-zelada-romero"
-  },
-  {
-   "id": "hiding-the-stolen-horse",
-   "slug": "hiding-the-stolen-horse",
-   "title": "Hiding The Stolen Horse",
-   "artistId": "hunter-bailey",
-   "artistName": "Hunter Bailey",
-   "medium": "oil on canvas",
-   "createdAt": "2026-08-02T21:56:31.509097+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6824b7c0-8c6d-460f-27a0-71d822ad4800/public",
-   "year": 2026,
-   "price": 4320,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=hiding-the-stolen-horse",
-   "artistUrl": "https://iris.ooo/artists/hunter-bailey"
-  },
-  {
-   "id": "euie",
-   "slug": "euie",
-   "title": "Euie",
-   "artistId": "elianna-kalman",
-   "artistName": "Elianna Kalman",
-   "medium": "Oil On Canvas",
-   "createdAt": "2026-07-30T20:16:18.326681+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c12623d8-d9c2-4ef8-abd7-0667e4025a00/public",
-   "year": 2026,
-   "price": 1000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=euie",
-   "artistUrl": "https://iris.ooo/artists/elianna-kalman"
   }
  ]
 }

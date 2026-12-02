@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/polly-torian",
+ "pieces": [
+  {
+   "id": "the-highest-male-standard",
+   "slug": "the-highest-male-standard",
+   "title": "The Highest Male Standard",
+   "artistId": "polly-torian",
+   "artistName": "Polly Torian",
+   "medium": "Bunting, image transfer paper, fence post",
+   "createdAt": "2026-11-23T20:18:21.701564+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/217a5fb8-01b4-4407-c9e1-70dfcfae1d00/public",
+   "year": 2026,
+   "price": 1000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-highest-male-standard",
+   "artistUrl": "https://iris.ooo/artists/polly-torian"
+  }
+ ]
+}
