@@ -61,7 +61,7 @@
    "year": 2025,
    "price": 120,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=xenomorphgirl",
    "artistUrl": "https://iris.ooo/artists/elliott-moore"
   },
@@ -91,7 +91,7 @@
    "createdAt": "2026-04-30T00:42:03.276955+00:00",
    "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8a5df303-acd0-448c-1efd-2b47d1f8a100/public",
    "year": 2026,
-   "price": 1500,
+   "price": 1000,
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=faerie",

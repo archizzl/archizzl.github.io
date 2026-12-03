@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/sam-anglum-1",
+ "pieces": [
+  {
+   "id": "inside-looking-in",
+   "slug": "inside-looking-in",
+   "title": "Inside looking in",
+   "artistId": "sam-anglum-1",
+   "artistName": "Sam Anglum",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-10-27T23:59:41.894649+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/51c5f5cf-1c3d-473d-cb6d-05f2c68a6200/public",
+   "year": 2026,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=inside-looking-in",
+   "artistUrl": "https://iris.ooo/artists/sam-anglum-1"
+  },
+  {
+   "id": "burning-out",
+   "slug": "burning-out",
+   "title": "Burning out",
+   "artistId": "sam-anglum-1",
+   "artistName": "Sam Anglum",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-10-27T23:57:28.533056+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/495d58e4-8faa-4bf2-bdfc-8641f7190900/public",
+   "year": 2026,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=burning-out",
+   "artistUrl": "https://iris.ooo/artists/sam-anglum-1"
+  },
+  {
+   "id": "god",
+   "slug": "god",
+   "title": "God",
+   "artistId": "sam-anglum-1",
+   "artistName": "Sam Anglum",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-10-27T23:47:50.287867+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/404fe3b5-b1f5-430d-2f61-f5cb73582100/public",
+   "year": 2024,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=god",
+   "artistUrl": "https://iris.ooo/artists/sam-anglum-1"
+  }
+ ]
+}

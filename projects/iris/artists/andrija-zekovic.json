@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/andrija-zekovic",
  "pieces": [
   {
+   "id": "somerville-1",
+   "slug": "somerville-1",
+   "title": "Somerville",
+   "artistId": "andrija-zekovic",
+   "artistName": "Andrija Zeković",
+   "medium": "oil on wood panel",
+   "createdAt": "2026-12-02T14:43:03.037777+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/93ff4a60-66f6-4b3f-7c0b-1e8afaff6300/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=somerville-1",
+   "artistUrl": "https://iris.ooo/artists/andrija-zekovic"
+  },
+  {
    "id": "somerville",
    "slug": "somerville",
    "title": "Somerville",
@@ -13,7 +29,7 @@
    "year": 2026,
    "price": 300,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=somerville",
    "artistUrl": "https://iris.ooo/artists/andrija-zekovic"
   },
@@ -31,22 +47,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=untitled-58",
-   "artistUrl": "https://iris.ooo/artists/andrija-zekovic"
-  },
-  {
-   "id": "untitled-10",
-   "slug": "untitled-10",
-   "title": "untitled",
-   "artistId": "andrija-zekovic",
-   "artistName": "Andrija Zeković",
-   "medium": "oil on wood panel",
-   "createdAt": "2026-01-31T18:54:59.709396+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e5d8a24d-4ad5-403c-a48c-e244ea137e00/public",
-   "year": 2025,
-   "price": null,
-   "offersOnly": true,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-10",
    "artistUrl": "https://iris.ooo/artists/andrija-zekovic"
   }
  ]
