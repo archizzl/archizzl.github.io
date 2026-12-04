@@ -258,6 +258,22 @@
    "artistUrl": "https://iris.ooo/artists/yael-lee-israeli"
   },
   {
+   "id": "no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "slug": "no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "title": "No. 3: But, above all, may they believe in themselves and become as helpless as children (happy cats forever)",
+   "artistId": "peams",
+   "artistName": "Peams",
+   "medium": "pastel, holographic paper on toned paper",
+   "createdAt": "2026-11-15T23:56:05.135283+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8381d9a2-a5f7-417a-fcd6-1cb1a529ad00/public",
+   "year": 2026,
+   "price": 150,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "artistUrl": "https://iris.ooo/artists/peams"
+  },
+  {
    "id": "35519",
    "slug": "35519",
    "title": "35519",
@@ -672,6 +688,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=soil-from-the-winter-ad-1221",
    "artistUrl": "https://iris.ooo/artists/emptysource"
+  },
+  {
+   "id": "catskills",
+   "slug": "catskills",
+   "title": "catskills",
+   "artistId": "walker-smith",
+   "artistName": "walker smith",
+   "medium": "oil on canvas",
+   "createdAt": "2026-11-04T21:27:48.980514+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4e665183-1fc9-4f1e-0df0-b88689add600/public",
+   "year": 2026,
+   "price": 780,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=catskills",
+   "artistUrl": "https://iris.ooo/artists/walker-smith"
   },
   {
    "id": "vestigial",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=head-is-a-rock-on-the-shore-of-the-beach",
    "artistUrl": "https://iris.ooo/artists/mark-harrington"
-  },
-  {
-   "id": "sitting-in-wait",
-   "slug": "sitting-in-wait",
-   "title": "Sitting In Wait",
-   "artistId": "nico-lown-heitz",
-   "artistName": "Nico Lown heitz",
-   "medium": "Acrylic, flashe, and house paint on paper",
-   "createdAt": "2026-08-11T21:22:54.140664+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e5bc6aab-33e1-4e95-a3e9-16e141e49a00/public",
-   "year": 2026,
-   "price": 1642,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=sitting-in-wait",
-   "artistUrl": "https://iris.ooo/artists/nico-lown-heitz"
-  },
-  {
-   "id": "glamour-girl-chic-cutie",
-   "slug": "glamour-girl-chic-cutie",
-   "title": "Glamour Girl Chic Cutie",
-   "artistId": "fiona-jacobson-yang",
-   "artistName": "Fiona Jacobson-Yang",
-   "medium": "gift bag, ribbon, hair clip, wire headphones, toy horse",
-   "createdAt": "2026-08-09T20:25:52.298364+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/99cf2e15-ada3-49ec-858c-38e2dc978c00/public",
-   "year": 2026,
-   "price": 125,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=glamour-girl-chic-cutie",
-   "artistUrl": "https://iris.ooo/artists/fiona-jacobson-yang"
   }
  ]
 }

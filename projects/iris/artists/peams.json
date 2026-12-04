@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/peams",
+ "pieces": [
+  {
+   "id": "no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "slug": "no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "title": "No. 3: But, above all, may they believe in themselves and become as helpless as children (happy cats forever)",
+   "artistId": "peams",
+   "artistName": "Peams",
+   "medium": "pastel, holographic paper on toned paper",
+   "createdAt": "2026-11-15T23:56:05.135283+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8381d9a2-a5f7-417a-fcd6-1cb1a529ad00/public",
+   "year": 2026,
+   "price": 150,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=no-3-but-above-all-may-they-believe-in-themselves-and-become-as-helpless-as-children-happy-cats-forever",
+   "artistUrl": "https://iris.ooo/artists/peams"
+  },
+  {
+   "id": "freedom-1",
+   "slug": "freedom-1",
+   "title": "Freedom",
+   "artistId": "peams",
+   "artistName": "Peams",
+   "medium": "oil, holographic paper, on canvas",
+   "createdAt": "2026-01-09T19:12:27.571467+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/16f326fc-97ba-4b88-0db0-c50bdb445700/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=freedom-1",
+   "artistUrl": "https://iris.ooo/artists/peams"
+  },
+  {
+   "id": "important-painting-i",
+   "slug": "important-painting-i",
+   "title": "Important Painting I",
+   "artistId": "peams",
+   "artistName": "Peams",
+   "medium": "oil, holographic paper, on canvas",
+   "createdAt": "2026-01-09T19:03:10.030018+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d3b8e004-8896-46d2-c16f-65dc9a6d7c00/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=important-painting-i",
+   "artistUrl": "https://iris.ooo/artists/peams"
+  }
+ ]
+}

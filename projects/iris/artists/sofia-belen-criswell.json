@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/sofia-belen-criswell",
  "pieces": [
   {
+   "id": "the-body-is-a-temple-am-i-worshipping-too-hard",
+   "slug": "the-body-is-a-temple-am-i-worshipping-too-hard",
+   "title": "The Body is a Temple, Am I Worshipping Too Hard?",
+   "artistId": "sofia-belen-criswell",
+   "artistName": "Sofia Belen Criswell",
+   "medium": "Acrylic on reclaimed wood",
+   "createdAt": "2026-12-04T01:44:27.960848+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d8e58fc4-8c77-414a-c6e4-cad62454b100/public",
+   "year": 2026,
+   "price": 2000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-body-is-a-temple-am-i-worshipping-too-hard",
+   "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
+  },
+  {
    "id": "grief-love-movement",
    "slug": "grief-love-movement",
    "title": "Grief, Love, Movement",
@@ -111,22 +127,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=madonna-and-the-whore",
-   "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
-  },
-  {
-   "id": "muse-layer",
-   "slug": "muse-layer",
-   "title": "Muse Layer",
-   "artistId": "sofia-belen-criswell",
-   "artistName": "Sofia Belen Criswell",
-   "medium": "acrylic on canvas",
-   "createdAt": "2026-03-30T22:29:27.941127+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b8dde6db-6a37-479c-4bb1-27bcc5be6400/public",
-   "year": 2025,
-   "price": 1200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=muse-layer",
    "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
   },
   {

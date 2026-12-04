@@ -13,7 +13,7 @@
    "year": 2025,
    "price": 250,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=swans",
    "artistUrl": "https://iris.ooo/artists/ella-elizabeth-faulkner-smith"
   },
