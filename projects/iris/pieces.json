@@ -530,6 +530,22 @@
    "artistUrl": "https://iris.ooo/artists/maybekai"
   },
   {
+   "id": "every-image-i-ever-was-04",
+   "slug": "every-image-i-ever-was-04",
+   "title": "Every Image I Ever Was 04",
+   "artistId": "maybekai",
+   "artistName": "Kai Miller",
+   "medium": "pigment print",
+   "createdAt": "2026-11-10T20:14:32.218116+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/039c61d4-7fe2-4d30-b60f-a259a4361f00/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-04",
+   "artistUrl": "https://iris.ooo/artists/maybekai"
+  },
+  {
    "id": "if-youre-seeing-this-this-message-is-for-you",
    "slug": "if-youre-seeing-this-this-message-is-for-you",
    "title": "if you're seeing this, this message is for you",
@@ -767,6 +783,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=relics-of-the-npce-five-eyes-astroturf-map",
+   "artistUrl": "https://iris.ooo/artists/dj-meisner"
+  },
+  {
+   "id": "relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
+   "slug": "relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
+   "title": "Relics of the N.P.C.E. (Jeffrey Epstein’s Birth Chart, recovered in Wuhan)",
+   "artistId": "dj-meisner",
+   "artistName": "DJ Meisner",
+   "medium": "Etched platter with patina",
+   "createdAt": "2026-10-31T22:53:28.702626+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ecb3d71d-4f12-4648-7a95-47da05782700/public",
+   "year": 2022,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
    "artistUrl": "https://iris.ooo/artists/dj-meisner"
   },
   {
@@ -1282,6 +1314,22 @@
    "artistUrl": "https://iris.ooo/artists/allison-rich"
   },
   {
+   "id": "big-city-beat",
+   "slug": "big-city-beat",
+   "title": "Big City Beat",
+   "artistId": "benjamin-gray",
+   "artistName": "Benjamin Gray",
+   "medium": "Acrylic on paper",
+   "createdAt": "2026-09-30T23:31:36.129295+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/78e18344-07b2-44fc-69b6-92b2cf488000/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=big-city-beat",
+   "artistUrl": "https://iris.ooo/artists/benjamin-gray"
+  },
+  {
    "id": "jersey",
    "slug": "jersey",
    "title": "Jersey",
@@ -1778,6 +1826,22 @@
    "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
   },
   {
+   "id": "sleepy-city",
+   "slug": "sleepy-city",
+   "title": "sleepy city",
+   "artistId": "walker-smith",
+   "artistName": "walker smith",
+   "medium": "mixed media on panel",
+   "createdAt": "2026-08-28T17:31:32.276634+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d9c73c3d-1e15-4188-4b6e-c43bce294900/public",
+   "year": 2026,
+   "price": 649,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sleepy-city",
+   "artistUrl": "https://iris.ooo/artists/walker-smith"
+  },
+  {
    "id": "flies-by",
    "slug": "flies-by",
    "title": "flies by",
@@ -1856,70 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=vampyr",
    "artistUrl": "https://iris.ooo/artists/ezekiel-a-cambey"
-  },
-  {
-   "id": "glitsky",
-   "slug": "glitsky",
-   "title": "Glitský",
-   "artistId": "max",
-   "artistName": "Max Giesecke",
-   "medium": "pencil on paper",
-   "createdAt": "2026-08-21T19:41:33.763971+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e9c8ec7a-1d8d-428a-1602-12fc05683d00/public",
-   "year": 2025,
-   "price": 100,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=glitsky",
-   "artistUrl": "https://iris.ooo/artists/max"
-  },
-  {
-   "id": "untitled-probing-device",
-   "slug": "untitled-probing-device",
-   "title": "Untitled (probing device)",
-   "artistId": "sloan-atwood-pirie",
-   "artistName": "Sloan Atwood Pirie",
-   "medium": "Pyrography on found wood",
-   "createdAt": "2026-08-19T15:05:10.024139+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4bda1e0e-3210-42d7-2b4a-aac45d132f00/public",
-   "year": 2026,
-   "price": 100,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-probing-device",
-   "artistUrl": "https://iris.ooo/artists/sloan-atwood-pirie"
-  },
-  {
-   "id": "except-for-the-usual-papers-on-birth-marriage-land-ownership-and-death",
-   "slug": "except-for-the-usual-papers-on-birth-marriage-land-ownership-and-death",
-   "title": "except for the usual papers on birth, marriage, land ownership and death",
-   "artistId": "clayton-harris",
-   "artistName": "Clayton Harris",
-   "medium": "Inkjet prints, matte medium, tar gel, ink, wood burning and plywood on wood panel",
-   "createdAt": "2026-08-16T00:02:33.562030+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4599c4bd-662d-4d44-a4c7-9fa401948200/public",
-   "year": 2026,
-   "price": 900,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=except-for-the-usual-papers-on-birth-marriage-land-ownership-and-death",
-   "artistUrl": "https://iris.ooo/artists/clayton-harris"
-  },
-  {
-   "id": "head-is-a-rock-on-the-shore-of-the-beach",
-   "slug": "head-is-a-rock-on-the-shore-of-the-beach",
-   "title": "Head is a rock on the shore of the beach",
-   "artistId": "mark-harrington",
-   "artistName": "Mark Harrington",
-   "medium": "Acrylic, Flashe, Color pencil on wood",
-   "createdAt": "2026-08-13T16:20:13.223373+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/cf8d0b67-92ea-448e-e6b9-e93fcecb9f00/public",
-   "year": 2025,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=head-is-a-rock-on-the-shore-of-the-beach",
-   "artistUrl": "https://iris.ooo/artists/mark-harrington"
   }
  ]
 }
