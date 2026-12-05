@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/dante-slomp",
  "pieces": [
   {
+   "id": "the-truth",
+   "slug": "the-truth",
+   "title": "The Truth",
+   "artistId": "dante-slomp",
+   "artistName": "Dante Slomp",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-05T18:36:35.152627+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/26e91d54-bf64-4de4-0000-d97477f95900/public",
+   "year": 2026,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-truth",
+   "artistUrl": "https://iris.ooo/artists/dante-slomp"
+  },
+  {
    "id": "ppe",
    "slug": "ppe",
    "title": "PPE",
