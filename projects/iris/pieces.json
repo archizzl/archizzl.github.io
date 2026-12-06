@@ -498,6 +498,22 @@
    "artistUrl": "https://iris.ooo/artists/ella-shubert"
   },
   {
+   "id": "butterfly-temple",
+   "slug": "butterfly-temple",
+   "title": "Butterfly Temple",
+   "artistId": "ella-shubert",
+   "artistName": "Ella Frances Shubert",
+   "medium": "bra straps",
+   "createdAt": "2026-11-12T22:27:39.542613+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/88f5dcda-effc-445b-10f9-c92f95acef00/public",
+   "year": 2026,
+   "price": 1320,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=butterfly-temple",
+   "artistUrl": "https://iris.ooo/artists/ella-shubert"
+  },
+  {
    "id": "peggy",
    "slug": "peggy",
    "title": "Peggy",
@@ -688,6 +704,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=if-i-were-a-girl-i-could-do-magic",
    "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
+  },
+  {
+   "id": "shopping-flag-ii",
+   "slug": "shopping-flag-ii",
+   "title": "Shopping Flag II",
+   "artistId": "kate-donoghue",
+   "artistName": "Kate Donoghue",
+   "medium": "acrylic on canvas",
+   "createdAt": "2026-11-05T15:42:37.051044+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c5b5dd65-e019-4883-5cf9-ad5fc35edf00/public",
+   "year": 2025,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=shopping-flag-ii",
+   "artistUrl": "https://iris.ooo/artists/kate-donoghue"
   },
   {
    "id": "shopping-flag-i",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=social-patrol",
    "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
-  },
-  {
-   "id": "strike-3",
-   "slug": "strike-3",
-   "title": "Strike 3",
-   "artistId": "alyson-petruncio",
-   "artistName": "Alyson Petruncio",
-   "medium": "colored pencil on paper",
-   "createdAt": "2026-08-28T20:47:24.443308+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/34c812f5-42c4-4260-767d-828870116800/public",
-   "year": 2026,
-   "price": 350,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=strike-3",
-   "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
-  },
-  {
-   "id": "sleepy-city",
-   "slug": "sleepy-city",
-   "title": "sleepy city",
-   "artistId": "walker-smith",
-   "artistName": "walker smith",
-   "medium": "mixed media on panel",
-   "createdAt": "2026-08-28T17:31:32.276634+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d9c73c3d-1e15-4188-4b6e-c43bce294900/public",
-   "year": 2026,
-   "price": 649,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=sleepy-city",
-   "artistUrl": "https://iris.ooo/artists/walker-smith"
   }
  ]
 }
