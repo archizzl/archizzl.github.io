@@ -50,6 +50,22 @@
    "artistUrl": "https://iris.ooo/artists/brookeraven"
   },
   {
+   "id": "a-building",
+   "slug": "a-building",
+   "title": "A Building",
+   "artistId": "sophia-menoche",
+   "artistName": "Sophia L Menoche",
+   "medium": "acrylic paint and paper on wood",
+   "createdAt": "2026-11-27T18:33:40.986487+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ba5ddced-344a-47fc-aa1d-2d5b76263400/public",
+   "year": 2025,
+   "price": 310,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=a-building",
+   "artistUrl": "https://iris.ooo/artists/sophia-menoche"
+  },
+  {
    "id": "portrait-of-a-good-day",
    "slug": "portrait-of-a-good-day",
    "title": "Portrait of a Good Day",
@@ -1042,6 +1058,22 @@
    "artistUrl": "https://iris.ooo/artists/amira-priest"
   },
   {
+   "id": "dog-hunched-over-2",
+   "slug": "dog-hunched-over-2",
+   "title": "Dog Hunched Over 2",
+   "artistId": "jude-larson",
+   "artistName": "Jude Larson",
+   "medium": "Acrylic on panel",
+   "createdAt": "2026-10-20T18:17:48.843681+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ba7053bb-d658-48f8-4d18-cf263e6b4f00/public",
+   "year": 2026,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=dog-hunched-over-2",
+   "artistUrl": "https://iris.ooo/artists/jude-larson"
+  },
+  {
    "id": "liquid-cow-3",
    "slug": "liquid-cow-3",
    "title": "Liquid Cow 3",
@@ -1104,6 +1136,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=beers-on-raft",
    "artistUrl": "https://iris.ooo/artists/brookeraven"
+  },
+  {
+   "id": "swamp-swallow-me",
+   "slug": "swamp-swallow-me",
+   "title": "Swamp, Swallow Me",
+   "artistId": "alise-gaile",
+   "artistName": "Alise Gaile",
+   "medium": "oil on canvas",
+   "createdAt": "2026-10-15T14:47:07.529771+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0b2193fc-4071-4889-82e2-d2f0c5b2bb00/public",
+   "year": 2024,
+   "price": 260,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=swamp-swallow-me",
+   "artistUrl": "https://iris.ooo/artists/alise-gaile"
   },
   {
    "id": "lichen",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=commuter-doll",
    "artistUrl": "https://iris.ooo/artists/mariel-rolwing-montes"
-  },
-  {
-   "id": "light-spilling-through-bone",
-   "slug": "light-spilling-through-bone",
-   "title": "light spilling through bone",
-   "artistId": "lucy-harrington",
-   "artistName": "Lucy Harrington",
-   "medium": "oil on canvas",
-   "createdAt": "2026-08-29T17:29:25.776229+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/036b8ee6-54f6-42dc-50f1-f74d22966e00/public",
-   "year": 2026,
-   "price": 950,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=light-spilling-through-bone",
-   "artistUrl": "https://iris.ooo/artists/lucy-harrington"
-  },
-  {
-   "id": "the-one",
-   "slug": "the-one",
-   "title": "The One",
-   "artistId": "jarret-rubin",
-   "artistName": "Jarret Rubin",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-08-28T23:29:55.993577+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d3656dcf-a94e-4291-7ab9-b20fadb85400/public",
-   "year": 2025,
-   "price": 14000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=the-one",
-   "artistUrl": "https://iris.ooo/artists/jarret-rubin"
-  },
-  {
-   "id": "social-patrol",
-   "slug": "social-patrol",
-   "title": "Social Patrol",
-   "artistId": "alyson-petruncio",
-   "artistName": "Alyson Petruncio",
-   "medium": "colored pencil, pen, acrylic marker on paper",
-   "createdAt": "2026-08-28T20:50:18.977710+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c3e6be1d-daf8-4249-6e95-dd873de62000/public",
-   "year": 2025,
-   "price": 1400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=social-patrol",
-   "artistUrl": "https://iris.ooo/artists/alyson-petruncio"
   }
  ]
 }
