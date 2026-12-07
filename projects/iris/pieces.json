@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "rainbow-painting",
+   "slug": "rainbow-painting",
+   "title": "Rainbow Painting",
+   "artistId": "margot-peer",
+   "artistName": "Margot Peer",
+   "medium": "oil on panel",
+   "createdAt": "2026-12-07T01:09:08.421350+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e2c1a250-2726-47ae-cd61-58722d972700/public",
+   "year": 2026,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=rainbow-painting",
+   "artistUrl": "https://iris.ooo/artists/margot-peer"
+  },
+  {
    "id": "homemade-pity-transmitter",
    "slug": "homemade-pity-transmitter",
    "title": "homemade pity transmitter",
@@ -994,6 +1010,22 @@
    "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
   },
   {
+   "id": "opal",
+   "slug": "opal",
+   "title": "Opal",
+   "artistId": "lula-georgiadis",
+   "artistName": "Lula Georgiadis",
+   "medium": "Oil on Wood",
+   "createdAt": "2026-10-23T00:48:50.368345+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/45d90f44-7741-44ea-a2c0-fac14442de00/public",
+   "year": 2026,
+   "price": 2500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=opal",
+   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
+  },
+  {
    "id": "icon",
    "slug": "icon",
    "title": "Icon",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=girl-hell-1",
    "artistUrl": "https://iris.ooo/artists/pippi-nola"
-  },
-  {
-   "id": "lump-hypertrophy",
-   "slug": "lump-hypertrophy",
-   "title": "Lump / Hypertrophy",
-   "artistId": "isabella-covert",
-   "artistName": "Isabella Covert",
-   "medium": "Nylon, latex",
-   "createdAt": "2026-08-31T14:23:46.390198+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/76238e4d-6cba-46cf-ad1d-148f30420d00/public",
-   "year": 2026,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=lump-hypertrophy",
-   "artistUrl": "https://iris.ooo/artists/isabella-covert"
-  },
-  {
-   "id": "commuter-doll",
-   "slug": "commuter-doll",
-   "title": "Commuter Doll",
-   "artistId": "mariel-rolwing-montes",
-   "artistName": "Mariel Rolwing Montes",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-08-29T20:22:53.632003+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/47c816d3-14ed-42a6-9da6-8237118a5a00/public",
-   "year": 2026,
-   "price": 830,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=commuter-doll",
-   "artistUrl": "https://iris.ooo/artists/mariel-rolwing-montes"
   }
  ]
 }

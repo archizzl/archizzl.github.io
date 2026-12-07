@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/patricia-kirby",
  "pieces": [
   {
+   "id": "made-you-look",
+   "slug": "made-you-look",
+   "title": "Made You Look",
+   "artistId": "patricia-kirby",
+   "artistName": "Patricia Kirby",
+   "medium": "Chalk pastel on canvas",
+   "createdAt": "2026-12-07T01:02:36.382169+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ae6a42a5-7459-416c-bcba-0d211105f200/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=made-you-look",
+   "artistUrl": "https://iris.ooo/artists/patricia-kirby"
+  },
+  {
    "id": "lindsays-out-of-control-again",
    "slug": "lindsays-out-of-control-again",
    "title": "Lindsay's Out of Control... Again",
@@ -15,22 +31,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=lindsays-out-of-control-again",
-   "artistUrl": "https://iris.ooo/artists/patricia-kirby"
-  },
-  {
-   "id": "screw-u",
-   "slug": "screw-u",
-   "title": "Screw U",
-   "artistId": "patricia-kirby",
-   "artistName": "Patricia Kirby",
-   "medium": "Wheat paste on wood panel + stickers",
-   "createdAt": "2026-10-06T19:59:26.869262+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/eb51b264-e21f-4fdc-c82c-048b9935a700/public",
-   "year": 2026,
-   "price": 100,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=screw-u",
    "artistUrl": "https://iris.ooo/artists/patricia-kirby"
   },
   {
