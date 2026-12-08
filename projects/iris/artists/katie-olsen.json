@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/katie-olsen",
+ "pieces": [
+  {
+   "id": "bull-in-a-china-shop",
+   "slug": "bull-in-a-china-shop",
+   "title": "Bull in a China shop",
+   "artistId": "katie-olsen",
+   "artistName": "Katie Olsen",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-04T13:52:22.906870+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d9cb832c-573d-45a5-0f53-1bb667571200/public",
+   "year": 2026,
+   "price": 8000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bull-in-a-china-shop",
+   "artistUrl": "https://iris.ooo/artists/katie-olsen"
+  },
+  {
+   "id": "6-wings-and-chips",
+   "slug": "6-wings-and-chips",
+   "title": "6 wings and chips",
+   "artistId": "katie-olsen",
+   "artistName": "Katie Olsen",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-04T13:45:40.524797+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d04ea7c8-0e1c-4419-3cb2-d6a7b5443b00/public",
+   "year": 2025,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=6-wings-and-chips",
+   "artistUrl": "https://iris.ooo/artists/katie-olsen"
+  },
+  {
+   "id": "lay-your-arms-and-sow-your-seeds-1",
+   "slug": "lay-your-arms-and-sow-your-seeds-1",
+   "title": "Lay your arms and sow your seeds",
+   "artistId": "katie-olsen",
+   "artistName": "Katie Olsen",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-03T18:40:37.356582+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0c004fea-8e8c-4d95-ad1b-8c6b4076d900/public",
+   "year": 2025,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lay-your-arms-and-sow-your-seeds-1",
+   "artistUrl": "https://iris.ooo/artists/katie-olsen"
+  }
+ ]
+}

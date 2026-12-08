@@ -34,6 +34,22 @@
    "artistUrl": "https://iris.ooo/artists/klara-vertes"
   },
   {
+   "id": "lay-your-arms-and-sow-your-seeds-1",
+   "slug": "lay-your-arms-and-sow-your-seeds-1",
+   "title": "Lay your arms and sow your seeds",
+   "artistId": "katie-olsen",
+   "artistName": "Katie Olsen",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-03T18:40:37.356582+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0c004fea-8e8c-4d95-ad1b-8c6b4076d900/public",
+   "year": 2025,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lay-your-arms-and-sow-your-seeds-1",
+   "artistUrl": "https://iris.ooo/artists/katie-olsen"
+  },
+  {
    "id": "untitled-58",
    "slug": "untitled-58",
    "title": "untitled",
@@ -146,6 +162,22 @@
    "artistUrl": "https://iris.ooo/artists/bri-cene"
   },
   {
+   "id": "little-painter-dividing",
+   "slug": "little-painter-dividing",
+   "title": "Little Painter Dividing",
+   "artistId": "ellie-works",
+   "artistName": "Ellie Works",
+   "medium": "Mixed media on canvas",
+   "createdAt": "2026-11-22T20:12:49.697271+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d14e1067-f60c-48d4-a122-ab83e562eb00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=little-painter-dividing",
+   "artistUrl": "https://iris.ooo/artists/ellie-works"
+  },
+  {
    "id": "hotdogs",
    "slug": "hotdogs",
    "title": "Hotdogs",
@@ -224,6 +256,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=mantra-2",
    "artistUrl": "https://iris.ooo/artists/jennaferayo"
+  },
+  {
+   "id": "play-17",
+   "slug": "play-17",
+   "title": "play 17",
+   "artistId": "elena-aurelia-gonzalez-roblee",
+   "artistName": "Elena Aurelia Gonzalez Roblee",
+   "medium": "oil and pencil on canvas",
+   "createdAt": "2026-11-19T19:42:58.708830+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b27ba183-00bf-4cbc-e6e9-6e51bc365400/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=play-17",
+   "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
   },
   {
    "id": "the-one-who-knows",
@@ -1634,6 +1682,22 @@
    "artistUrl": "https://iris.ooo/artists/ruby-beenhouwer"
   },
   {
+   "id": "eclipse",
+   "slug": "eclipse",
+   "title": "Eclipse",
+   "artistId": "zoe-ilic",
+   "artistName": "Zoe Ilić",
+   "medium": "carbon, gouache, ink, and matte medium on paper",
+   "createdAt": "2026-09-20T20:19:06.838250+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ff76f56d-cbe4-4ad3-cad1-c1033459ca00/public",
+   "year": 2024,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=eclipse",
+   "artistUrl": "https://iris.ooo/artists/zoe-ilic"
+  },
+  {
    "id": "hammerhead",
    "slug": "hammerhead",
    "title": "Hammerhead",
@@ -1856,70 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=window-shopping",
    "artistUrl": "https://iris.ooo/artists/jake-goelman"
-  },
-  {
-   "id": "the-compliment-1",
-   "slug": "the-compliment-1",
-   "title": "The Compliment",
-   "artistId": "milo-moyer-battick",
-   "artistName": "Milo Moyer-Battick",
-   "medium": "Acrylic on unprimed canvas",
-   "createdAt": "2026-09-02T23:40:21.367678+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0b38a723-388e-4907-0a7a-196a8147ba00/public",
-   "year": 2026,
-   "price": 800,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=the-compliment-1",
-   "artistUrl": "https://iris.ooo/artists/milo-moyer-battick"
-  },
-  {
-   "id": "panflute",
-   "slug": "panflute",
-   "title": "Panflute",
-   "artistId": "sam-hagen",
-   "artistName": "Sam Hagen",
-   "medium": "Oil and Charcoal on stretched cotton fabric",
-   "createdAt": "2026-09-02T07:27:17.376978+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/831e0f4c-e063-4e71-6265-e8a44b922100/public",
-   "year": 2025,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=panflute",
-   "artistUrl": "https://iris.ooo/artists/sam-hagen"
-  },
-  {
-   "id": "deluxe-green-bo",
-   "slug": "deluxe-green-bo",
-   "title": "Deluxe Green Bo",
-   "artistId": "benjamin-gray",
-   "artistName": "Benjamin Gray",
-   "medium": "Oil on Canvas",
-   "createdAt": "2026-09-01T17:48:25.640800+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8845e15a-23e9-48a0-eac1-ecafc4935100/public",
-   "year": 2026,
-   "price": 550,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=deluxe-green-bo",
-   "artistUrl": "https://iris.ooo/artists/benjamin-gray"
-  },
-  {
-   "id": "girl-hell-1",
-   "slug": "girl-hell-1",
-   "title": "Girl Hell 1",
-   "artistId": "pippi-nola",
-   "artistName": "Pippi Nola",
-   "medium": "acrylic and resin on canvas",
-   "createdAt": "2026-09-01T14:46:08.446467+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c68ae9af-009e-47c1-0025-dfdccbe07d00/public",
-   "year": 2024,
-   "price": 1450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=girl-hell-1",
-   "artistUrl": "https://iris.ooo/artists/pippi-nola"
   }
  ]
 }

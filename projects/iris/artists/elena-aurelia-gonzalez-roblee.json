@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee",
+ "pieces": [
+  {
+   "id": "play-17",
+   "slug": "play-17",
+   "title": "play 17",
+   "artistId": "elena-aurelia-gonzalez-roblee",
+   "artistName": "Elena Aurelia Gonzalez Roblee",
+   "medium": "oil and pencil on canvas",
+   "createdAt": "2026-11-19T19:42:58.708830+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b27ba183-00bf-4cbc-e6e9-6e51bc365400/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=play-17",
+   "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
+  },
+  {
+   "id": "rain-shadow-in-kansas",
+   "slug": "rain-shadow-in-kansas",
+   "title": "Rain Shadow in Kansas",
+   "artistId": "elena-aurelia-gonzalez-roblee",
+   "artistName": "Elena Aurelia Gonzalez Roblee",
+   "medium": "Oil pastel and pencil on linen",
+   "createdAt": "2026-11-19T19:35:10.745703+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/aeb1037f-0314-4a10-5f9a-9894f080b700/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=rain-shadow-in-kansas",
+   "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
+  },
+  {
+   "id": "bestfriend",
+   "slug": "bestfriend",
+   "title": "Bestfriend",
+   "artistId": "elena-aurelia-gonzalez-roblee",
+   "artistName": "Elena Aurelia Gonzalez Roblee",
+   "medium": "Oil pastels and pencil on plywood",
+   "createdAt": "2026-11-19T19:31:34.029299+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2c140a42-e05c-4abd-8e98-be9454f99700/public",
+   "year": 2026,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bestfriend",
+   "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
+  }
+ ]
+}
