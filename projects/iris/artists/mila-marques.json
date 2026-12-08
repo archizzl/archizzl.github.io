@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/mila-marques",
+ "pieces": [
+  {
+   "id": "surf-1",
+   "slug": "surf-1",
+   "title": "Surf 1",
+   "artistId": "mila-marques",
+   "artistName": "Mila Marques",
+   "medium": "Newspaper, photograph, stickers, and acrylic paint",
+   "createdAt": "2026-10-16T17:40:27.725503+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ededac02-0f0e-4575-1d31-38c096aafb00/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=surf-1",
+   "artistUrl": "https://iris.ooo/artists/mila-marques"
+  },
+  {
+   "id": "basketball-shoes",
+   "slug": "basketball-shoes",
+   "title": "Basketball shoes",
+   "artistId": "mila-marques",
+   "artistName": "Mila Marques",
+   "medium": "Colored pencils",
+   "createdAt": "2026-10-16T17:37:13.868787+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/79e610e7-e577-40c7-b74c-8e5467c62400/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=basketball-shoes",
+   "artistUrl": "https://iris.ooo/artists/mila-marques"
+  }
+ ]
+}

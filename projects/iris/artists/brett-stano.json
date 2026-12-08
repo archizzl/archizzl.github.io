@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/brett-stano",
+ "pieces": [
+  {
+   "id": "99-storescar",
+   "slug": "99-storescar",
+   "title": "99¢ Stores/car",
+   "artistId": "brett-stano",
+   "artistName": "Brett Stano",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-08T00:34:47.493829+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e556eb5b-aecb-4d40-0159-388f68744d00/public",
+   "year": 2023,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=99-storescar",
+   "artistUrl": "https://iris.ooo/artists/brett-stano"
+  }
+ ]
+}
