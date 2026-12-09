@@ -290,6 +290,22 @@
    "artistUrl": "https://iris.ooo/artists/jennaferayo"
   },
   {
+   "id": "mantra-1",
+   "slug": "mantra-1",
+   "title": "Mantra (1)",
+   "artistId": "jennaferayo",
+   "artistName": "Jenna Ferayo",
+   "medium": "Lenticular Print",
+   "createdAt": "2026-11-19T22:08:20.226009+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/676d5b01-5877-4813-0bb5-3d46cae26f00/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=mantra-1",
+   "artistUrl": "https://iris.ooo/artists/jennaferayo"
+  },
+  {
    "id": "play-17",
    "slug": "play-17",
    "title": "play 17",
@@ -1170,6 +1186,22 @@
    "artistUrl": "https://iris.ooo/artists/amira-priest"
   },
   {
+   "id": "the-crystal-ship",
+   "slug": "the-crystal-ship",
+   "title": "the crystal ship",
+   "artistId": "raimo-gali-i-munt",
+   "artistName": "raimo galí i munt",
+   "medium": "oil on canvas",
+   "createdAt": "2026-10-21T11:39:32.185841+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ebb2f71d-6fcd-4d98-c238-d9c2b514a500/public",
+   "year": 2025,
+   "price": 360,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-crystal-ship",
+   "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
+  },
+  {
    "id": "dog-hunched-over-2",
    "slug": "dog-hunched-over-2",
    "title": "Dog Hunched Over 2",
@@ -1424,6 +1456,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=50-for-1",
    "artistUrl": "https://iris.ooo/artists/guido-corbisiero"
+  },
+  {
+   "id": "endpapers",
+   "slug": "endpapers",
+   "title": "Endpapers",
+   "artistId": "richard-medina",
+   "artistName": "Richard Medina",
+   "medium": "Acrylic and image transfer on panel",
+   "createdAt": "2026-10-09T16:01:28.537925+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d854a132-7a5c-4eaa-4bb7-25795f7eb700/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=endpapers",
+   "artistUrl": "https://iris.ooo/artists/richard-medina"
   },
   {
    "id": "first-principles",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=internal-external",
    "artistUrl": "https://iris.ooo/artists/nick-sardo"
-  },
-  {
-   "id": "running-sideways",
-   "slug": "running-sideways",
-   "title": "Running Sideways",
-   "artistId": "nick-sardo",
-   "artistName": "Nick Sardo",
-   "medium": "Oil on wall mounted plywood pedestal",
-   "createdAt": "2026-09-14T00:38:45.409376+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c9280e94-9b36-4e5d-83f0-488dcc75e100/public",
-   "year": 2025,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=running-sideways",
-   "artistUrl": "https://iris.ooo/artists/nick-sardo"
-  },
-  {
-   "id": "what-do-you-get-when-a-grasshopper-touches-the-sky-in-d-major",
-   "slug": "what-do-you-get-when-a-grasshopper-touches-the-sky-in-d-major",
-   "title": "What do you get when a grasshopper touches the sky? In D major",
-   "artistId": "sofia-belen-criswell",
-   "artistName": "Sofia Belen Criswell",
-   "medium": "acrylic on wood",
-   "createdAt": "2026-09-13T01:57:38.857661+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/606e505d-a35b-4ca5-dd1b-cc644a9ee700/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=what-do-you-get-when-a-grasshopper-touches-the-sky-in-d-major",
-   "artistUrl": "https://iris.ooo/artists/sofia-belen-criswell"
-  },
-  {
-   "id": "twin-glocks",
-   "slug": "twin-glocks",
-   "title": "Twin Glocks",
-   "artistId": "rawnak-rahman",
-   "artistName": "Rawnak Rahman",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-09-08T16:24:42.487887+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b31c4152-39eb-45b9-6fbb-9c134b854700/public",
-   "year": 2026,
-   "price": 567,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=twin-glocks",
-   "artistUrl": "https://iris.ooo/artists/rawnak-rahman"
   }
  ]
 }

@@ -2,6 +2,38 @@
  "source": "https://iris.ooo/artists/brett-stano",
  "pieces": [
   {
+   "id": "ocean-network-express",
+   "slug": "ocean-network-express",
+   "title": "Ocean Network Express",
+   "artistId": "brett-stano",
+   "artistName": "Brett Stano",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-09T02:38:42.351988+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3764e135-e482-4c83-1c87-99f55a692100/public",
+   "year": 2024,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ocean-network-express",
+   "artistUrl": "https://iris.ooo/artists/brett-stano"
+  },
+  {
+   "id": "east-hollywood-house",
+   "slug": "east-hollywood-house",
+   "title": "East Hollywood House",
+   "artistId": "brett-stano",
+   "artistName": "Brett Stano",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-09T02:07:58.908591+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/40cd32fb-c26e-46bf-800a-6bfd4144df00/public",
+   "year": 2023,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=east-hollywood-house",
+   "artistUrl": "https://iris.ooo/artists/brett-stano"
+  },
+  {
    "id": "99-storescar",
    "slug": "99-storescar",
    "title": "99¢ Stores/car",
