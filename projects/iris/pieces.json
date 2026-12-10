@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "car-insurance-landing-page",
+   "slug": "car-insurance-landing-page",
+   "title": "Car Insurance Landing Page",
+   "artistId": "diego-pablo-malaga",
+   "artistName": "Diego Pablo Málaga",
+   "medium": "Silk Screen and Oil Paint on Canvas",
+   "createdAt": "2026-12-08T23:15:25.358702+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f9af3d7c-f0b8-4c27-cc9b-76252eee6c00/public",
+   "year": 2025,
+   "price": 850,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=car-insurance-landing-page",
+   "artistUrl": "https://iris.ooo/artists/diego-pablo-malaga"
+  },
+  {
    "id": "99-storescar",
    "slug": "99-storescar",
    "title": "99¢ Stores/car",
@@ -187,7 +203,7 @@
    "createdAt": "2026-11-23T00:52:45.681033+00:00",
    "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ebdeb3ac-7263-4544-c581-3896a2b36100/public",
    "year": 2026,
-   "price": 650,
+   "price": 750,
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=fight-cloud",
@@ -1298,6 +1314,22 @@
    "artistUrl": "https://iris.ooo/artists/mila-marques"
   },
   {
+   "id": "when-it-went-gone",
+   "slug": "when-it-went-gone",
+   "title": "When It Went Gone",
+   "artistId": "alise-gaile",
+   "artistName": "Alise Gaile",
+   "medium": "oil on linen",
+   "createdAt": "2026-10-15T14:57:02.839922+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/614a3f1e-78d8-4b6f-f428-a68d94bc1d00/public",
+   "year": 2026,
+   "price": 550,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=when-it-went-gone",
+   "artistUrl": "https://iris.ooo/artists/alise-gaile"
+  },
+  {
    "id": "swamp-swallow-me",
    "slug": "swamp-swallow-me",
    "title": "Swamp, Swallow Me",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=request-for-pending-repairs",
    "artistUrl": "https://iris.ooo/artists/sofia-coholan"
-  },
-  {
-   "id": "noted",
-   "slug": "noted",
-   "title": "Noted",
-   "artistId": "nick-sardo",
-   "artistName": "Nick Sardo",
-   "medium": "oil on wall mounted plywood pedestal",
-   "createdAt": "2026-09-14T17:30:41.542603+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/48e0e994-72e7-42b7-e26a-fc4ffe703900/public",
-   "year": 2025,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=noted",
-   "artistUrl": "https://iris.ooo/artists/nick-sardo"
-  },
-  {
-   "id": "internal-external",
-   "slug": "internal-external",
-   "title": "Internal External",
-   "artistId": "nick-sardo",
-   "artistName": "Nick Sardo",
-   "medium": "oil on wall mounted plywood pedestal",
-   "createdAt": "2026-09-14T17:29:28.279996+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a829a780-fa48-437e-2fb7-ea2c24717500/public",
-   "year": 2025,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=internal-external",
-   "artistUrl": "https://iris.ooo/artists/nick-sardo"
   }
  ]
 }

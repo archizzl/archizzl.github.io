@@ -34,22 +34,6 @@
    "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
   },
   {
-   "id": "plant-on-the-hearth",
-   "slug": "plant-on-the-hearth",
-   "title": "plant on the hearth",
-   "artistId": "helen-lee-robinson",
-   "artistName": "Helen Lee Robinson",
-   "medium": "oil on birch panel",
-   "createdAt": "2026-12-07T20:58:02.145996+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9cd58fd3-e696-453c-7acc-62ab903dd500/public",
-   "year": 2026,
-   "price": 440,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=plant-on-the-hearth",
-   "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
-  },
-  {
    "id": "andrews-ceiling",
    "slug": "andrews-ceiling",
    "title": "andrew's ceiling",
