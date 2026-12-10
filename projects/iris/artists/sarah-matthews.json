@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/sarah-matthews",
+ "pieces": [
+  {
+   "id": "minecraft-steve",
+   "slug": "minecraft-steve",
+   "title": "minecraft steve",
+   "artistId": "sarah-matthews",
+   "artistName": "sarah matthews",
+   "medium": "collage",
+   "createdAt": "2026-10-15T22:19:23.133460+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8b1934a5-cb93-4016-e97e-6b3b1f19c200/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=minecraft-steve",
+   "artistUrl": "https://iris.ooo/artists/sarah-matthews"
+  },
+  {
+   "id": "bunny",
+   "slug": "bunny",
+   "title": "bunny",
+   "artistId": "sarah-matthews",
+   "artistName": "sarah matthews",
+   "medium": "collage",
+   "createdAt": "2026-10-15T22:15:42.082339+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1fb39b76-10d8-4131-bf57-2f6ef47b2400/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bunny",
+   "artistUrl": "https://iris.ooo/artists/sarah-matthews"
+  },
+  {
+   "id": "busy-waiting-looping-2",
+   "slug": "busy-waiting-looping-2",
+   "title": "busy waiting (looping) 2",
+   "artistId": "sarah-matthews",
+   "artistName": "sarah matthews",
+   "medium": "oil on canvas",
+   "createdAt": "2026-01-11T22:16:15.748526+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/98867499-d3ae-4d24-9b06-1bcda2e6af00/public",
+   "year": 2025,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=busy-waiting-looping-2",
+   "artistUrl": "https://iris.ooo/artists/sarah-matthews"
+  }
+ ]
+}

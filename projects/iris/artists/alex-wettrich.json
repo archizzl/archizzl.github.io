@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/alex-wettrich",
  "pieces": [
   {
+   "id": "ive-got-a-roman-catholic-right-to-opiates",
+   "slug": "ive-got-a-roman-catholic-right-to-opiates",
+   "title": "i've got a Roman Catholic right to opiates",
+   "artistId": "alex-wettrich",
+   "artistName": "Alex Wettrich",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-10T05:10:41.883008+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4db5e9aa-1516-4ee4-f3d5-7f60d76b0b00/public",
+   "year": 2026,
+   "price": 190,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ive-got-a-roman-catholic-right-to-opiates",
+   "artistUrl": "https://iris.ooo/artists/alex-wettrich"
+  },
+  {
    "id": "be-fruitful-and-multiply",
    "slug": "be-fruitful-and-multiply",
    "title": "be fruitful and multiply",

@@ -50,6 +50,22 @@
    "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
   },
   {
+   "id": "nighttime",
+   "slug": "nighttime",
+   "title": "nighttime",
+   "artistId": "helen-lee-robinson",
+   "artistName": "Helen Lee Robinson",
+   "medium": "oil on birch panel",
+   "createdAt": "2026-12-07T20:40:29.905750+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5717c41d-d3a2-4ff9-0f74-5b3bd383e300/public",
+   "year": 2026,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=nighttime",
+   "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
+  },
+  {
    "id": "rainbow-painting",
    "slug": "rainbow-painting",
    "title": "Rainbow Painting",
@@ -1314,6 +1330,22 @@
    "artistUrl": "https://iris.ooo/artists/mila-marques"
   },
   {
+   "id": "bunny",
+   "slug": "bunny",
+   "title": "bunny",
+   "artistId": "sarah-matthews",
+   "artistName": "sarah matthews",
+   "medium": "collage",
+   "createdAt": "2026-10-15T22:15:42.082339+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1fb39b76-10d8-4131-bf57-2f6ef47b2400/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bunny",
+   "artistUrl": "https://iris.ooo/artists/sarah-matthews"
+  },
+  {
    "id": "when-it-went-gone",
    "slug": "when-it-went-gone",
    "title": "When It Went Gone",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=mani-vekja-bjornsdottr-moon-wakes-the-daughter-of-bears",
    "artistUrl": "https://iris.ooo/artists/isa-olsen"
-  },
-  {
-   "id": "port-of-oakland",
-   "slug": "port-of-oakland",
-   "title": "Port of Oakland",
-   "artistId": "drew-villanueva",
-   "artistName": "Drew Villanueva",
-   "medium": "acrylic on canvas",
-   "createdAt": "2026-09-18T04:41:22.023681+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e4a42c2d-cfc5-4ea7-2990-b8114ecc5f00/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=port-of-oakland",
-   "artistUrl": "https://iris.ooo/artists/drew-villanueva"
-  },
-  {
-   "id": "request-for-pending-repairs",
-   "slug": "request-for-pending-repairs",
-   "title": "request for pending repairs",
-   "artistId": "sofia-coholan",
-   "artistName": "Sofía Coholan",
-   "medium": "oil paint, relief print, paper maché, wood panel",
-   "createdAt": "2026-09-16T16:51:38.387761+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/47392ec9-0b31-4451-6189-3fbed1772800/public",
-   "year": 2026,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=request-for-pending-repairs",
-   "artistUrl": "https://iris.ooo/artists/sofia-coholan"
   }
  ]
 }
