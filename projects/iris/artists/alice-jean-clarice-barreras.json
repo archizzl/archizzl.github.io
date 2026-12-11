@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/alice-jean-clarice-barreras",
  "pieces": [
   {
+   "id": "taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "slug": "taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "title": "\"Taking Shem Drowne Apart and Putting Him Back Together Again\"",
+   "artistId": "alice-jean-clarice-barreras",
+   "artistName": "Alice Jean Clarice Barreras",
+   "medium": "acrylic on slate",
+   "createdAt": "2026-12-11T04:48:26.807828+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8c1516c6-d781-4ca6-d9cd-dea62acca300/public",
+   "year": 2026,
+   "price": 750,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
+  },
+  {
    "id": "to-capture-that-slippery-young-thing",
    "slug": "to-capture-that-slippery-young-thing",
    "title": "To Capture That Slippery Young Thing",
@@ -63,22 +79,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=every-thing-raises-a-harp-to-its-mouth-when-i-do",
-   "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
-  },
-  {
-   "id": "simulacrum",
-   "slug": "simulacrum",
-   "title": "Simulacrum",
-   "artistId": "alice-jean-clarice-barreras",
-   "artistName": "Alice Jean Clarice Barreras",
-   "medium": "acrylic on cradled wood panel",
-   "createdAt": "2026-07-05T20:17:01.711362+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/83e8832c-27c1-41a7-8941-1bc084152600/public",
-   "year": 2026,
-   "price": 525,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=simulacrum",
    "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
   },
   {

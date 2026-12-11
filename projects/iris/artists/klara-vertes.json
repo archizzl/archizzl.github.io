@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/klara-vertes",
  "pieces": [
   {
+   "id": "e-bike-reliquary",
+   "slug": "e-bike-reliquary",
+   "title": "e-bike reliquary",
+   "artistId": "klara-vertes",
+   "artistName": "Klara Vertes",
+   "medium": "glowstick, e-bike fragment, lure, ink, etc. on faux wood",
+   "createdAt": "2026-12-11T04:06:38.074661+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/65f94317-9725-46f7-ebae-0bbe56342f00/public",
+   "year": 2026,
+   "price": 800,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=e-bike-reliquary",
+   "artistUrl": "https://iris.ooo/artists/klara-vertes"
+  },
+  {
    "id": "phantom-limb",
    "slug": "phantom-limb",
    "title": "phantom limb",

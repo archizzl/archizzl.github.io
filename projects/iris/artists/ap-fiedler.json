@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/ap-fiedler",
+ "pieces": [
+  {
+   "id": "candle-2-in-the-sky",
+   "slug": "candle-2-in-the-sky",
+   "title": "Candle 2 (In the Sky)",
+   "artistId": "ap-fiedler",
+   "artistName": "A.P. Fiedler",
+   "medium": "Acrylic on canvas, frame by Form Framing",
+   "createdAt": "2026-12-03T21:08:02.737466+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/137ab299-8bd3-47bd-18b2-d275ea1ecf00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=candle-2-in-the-sky",
+   "artistUrl": "https://iris.ooo/artists/ap-fiedler"
+  },
+  {
+   "id": "candle-3-beyond-the-curtain",
+   "slug": "candle-3-beyond-the-curtain",
+   "title": "Candle 3 (Beyond the Curtain)",
+   "artistId": "ap-fiedler",
+   "artistName": "A.P. Fiedler",
+   "medium": "Acrylic on canvas, frame by Form Framing",
+   "createdAt": "2026-12-03T21:01:23.487948+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/979bea38-7766-40c7-96a8-15c7a7667f00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=candle-3-beyond-the-curtain",
+   "artistUrl": "https://iris.ooo/artists/ap-fiedler"
+  }
+ ]
+}
