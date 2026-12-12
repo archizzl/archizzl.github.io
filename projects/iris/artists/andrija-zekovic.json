@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/andrija-zekovic",
  "pieces": [
   {
+   "id": "untitled-113",
+   "slug": "untitled-113",
+   "title": "untitled",
+   "artistId": "andrija-zekovic",
+   "artistName": "Andrija Zeković",
+   "medium": "oil on linen",
+   "createdAt": "2026-12-11T18:22:53.831408+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/95e94074-b157-4b31-9ac7-7e9a9a7ff700/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-113",
+   "artistUrl": "https://iris.ooo/artists/andrija-zekovic"
+  },
+  {
    "id": "untitled-110",
    "slug": "untitled-110",
    "title": "untitled",

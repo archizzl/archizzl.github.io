@@ -306,6 +306,22 @@
    "artistUrl": "https://iris.ooo/artists/kate-sherman"
   },
   {
+   "id": "hole-painting-1",
+   "slug": "hole-painting-1",
+   "title": "Hole Painting #1",
+   "artistId": "kati-kirsch",
+   "artistName": "Kati Kirsch",
+   "medium": "oil and puffy paint on wood panel",
+   "createdAt": "2026-11-21T16:23:29.270334+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e1e23cee-0c66-4e47-89df-dd60aa048200/public",
+   "year": 2022,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=hole-painting-1",
+   "artistUrl": "https://iris.ooo/artists/kati-kirsch"
+  },
+  {
    "id": "the-tutorial",
    "slug": "the-tutorial",
    "title": "the tutorial",
@@ -607,6 +623,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=looker-backer",
+   "artistUrl": "https://iris.ooo/artists/louise-giddings"
+  },
+  {
+   "id": "pinstripe-duel",
+   "slug": "pinstripe-duel",
+   "title": "Pinstripe duel",
+   "artistId": "louise-giddings",
+   "artistName": "Louise Giddings",
+   "medium": "oil on canvas",
+   "createdAt": "2026-11-14T20:38:43.327149+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/96712e44-4b25-48d4-2265-f6882578cd00/public",
+   "year": 2026,
+   "price": 1600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pinstripe-duel",
    "artistUrl": "https://iris.ooo/artists/louise-giddings"
   },
   {
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=shed",
    "artistUrl": "https://iris.ooo/artists/ruby-beenhouwer"
-  },
-  {
-   "id": "knot",
-   "slug": "knot",
-   "title": "Knot",
-   "artistId": "ruby-beenhouwer",
-   "artistName": "Ruby Beenhouwer",
-   "medium": "oil on canvas",
-   "createdAt": "2026-09-20T20:30:39.405601+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6d1624bd-df7f-49ad-8201-cb4cd7884e00/public",
-   "year": 2025,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=knot",
-   "artistUrl": "https://iris.ooo/artists/ruby-beenhouwer"
-  },
-  {
-   "id": "eclipse",
-   "slug": "eclipse",
-   "title": "Eclipse",
-   "artistId": "zoe-ilic",
-   "artistName": "Zoe Ilić",
-   "medium": "carbon, gouache, ink, and matte medium on paper",
-   "createdAt": "2026-09-20T20:19:06.838250+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ff76f56d-cbe4-4ad3-cad1-c1033459ca00/public",
-   "year": 2024,
-   "price": 600,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=eclipse",
-   "artistUrl": "https://iris.ooo/artists/zoe-ilic"
   }
  ]
 }
