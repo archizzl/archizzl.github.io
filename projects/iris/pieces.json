@@ -1106,6 +1106,22 @@
    "artistUrl": "https://iris.ooo/artists/siri-burt"
   },
   {
+   "id": "seeing-your-breath-fill-a-room",
+   "slug": "seeing-your-breath-fill-a-room",
+   "title": "Seeing your breath fill a room",
+   "artistId": "siri-burt",
+   "artistName": "Siri Burt",
+   "medium": "Ceramic, Inkjet",
+   "createdAt": "2026-11-03T02:19:20.302044+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/fef17a1d-82a2-49a9-09f7-5421bd241900/public",
+   "year": 2026,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=seeing-your-breath-fill-a-room",
+   "artistUrl": "https://iris.ooo/artists/siri-burt"
+  },
+  {
    "id": "relics-of-the-npce-five-eyes-astroturf-map",
    "slug": "relics-of-the-npce-five-eyes-astroturf-map",
    "title": "Relics of the N.P.C.E. (Five Eyes Astroturf Map)",
@@ -1904,22 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=septuplets",
    "artistUrl": "https://iris.ooo/artists/olivia-kristina-bell"
-  },
-  {
-   "id": "relaxing-rain-sounds-for-deep-sleep",
-   "slug": "relaxing-rain-sounds-for-deep-sleep",
-   "title": "Relaxing Rain Sounds for Deep Sleep",
-   "artistId": "jade-freed",
-   "artistName": "Jade Freed",
-   "medium": "acrylic and color pencil on wood",
-   "createdAt": "2026-09-25T23:23:29.447440+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3f557338-d5d1-4262-5ad9-d1ab3cfd7000/public",
-   "year": 2025,
-   "price": 180,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=relaxing-rain-sounds-for-deep-sleep",
-   "artistUrl": "https://iris.ooo/artists/jade-freed"
   }
  ]
 }
