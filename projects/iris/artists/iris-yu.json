@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/iris-yu",
+ "pieces": [
+  {
+   "id": "nemesis",
+   "slug": "nemesis",
+   "title": "Nemesis",
+   "artistId": "iris-yu",
+   "artistName": "Iris Yu",
+   "medium": "Oil on panel",
+   "createdAt": "2026-12-09T13:50:38.739020+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/7882aa77-fd9d-4a45-bfb1-7392681e0c00/public",
+   "year": 2026,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=nemesis",
+   "artistUrl": "https://iris.ooo/artists/iris-yu"
+  }
+ ]
+}
