@@ -2,6 +2,38 @@
  "source": "https://iris.ooo/artists/ketty-haolin-zhang",
  "pieces": [
   {
+   "id": "mata",
+   "slug": "mata",
+   "title": "Mata",
+   "artistId": "ketty-haolin-zhang",
+   "artistName": "Ketty Haolin Zhang",
+   "medium": "digital print on Kleenex mounted on walnut, cowrie shells, jade beads, chains",
+   "createdAt": "2026-12-14T22:45:56.019641+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/54c08b33-827a-4efb-c85b-6c0058943200/public",
+   "year": 2026,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=mata",
+   "artistUrl": "https://iris.ooo/artists/ketty-haolin-zhang"
+  },
+  {
+   "id": "mata-ii",
+   "slug": "mata-ii",
+   "title": "Mata, II",
+   "artistId": "ketty-haolin-zhang",
+   "artistName": "Ketty Haolin Zhang",
+   "medium": "digital print on Kleenex mounted on walnut, cowrie shells, chains",
+   "createdAt": "2026-12-14T22:44:48.977803+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c8050e0e-ef41-4214-6da0-ca6d892a5400/public",
+   "year": 2026,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=mata-ii",
+   "artistUrl": "https://iris.ooo/artists/ketty-haolin-zhang"
+  },
+  {
    "id": "my-innocence-makes-me-weep",
    "slug": "my-innocence-makes-me-weep",
    "title": "my innocence makes me weep",

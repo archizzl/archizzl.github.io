@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/nayoung-kim",
+ "pieces": [
+  {
+   "id": "ouch-1",
+   "slug": "ouch-1",
+   "title": "ouch...",
+   "artistId": "nayoung-kim",
+   "artistName": "Nayoung Kim",
+   "medium": "acrylic",
+   "createdAt": "2026-12-13T01:41:22.907967+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a6a4dcef-d13a-4316-446b-61f32c983b00/public",
+   "year": 2025,
+   "price": 333,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ouch-1",
+   "artistUrl": "https://iris.ooo/artists/nayoung-kim"
+  }
+ ]
+}
