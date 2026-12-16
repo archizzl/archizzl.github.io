@@ -50,6 +50,22 @@
    "artistUrl": "https://iris.ooo/artists/iris-yu"
   },
   {
+   "id": "sunset-toon",
+   "slug": "sunset-toon",
+   "title": "Sunset toon",
+   "artistId": "mike-chattem",
+   "artistName": "Mike Chattem",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-09T00:43:59.418876+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/627867e5-31ef-4fb3-42af-72aca7129c00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sunset-toon",
+   "artistUrl": "https://iris.ooo/artists/mike-chattem"
+  },
+  {
    "id": "car-insurance-landing-page",
    "slug": "car-insurance-landing-page",
    "title": "Car Insurance Landing Page",
@@ -1538,6 +1554,22 @@
    "artistUrl": "https://iris.ooo/artists/brookeraven"
   },
   {
+   "id": "risk-adrenalinesmoke-oakum-novella-maritima",
+   "slug": "risk-adrenalinesmoke-oakum-novella-maritima",
+   "title": "risk & adrenaline/smoke & oakum (novel·la marítima)",
+   "artistId": "raimo-gali-i-munt",
+   "artistName": "raimo galí i munt",
+   "medium": "oil on linen",
+   "createdAt": "2026-10-19T20:52:35.847363+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4fc8ae90-a003-4604-ca06-1b8148618b00/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=risk-adrenalinesmoke-oakum-novella-maritima",
+   "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
+  },
+  {
    "id": "surf-1",
    "slug": "surf-1",
    "title": "Surf 1",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=lindsay-lohan-shielding-her-face-from-paparazzi",
    "artistUrl": "https://iris.ooo/artists/patricia-kirby"
-  },
-  {
-   "id": "lizard",
-   "slug": "lizard",
-   "title": "Lizard",
-   "artistId": "olivia-kristina-bell",
-   "artistName": "Olivia Kristina Bell",
-   "medium": "Oil on panel",
-   "createdAt": "2026-10-03T19:24:34.092538+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4d634dde-6b19-4479-e247-8733f9a42d00/public",
-   "year": 2026,
-   "price": 350,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=lizard",
-   "artistUrl": "https://iris.ooo/artists/olivia-kristina-bell"
-  },
-  {
-   "id": "big-pit",
-   "slug": "big-pit",
-   "title": "Big Pit",
-   "artistId": "olivia-kristina-bell",
-   "artistName": "Olivia Kristina Bell",
-   "medium": "Oil on panel",
-   "createdAt": "2026-10-03T19:06:12.335410+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5d9c553c-d174-471b-953c-d96f2ee88800/public",
-   "year": 2026,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=big-pit",
-   "artistUrl": "https://iris.ooo/artists/olivia-kristina-bell"
   }
  ]
 }
