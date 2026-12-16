@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/victoria-reshetnikov",
+ "pieces": [
+  {
+   "id": "contradicted",
+   "slug": "contradicted",
+   "title": "Contradicted",
+   "artistId": "victoria-reshetnikov",
+   "artistName": "Victoria Reshetnikov",
+   "medium": "Aquatint and hard ground etching with screenprinted detailing on BFK Rives",
+   "createdAt": "2026-12-14T22:07:03.195518+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/35548b5f-5949-4814-8a1b-c9c2bdb84300/public",
+   "year": 2025,
+   "price": 140,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=contradicted",
+   "artistUrl": "https://iris.ooo/artists/victoria-reshetnikov"
+  },
+  {
+   "id": "anatomy-of-a-life-well-spent-elevation-drawing",
+   "slug": "anatomy-of-a-life-well-spent-elevation-drawing",
+   "title": "Anatomy of a life well spent (Elevation Drawing)",
+   "artistId": "victoria-reshetnikov",
+   "artistName": "Victoria Reshetnikov",
+   "medium": "Screenprint on acrylic mounted on wood panel with PLA 3D printed custom parts",
+   "createdAt": "2026-12-14T21:50:14.678805+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c4168b2f-7b3b-4705-862a-b8e04e007800/public",
+   "year": 2025,
+   "price": 718,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=anatomy-of-a-life-well-spent-elevation-drawing",
+   "artistUrl": "https://iris.ooo/artists/victoria-reshetnikov"
+  }
+ ]
+}

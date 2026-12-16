@@ -34,38 +34,6 @@
    "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
   },
   {
-   "id": "andrews-ceiling",
-   "slug": "andrews-ceiling",
-   "title": "andrew's ceiling",
-   "artistId": "helen-lee-robinson",
-   "artistName": "Helen Lee Robinson",
-   "medium": "oil on birch panel",
-   "createdAt": "2026-12-07T20:55:37.286697+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d46c9d0b-385d-49c8-8bbf-e19247885d00/public",
-   "year": 2026,
-   "price": 584,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=andrews-ceiling",
-   "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
-  },
-  {
-   "id": "chocolate-coins",
-   "slug": "chocolate-coins",
-   "title": "chocolate coins",
-   "artistId": "helen-lee-robinson",
-   "artistName": "Helen Lee Robinson",
-   "medium": "oil on birch panel",
-   "createdAt": "2026-12-07T20:52:17.360611+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b5197f4c-3205-4aa3-c0f3-542e86acfb00/public",
-   "year": 2026,
-   "price": 370,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=chocolate-coins",
-   "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
-  },
-  {
    "id": "nighttime",
    "slug": "nighttime",
    "title": "nighttime",

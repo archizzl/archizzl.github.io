@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/emerson-gianni-dellaero",
  "pieces": [
   {
+   "id": "green-room",
+   "slug": "green-room",
+   "title": "Green Room",
+   "artistId": "emerson-gianni-dellaero",
+   "artistName": "Emerson Gianni Dellaero",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-16T20:29:32.766919+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/729d7ad9-392d-40f9-ff6c-1ee505db3200/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=green-room",
+   "artistUrl": "https://iris.ooo/artists/emerson-gianni-dellaero"
+  },
+  {
    "id": "the-station-1",
    "slug": "the-station-1",
    "title": "The Station",

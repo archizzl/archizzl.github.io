@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "anatomy-of-a-life-well-spent-elevation-drawing",
+   "slug": "anatomy-of-a-life-well-spent-elevation-drawing",
+   "title": "Anatomy of a life well spent (Elevation Drawing)",
+   "artistId": "victoria-reshetnikov",
+   "artistName": "Victoria Reshetnikov",
+   "medium": "Screenprint on acrylic mounted on wood panel with PLA 3D printed custom parts",
+   "createdAt": "2026-12-14T21:50:14.678805+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c4168b2f-7b3b-4705-862a-b8e04e007800/public",
+   "year": 2025,
+   "price": 718,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=anatomy-of-a-life-well-spent-elevation-drawing",
+   "artistUrl": "https://iris.ooo/artists/victoria-reshetnikov"
+  },
+  {
    "id": "ouch-1",
    "slug": "ouch-1",
    "title": "ouch...",
@@ -63,6 +79,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=sunset-toon",
+   "artistUrl": "https://iris.ooo/artists/mike-chattem"
+  },
+  {
+   "id": "we-in-sweat",
+   "slug": "we-in-sweat",
+   "title": "We in sweat",
+   "artistId": "mike-chattem",
+   "artistName": "Mike Chattem",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-09T00:40:47.533045+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a873633f-c9ea-4883-0a3b-52ea06232700/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=we-in-sweat",
    "artistUrl": "https://iris.ooo/artists/mike-chattem"
   },
   {
@@ -192,6 +224,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=untitled-109",
    "artistUrl": "https://iris.ooo/artists/emmaline-hamilton"
+  },
+  {
+   "id": "bull-in-a-china-shop",
+   "slug": "bull-in-a-china-shop",
+   "title": "Bull in a China shop",
+   "artistId": "katie-olsen",
+   "artistName": "Katie Olsen",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-04T13:52:22.906870+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d9cb832c-573d-45a5-0f53-1bb667571200/public",
+   "year": 2026,
+   "price": 8000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=bull-in-a-china-shop",
+   "artistUrl": "https://iris.ooo/artists/katie-olsen"
   },
   {
    "id": "candle-2-in-the-sky",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=crucifix-1",
    "artistUrl": "https://iris.ooo/artists/teresa-eleonora"
-  },
-  {
-   "id": "funny-games",
-   "slug": "funny-games",
-   "title": "Funny Games",
-   "artistId": "hugo-zelada-romero",
-   "artistName": "Hugo Zelada-Romero",
-   "medium": "Inkjet print, found object",
-   "createdAt": "2026-10-08T23:40:53.042574+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/65fc5fcb-59be-4663-247f-2a6f96c3be00/public",
-   "year": 2026,
-   "price": 150,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=funny-games",
-   "artistUrl": "https://iris.ooo/artists/hugo-zelada-romero"
-  },
-  {
-   "id": "nurtured",
-   "slug": "nurtured",
-   "title": "Nurtured",
-   "artistId": "gyae-kim",
-   "artistName": "Gyae Kim",
-   "medium": "Acrylic and oil on canvas",
-   "createdAt": "2026-10-08T16:25:38.477996+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/61b86513-b274-46c7-1b95-04613c93bc00/public",
-   "year": 2026,
-   "price": 3000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=nurtured",
-   "artistUrl": "https://iris.ooo/artists/gyae-kim"
-  },
-  {
-   "id": "lindsay-lohan-shielding-her-face-from-paparazzi",
-   "slug": "lindsay-lohan-shielding-her-face-from-paparazzi",
-   "title": "Lindsay Lohan Shielding Her Face From Paparazzi",
-   "artistId": "patricia-kirby",
-   "artistName": "Patricia Kirby",
-   "medium": "Oil paint on wood panel",
-   "createdAt": "2026-10-06T19:47:18.085968+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/38f21051-dbd7-4a63-c7e4-8aa47ba60c00/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=lindsay-lohan-shielding-her-face-from-paparazzi",
-   "artistUrl": "https://iris.ooo/artists/patricia-kirby"
   }
  ]
 }
