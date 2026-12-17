@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/travis-don-warner",
  "pieces": [
   {
+   "id": "carrot-snob",
+   "slug": "carrot-snob",
+   "title": "Carrot Snob",
+   "artistId": "travis-don-warner",
+   "artistName": "Travis Don Warner",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-17T16:22:07.427601+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9d1f7351-2ff5-422a-f407-e1356e807000/public",
+   "year": 2023,
+   "price": 275,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=carrot-snob",
+   "artistUrl": "https://iris.ooo/artists/travis-don-warner"
+  },
+  {
    "id": "splat",
    "slug": "splat",
    "title": "Splat",

@@ -530,6 +530,22 @@
    "artistUrl": "https://iris.ooo/artists/bri-cene"
   },
   {
+   "id": "lotte",
+   "slug": "lotte",
+   "title": "Lotte",
+   "artistId": "bri-cene",
+   "artistName": "bri cene",
+   "medium": "charcoal, colored pencil, grease marker, graphite on toned paper",
+   "createdAt": "2026-11-23T00:13:41.895226+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/478efe17-b86b-479f-a9e3-e6062ed8fb00/public",
+   "year": 2024,
+   "price": 950,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lotte",
+   "artistUrl": "https://iris.ooo/artists/bri-cene"
+  },
+  {
    "id": "little-painter-dividing",
    "slug": "little-painter-dividing",
    "title": "Little Painter Dividing",
@@ -1904,22 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=wendi-for-lure-adaptation",
    "artistUrl": "https://iris.ooo/artists/ketty-haolin-zhang"
-  },
-  {
-   "id": "50-for-1",
-   "slug": "50-for-1",
-   "title": "50 for 1",
-   "artistId": "guido-corbisiero",
-   "artistName": "Guido Corbisiero",
-   "medium": "Tartan cloth and transfer on wood panel",
-   "createdAt": "2026-10-09T17:17:50.148531+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/a9e87b75-106c-47b9-511d-344fbd2b0b00/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=50-for-1",
-   "artistUrl": "https://iris.ooo/artists/guido-corbisiero"
   }
  ]
 }

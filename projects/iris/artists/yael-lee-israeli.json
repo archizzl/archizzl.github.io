@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/yael-lee-israeli",
  "pieces": [
   {
+   "id": "lead-me-the-way-and-where-im-going",
+   "slug": "lead-me-the-way-and-where-im-going",
+   "title": "Lead me the way and where I’m going",
+   "artistId": "yael-lee-israeli",
+   "artistName": "Yael-Lee Israeli",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-17T20:23:04.932875+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9cb75a12-c063-4be5-57ac-97db6a52ea00/public",
+   "year": 2026,
+   "price": 880,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lead-me-the-way-and-where-im-going",
+   "artistUrl": "https://iris.ooo/artists/yael-lee-israeli"
+  },
+  {
    "id": "i-know-very-well-what-im-made-of",
    "slug": "i-know-very-well-what-im-made-of",
    "title": "I know very well what I’m made of",
