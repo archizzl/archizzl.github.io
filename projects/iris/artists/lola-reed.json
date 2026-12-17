@@ -2,6 +2,38 @@
  "source": "https://iris.ooo/artists/lola-reed",
  "pieces": [
   {
+   "id": "i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "slug": "i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "title": "I Measure Time in Bottles of Shampoo This Time I Used None",
+   "artistId": "lola-reed",
+   "artistName": "Lola Reed",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-16T22:03:57.391140+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8bc7a149-22d3-4c68-2e31-57399ad0cf00/public",
+   "year": 2025,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "artistUrl": "https://iris.ooo/artists/lola-reed"
+  },
+  {
+   "id": "pity-1",
+   "slug": "pity-1",
+   "title": "Pity",
+   "artistId": "lola-reed",
+   "artistName": "Lola Reed",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-16T21:57:28.495879+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8c0e3d63-cc5f-44b4-6ccd-271711321000/public",
+   "year": 2025,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pity-1",
+   "artistUrl": "https://iris.ooo/artists/lola-reed"
+  },
+  {
    "id": "portrait-of-the-artist",
    "slug": "portrait-of-the-artist",
    "title": "Portrait of the Artist",

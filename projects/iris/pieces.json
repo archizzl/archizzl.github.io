@@ -34,6 +34,22 @@
    "artistUrl": "https://iris.ooo/artists/nayoung-kim"
   },
   {
+   "id": "tired-yet",
+   "slug": "tired-yet",
+   "title": "Tired Yet?",
+   "artistId": "travis-don-warner",
+   "artistName": "Travis Don Warner",
+   "medium": "Ceramic, glaze, enamel, chrome",
+   "createdAt": "2026-12-10T21:40:32.700681+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/058c25d3-74d5-496b-e6ea-696a2bea2a00/public",
+   "year": 2026,
+   "price": 275,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=tired-yet",
+   "artistUrl": "https://iris.ooo/artists/travis-don-warner"
+  },
+  {
    "id": "croc-lake-cave-path",
    "slug": "croc-lake-cave-path",
    "title": "Croc lake cave path",
@@ -64,6 +80,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=nemesis",
    "artistUrl": "https://iris.ooo/artists/iris-yu"
+  },
+  {
+   "id": "east-hollywood-house",
+   "slug": "east-hollywood-house",
+   "title": "East Hollywood House",
+   "artistId": "brett-stano",
+   "artistName": "Brett Stano",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-09T02:07:58.908591+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/40cd32fb-c26e-46bf-800a-6bfd4144df00/public",
+   "year": 2023,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=east-hollywood-house",
+   "artistUrl": "https://iris.ooo/artists/brett-stano"
   },
   {
    "id": "sunset-toon",
@@ -160,6 +192,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=nighttime",
    "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
+  },
+  {
+   "id": "phytoplankton",
+   "slug": "phytoplankton",
+   "title": "Phytoplankton",
+   "artistId": "jared-goldfischer",
+   "artistName": "Jared Goldfischer",
+   "medium": "ceramic on modified 1:64 monster jam toy",
+   "createdAt": "2026-12-07T05:44:01.023006+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/201cf9bc-8866-4d7c-5c09-38fd7f10d600/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=phytoplankton",
+   "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
   {
    "id": "rainbow-painting",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=operation-doily",
    "artistUrl": "https://iris.ooo/artists/ella-elizabeth-faulkner-smith"
-  },
-  {
-   "id": "thinking-the-same-thing",
-   "slug": "thinking-the-same-thing",
-   "title": "Thinking the same thing",
-   "artistId": "ella-elizabeth-faulkner-smith",
-   "artistName": "Ella Elizabeth Faulkner-Smith",
-   "medium": "Oil on canvas over wooden board",
-   "createdAt": "2026-10-09T11:11:26.226586+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/211a1e17-bda3-42f2-aa82-cece0373e900/public",
-   "year": 2026,
-   "price": 950,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=thinking-the-same-thing",
-   "artistUrl": "https://iris.ooo/artists/ella-elizabeth-faulkner-smith"
-  },
-  {
-   "id": "nurses-on-lunch-break",
-   "slug": "nurses-on-lunch-break",
-   "title": "Nurses on lunch break",
-   "artistId": "ella-elizabeth-faulkner-smith",
-   "artistName": "Ella Elizabeth Faulkner-Smith",
-   "medium": "Engraving on mirror",
-   "createdAt": "2026-10-09T10:57:11.158097+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1ea64c56-036f-4384-1992-2618a7a8f500/public",
-   "year": 2026,
-   "price": 1200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=nurses-on-lunch-break",
-   "artistUrl": "https://iris.ooo/artists/ella-elizabeth-faulkner-smith"
-  },
-  {
-   "id": "crucifix-1",
-   "slug": "crucifix-1",
-   "title": "crucifix",
-   "artistId": "teresa-eleonora",
-   "artistName": "Teresa Eleonora",
-   "medium": "acrylic and texture gel on canvas",
-   "createdAt": "2026-10-09T01:43:57.517788+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f2aea20b-090e-4598-75c6-3bb98e9c4a00/public",
-   "year": 2026,
-   "price": 777,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=crucifix-1",
-   "artistUrl": "https://iris.ooo/artists/teresa-eleonora"
   }
  ]
 }
