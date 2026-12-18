@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/jackson-lang-fischbach",
+ "pieces": [
+  {
+   "id": "curtain",
+   "slug": "curtain",
+   "title": "Curtain",
+   "artistId": "jackson-lang-fischbach",
+   "artistName": "Jackson Lang Fischbach",
+   "medium": "(1) instant photograph in artist's frame",
+   "createdAt": "2026-12-16T03:38:31.789283+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/bebda728-6bfc-40a2-2e9d-9137c5f44100/public",
+   "year": 2026,
+   "price": 980,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=curtain",
+   "artistUrl": "https://iris.ooo/artists/jackson-lang-fischbach"
+  },
+  {
+   "id": "it-could-freeze-tonight",
+   "slug": "it-could-freeze-tonight",
+   "title": "It could freeze tonight",
+   "artistId": "jackson-lang-fischbach",
+   "artistName": "Jackson Lang Fischbach",
+   "medium": "(1) instant photograph in artist's frame",
+   "createdAt": "2026-12-16T03:35:59.912398+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/266786ea-d7cc-494b-d4dc-7e7e1e5ae200/public",
+   "year": 2026,
+   "price": 1250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=it-could-freeze-tonight",
+   "artistUrl": "https://iris.ooo/artists/jackson-lang-fischbach"
+  },
+  {
+   "id": "yellow-screen",
+   "slug": "yellow-screen",
+   "title": "Yellow Screen",
+   "artistId": "jackson-lang-fischbach",
+   "artistName": "Jackson Lang Fischbach",
+   "medium": "(1) instant photograph in artist's frame",
+   "createdAt": "2026-12-16T03:28:32.966783+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4ff717be-8987-4862-7736-6138d2f9af00/public",
+   "year": 2026,
+   "price": 980,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=yellow-screen",
+   "artistUrl": "https://iris.ooo/artists/jackson-lang-fischbach"
+  }
+ ]
+}

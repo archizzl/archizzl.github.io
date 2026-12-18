@@ -18,6 +18,22 @@
    "artistUrl": "https://iris.ooo/artists/frazer-james-robertson"
   },
   {
+   "id": "yellow-screen",
+   "slug": "yellow-screen",
+   "title": "Yellow Screen",
+   "artistId": "jackson-lang-fischbach",
+   "artistName": "Jackson Lang Fischbach",
+   "medium": "(1) instant photograph in artist's frame",
+   "createdAt": "2026-12-16T03:28:32.966783+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4ff717be-8987-4862-7736-6138d2f9af00/public",
+   "year": 2026,
+   "price": 980,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=yellow-screen",
+   "artistUrl": "https://iris.ooo/artists/jackson-lang-fischbach"
+  },
+  {
    "id": "contradicted",
    "slug": "contradicted",
    "title": "Contradicted",
@@ -816,6 +832,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=torch",
    "artistUrl": "https://iris.ooo/artists/ruby-phillips"
+  },
+  {
+   "id": "ill-stay-awake-until-the-light-comes-back-because-it-always-will",
+   "slug": "ill-stay-awake-until-the-light-comes-back-because-it-always-will",
+   "title": "I’ll stay awake until the light comes back because it always will",
+   "artistId": "yael-lee-israeli",
+   "artistName": "Yael-Lee Israeli",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-11-16T22:54:48.496003+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9a25c811-aa6e-4a82-c9a3-9e073b84d800/public",
+   "year": 2026,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ill-stay-awake-until-the-light-comes-back-because-it-always-will",
+   "artistUrl": "https://iris.ooo/artists/yael-lee-israeli"
   },
   {
    "id": "untitled-102",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=swamp-swallow-me",
    "artistUrl": "https://iris.ooo/artists/alise-gaile"
-  },
-  {
-   "id": "lichen",
-   "slug": "lichen",
-   "title": "Lichen",
-   "artistId": "alise-gaile",
-   "artistName": "Alise Gaile",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-15T14:23:50.275068+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ebb821a7-a3d1-477c-3317-ac994d31e200/public",
-   "year": 2025,
-   "price": 460,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=lichen",
-   "artistUrl": "https://iris.ooo/artists/alise-gaile"
-  },
-  {
-   "id": "every-image-i-ever-was-02",
-   "slug": "every-image-i-ever-was-02",
-   "title": "Every Image I Ever Was 02",
-   "artistId": "maybekai",
-   "artistName": "Kai Miller",
-   "medium": "Pigment Print",
-   "createdAt": "2026-10-14T18:34:30.074457+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/cadf05be-420b-4679-e01a-4c276f34f800/public",
-   "year": 2026,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-02",
-   "artistUrl": "https://iris.ooo/artists/maybekai"
   }
  ]
 }
