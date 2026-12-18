@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/elise-anh-muchowski",
+ "pieces": [
+  {
+   "id": "untitled-114",
+   "slug": "untitled-114",
+   "title": "untitled",
+   "artistId": "elise-anh-muchowski",
+   "artistName": "Elise Anh Muchowski",
+   "medium": "oil on linen",
+   "createdAt": "2026-12-11T20:32:48.996348+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f1bbefd1-c606-4c73-e484-0d4881adb400/public",
+   "year": 2026,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-114",
+   "artistUrl": "https://iris.ooo/artists/elise-anh-muchowski"
+  }
+ ]
+}
