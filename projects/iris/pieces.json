@@ -306,6 +306,22 @@
    "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
   {
+   "id": "spirillum-minus",
+   "slug": "spirillum-minus",
+   "title": "Spirillum minus",
+   "artistId": "jared-goldfischer",
+   "artistName": "Jared Goldfischer",
+   "medium": "ceramic on modified 1:64 monster jam toy",
+   "createdAt": "2026-12-07T05:29:55.597354+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/126be8d4-b4dd-47df-b99c-dc6cd8221800/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=spirillum-minus",
+   "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
+  },
+  {
    "id": "rainbow-painting",
    "slug": "rainbow-painting",
    "title": "Rainbow Painting",
@@ -1730,6 +1746,22 @@
    "artistUrl": "https://iris.ooo/artists/amira-priest"
   },
   {
+   "id": "three-figures",
+   "slug": "three-figures",
+   "title": "three figures",
+   "artistId": "amira-priest",
+   "artistName": "Amira Priest",
+   "medium": "oil on canvas",
+   "createdAt": "2026-10-22T18:05:56.244184+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d80554ed-577c-46a0-e6f5-9c75e33c3e00/public",
+   "year": 2026,
+   "price": 2890,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=three-figures",
+   "artistUrl": "https://iris.ooo/artists/amira-priest"
+  },
+  {
    "id": "the-crystal-ship",
    "slug": "the-crystal-ship",
    "title": "the crystal ship",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=bunny",
    "artistUrl": "https://iris.ooo/artists/sarah-matthews"
-  },
-  {
-   "id": "when-it-went-gone",
-   "slug": "when-it-went-gone",
-   "title": "When It Went Gone",
-   "artistId": "alise-gaile",
-   "artistName": "Alise Gaile",
-   "medium": "oil on linen",
-   "createdAt": "2026-10-15T14:57:02.839922+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/614a3f1e-78d8-4b6f-f428-a68d94bc1d00/public",
-   "year": 2026,
-   "price": 550,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=when-it-went-gone",
-   "artistUrl": "https://iris.ooo/artists/alise-gaile"
-  },
-  {
-   "id": "swamp-swallow-me",
-   "slug": "swamp-swallow-me",
-   "title": "Swamp, Swallow Me",
-   "artistId": "alise-gaile",
-   "artistName": "Alise Gaile",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-15T14:47:07.529771+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0b2193fc-4071-4889-82e2-d2f0c5b2bb00/public",
-   "year": 2024,
-   "price": 260,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=swamp-swallow-me",
-   "artistUrl": "https://iris.ooo/artists/alise-gaile"
   }
  ]
 }
