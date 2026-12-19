@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "distant-iteration-1123-with-ben-french",
+   "slug": "distant-iteration-1123-with-ben-french",
+   "title": "Distant Iteration, 11/23 (with Ben French)",
+   "artistId": "will-maddoxx",
+   "artistName": "Will Maddoxx",
+   "medium": "Oil on two canvases",
+   "createdAt": "2026-12-18T16:00:31.249118+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/52d4f1b6-7f65-4ba6-34d4-b665de490800/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=distant-iteration-1123-with-ben-french",
+   "artistUrl": "https://iris.ooo/artists/will-maddoxx"
+  },
+  {
    "id": "pharmakon",
    "slug": "pharmakon",
    "title": "Pharmakon",
@@ -1903,22 +1919,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=dog-hunched-over-2",
-   "artistUrl": "https://iris.ooo/artists/jude-larson"
-  },
-  {
-   "id": "liquid-cow-3",
-   "slug": "liquid-cow-3",
-   "title": "Liquid Cow 3",
-   "artistId": "jude-larson",
-   "artistName": "Jude Larson",
-   "medium": "Crayon on plywood",
-   "createdAt": "2026-10-20T17:55:49.427924+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0b60b77b-4141-4f76-0ba6-5aaea4147800/public",
-   "year": 2026,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=liquid-cow-3",
    "artistUrl": "https://iris.ooo/artists/jude-larson"
   }
  ]
