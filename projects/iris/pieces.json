@@ -34,6 +34,22 @@
    "artistUrl": "https://iris.ooo/artists/frazer-james-robertson"
   },
   {
+   "id": "sasha",
+   "slug": "sasha",
+   "title": "Sasha",
+   "artistId": "marion-vail",
+   "artistName": "Marion Vail",
+   "medium": "chocolate box, mosaic tile, grout, Altoids tin, tacks, stock photograph, wedding ring, pearls",
+   "createdAt": "2026-12-17T18:31:49.224481+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/728aa0f1-e44c-48e3-c521-34d6e0ced600/public",
+   "year": 2025,
+   "price": 875,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sasha",
+   "artistUrl": "https://iris.ooo/artists/marion-vail"
+  },
+  {
    "id": "yellow-screen",
    "slug": "yellow-screen",
    "title": "Yellow Screen",
@@ -82,6 +98,22 @@
    "artistUrl": "https://iris.ooo/artists/victoria-reshetnikov"
   },
   {
+   "id": "every-love-story-is-a-ghost-story",
+   "slug": "every-love-story-is-a-ghost-story",
+   "title": "Every love story is a ghost story",
+   "artistId": "ketty-haolin-zhang",
+   "artistName": "Ketty Haolin Zhang",
+   "medium": "used silverware, paper, acrylic paint, resin, cosmetic pigment",
+   "createdAt": "2026-12-13T19:24:25.605663+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e45aecfc-9d3a-42c5-54ba-b07d608a3700/public",
+   "year": 2026,
+   "price": 950,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=every-love-story-is-a-ghost-story",
+   "artistUrl": "https://iris.ooo/artists/ketty-haolin-zhang"
+  },
+  {
    "id": "ouch-1",
    "slug": "ouch-1",
    "title": "ouch...",
@@ -128,6 +160,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=untitled-114",
    "artistUrl": "https://iris.ooo/artists/elise-anh-muchowski"
+  },
+  {
+   "id": "taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "slug": "taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "title": "\"Taking Shem Drowne Apart and Putting Him Back Together Again\"",
+   "artistId": "alice-jean-clarice-barreras",
+   "artistName": "Alice Jean Clarice Barreras",
+   "medium": "acrylic on slate",
+   "createdAt": "2026-12-11T04:48:26.807828+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8c1516c6-d781-4ca6-d9cd-dea62acca300/public",
+   "year": 2026,
+   "price": 750,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=taking-shem-drowne-apart-and-putting-him-back-together-again",
+   "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
   },
   {
    "id": "tired-yet",
@@ -242,6 +290,22 @@
    "artistUrl": "https://iris.ooo/artists/mike-chattem"
   },
   {
+   "id": "american-atrophy",
+   "slug": "american-atrophy",
+   "title": "American Atrophy",
+   "artistId": "diego-pablo-malaga",
+   "artistName": "Diego Pablo Málaga",
+   "medium": "Silk Screen and Image Transfer on Cnavas",
+   "createdAt": "2026-12-08T23:21:22.998293+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0284f399-0b2f-4c6b-15bd-956cd8a15800/public",
+   "year": 2025,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=american-atrophy",
+   "artistUrl": "https://iris.ooo/artists/diego-pablo-malaga"
+  },
+  {
    "id": "car-insurance-landing-page",
    "slug": "car-insurance-landing-page",
    "title": "Car Insurance Landing Page",
@@ -352,6 +416,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=rainbow-painting",
    "artistUrl": "https://iris.ooo/artists/margot-peer"
+  },
+  {
+   "id": "the-truth",
+   "slug": "the-truth",
+   "title": "The Truth",
+   "artistId": "dante-slomp",
+   "artistName": "Dante Slomp",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-05T18:36:35.152627+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/26e91d54-bf64-4de4-0000-d97477f95900/public",
+   "year": 2026,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-truth",
+   "artistUrl": "https://iris.ooo/artists/dante-slomp"
   },
   {
    "id": "homemade-pity-transmitter",
@@ -1840,86 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=liquid-cow-3",
    "artistUrl": "https://iris.ooo/artists/jude-larson"
-  },
-  {
-   "id": "salted-earth",
-   "slug": "salted-earth",
-   "title": "Salted Earth",
-   "artistId": "kate-freeman-cook",
-   "artistName": "Kate Freeman-Cook",
-   "medium": "stone lithograph on Rives BFK paper",
-   "createdAt": "2026-10-20T16:45:13.001283+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5343e224-1232-4805-ff3f-b613f02e1200/public",
-   "year": 2025,
-   "price": 280,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=salted-earth",
-   "artistUrl": "https://iris.ooo/artists/kate-freeman-cook"
-  },
-  {
-   "id": "on-an-otherwise-smooth-horizon-1",
-   "slug": "on-an-otherwise-smooth-horizon-1",
-   "title": "On an otherwise smooth horizon",
-   "artistId": "kate-freeman-cook",
-   "artistName": "Kate Freeman-Cook",
-   "medium": "3 color full stone lithograph on mulberry paper",
-   "createdAt": "2026-10-20T16:33:57.018797+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5c8a377e-5643-4301-f7fb-3269c1be0600/public",
-   "year": 2024,
-   "price": 180,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=on-an-otherwise-smooth-horizon-1",
-   "artistUrl": "https://iris.ooo/artists/kate-freeman-cook"
-  },
-  {
-   "id": "cinema-show",
-   "slug": "cinema-show",
-   "title": "cinema show",
-   "artistId": "raimo-gali-i-munt",
-   "artistName": "raimo galí i munt",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-20T09:42:23.245549+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b4f9c351-7916-4efb-e44d-3dbb17100700/public",
-   "year": 2026,
-   "price": 550,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=cinema-show",
-   "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
-  },
-  {
-   "id": "beers-on-raft",
-   "slug": "beers-on-raft",
-   "title": "Beers on Raft",
-   "artistId": "brookeraven",
-   "artistName": "Brooke Elizabeth Raven",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-20T02:02:20.603469+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2622dc5b-ee4d-40f4-7bb4-b4ad05b91a00/public",
-   "year": 2026,
-   "price": 900,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=beers-on-raft",
-   "artistUrl": "https://iris.ooo/artists/brookeraven"
-  },
-  {
-   "id": "risk-adrenalinesmoke-oakum-novella-maritima",
-   "slug": "risk-adrenalinesmoke-oakum-novella-maritima",
-   "title": "risk & adrenaline/smoke & oakum (novel·la marítima)",
-   "artistId": "raimo-gali-i-munt",
-   "artistName": "raimo galí i munt",
-   "medium": "oil on linen",
-   "createdAt": "2026-10-19T20:52:35.847363+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4fc8ae90-a003-4604-ca06-1b8148618b00/public",
-   "year": 2026,
-   "price": 350,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=risk-adrenalinesmoke-oakum-novella-maritima",
-   "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/marion-vail",
+ "pieces": [
+  {
+   "id": "untitled-118",
+   "slug": "untitled-118",
+   "title": "Untitled",
+   "artistId": "marion-vail",
+   "artistName": "Marion Vail",
+   "medium": "clipboard picture frame, mosaic tile, grout, vintage photo, tacks, rock, earrings, ribbon",
+   "createdAt": "2026-12-17T18:34:03.504562+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1e60148a-9fd1-40b2-134a-9736fe7aea00/public",
+   "year": 2025,
+   "price": 1275,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-118",
+   "artistUrl": "https://iris.ooo/artists/marion-vail"
+  },
+  {
+   "id": "sasha",
+   "slug": "sasha",
+   "title": "Sasha",
+   "artistId": "marion-vail",
+   "artistName": "Marion Vail",
+   "medium": "chocolate box, mosaic tile, grout, Altoids tin, tacks, stock photograph, wedding ring, pearls",
+   "createdAt": "2026-12-17T18:31:49.224481+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/728aa0f1-e44c-48e3-c521-34d6e0ced600/public",
+   "year": 2025,
+   "price": 875,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sasha",
+   "artistUrl": "https://iris.ooo/artists/marion-vail"
+  },
+  {
+   "id": "livia",
+   "slug": "livia",
+   "title": "Livia",
+   "artistId": "marion-vail",
+   "artistName": "Marion Vail",
+   "medium": "cookie tin, mosaic tile, grout, glass jar, human hair, rosaries, pearls, rosettes",
+   "createdAt": "2026-12-17T18:04:11.943184+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6e135086-a871-4b8f-0e10-6f4ebf089d00/public",
+   "year": 2025,
+   "price": 875,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=livia",
+   "artistUrl": "https://iris.ooo/artists/marion-vail"
+  }
+ ]
+}
