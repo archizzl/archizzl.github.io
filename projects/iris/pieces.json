@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "pharmakon",
+   "slug": "pharmakon",
+   "title": "Pharmakon",
+   "artistId": "juan-huerta-coello",
+   "artistName": "Juan Huerta Coello",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-18T04:50:07.574534+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3ad2911f-ab16-4b79-e7f0-7f0e947d5a00/public",
+   "year": 2025,
+   "price": 850,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pharmakon",
+   "artistUrl": "https://iris.ooo/artists/juan-huerta-coello"
+  },
+  {
    "id": "sentience-in-the-jc-penney-parking-lot",
    "slug": "sentience-in-the-jc-penney-parking-lot",
    "title": "Sentience in the JC Penney Parking Lot",
@@ -1570,6 +1586,22 @@
    "artistUrl": "https://iris.ooo/artists/dj-meisner"
   },
   {
+   "id": "relics-of-the-npce-alex-jones-signature",
+   "slug": "relics-of-the-npce-alex-jones-signature",
+   "title": "Relics of the N.P.C.E. (Alex Jones’ Signature)",
+   "artistId": "dj-meisner",
+   "artistName": "DJ Meisner",
+   "medium": "Etched platter with patina",
+   "createdAt": "2026-10-31T22:52:32.934309+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0feebd5e-938c-4f78-d184-f0a5e803b400/public",
+   "year": 2022,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-alex-jones-signature",
+   "artistUrl": "https://iris.ooo/artists/dj-meisner"
+  },
+  {
    "id": "burning-out",
    "slug": "burning-out",
    "title": "Burning out",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=risk-adrenalinesmoke-oakum-novella-maritima",
    "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
-  },
-  {
-   "id": "surf-1",
-   "slug": "surf-1",
-   "title": "Surf 1",
-   "artistId": "mila-marques",
-   "artistName": "Mila Marques",
-   "medium": "Newspaper, photograph, stickers, and acrylic paint",
-   "createdAt": "2026-10-16T17:40:27.725503+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ededac02-0f0e-4575-1d31-38c096aafb00/public",
-   "year": 2026,
-   "price": 250,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=surf-1",
-   "artistUrl": "https://iris.ooo/artists/mila-marques"
-  },
-  {
-   "id": "bunny",
-   "slug": "bunny",
-   "title": "bunny",
-   "artistId": "sarah-matthews",
-   "artistName": "sarah matthews",
-   "medium": "collage",
-   "createdAt": "2026-10-15T22:15:42.082339+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1fb39b76-10d8-4131-bf57-2f6ef47b2400/public",
-   "year": 2026,
-   "price": 350,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=bunny",
-   "artistUrl": "https://iris.ooo/artists/sarah-matthews"
   }
  ]
 }
