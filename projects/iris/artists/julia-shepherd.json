@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/julia-shepherd",
+ "pieces": [
+  {
+   "id": "is-this-heaven",
+   "slug": "is-this-heaven",
+   "title": "is this heaven?",
+   "artistId": "julia-shepherd",
+   "artistName": "Julia Shepherd",
+   "medium": "oil and colored pencil on panel",
+   "createdAt": "2026-12-14T18:31:21.273753+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/83888300-d832-4fd6-76d0-0e09a8130700/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=is-this-heaven",
+   "artistUrl": "https://iris.ooo/artists/julia-shepherd"
+  },
+  {
+   "id": "healer",
+   "slug": "healer",
+   "title": "healer",
+   "artistId": "julia-shepherd",
+   "artistName": "Julia Shepherd",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-14T18:27:05.309968+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/11e83374-1426-4519-4c9d-8efece7eed00/public",
+   "year": 2026,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=healer",
+   "artistUrl": "https://iris.ooo/artists/julia-shepherd"
+  },
+  {
+   "id": "hippocampus",
+   "slug": "hippocampus",
+   "title": "hippocampus",
+   "artistId": "julia-shepherd",
+   "artistName": "Julia Shepherd",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-14T18:22:44.186120+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ca3ac463-7582-416b-7928-d7fa3bda4800/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=hippocampus",
+   "artistUrl": "https://iris.ooo/artists/julia-shepherd"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "source": "https://iris.ooo/artists/travis-morehead",
+ "pieces": [
+  {
+   "id": "untitled-122",
+   "slug": "untitled-122",
+   "title": "untitled",
+   "artistId": "travis-morehead",
+   "artistName": "Travis Morehead",
+   "medium": "duck decoy, styrofoam cooler",
+   "createdAt": "2026-12-19T14:02:41.899385+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4d69ac84-9754-4114-4aea-a91f688c9900/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-122",
+   "artistUrl": "https://iris.ooo/artists/travis-morehead"
+  },
+  {
+   "id": "untitled-72",
+   "slug": "untitled-72",
+   "title": "untitled",
+   "artistId": "travis-morehead",
+   "artistName": "Travis Morehead",
+   "medium": "oil pastel on print reproduction from painting instructional book",
+   "createdAt": "2026-07-15T03:27:21.830288+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/32d33907-f02e-41ab-e93a-ebe959712200/public",
+   "year": 2025,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-72",
+   "artistUrl": "https://iris.ooo/artists/travis-morehead"
+  },
+  {
+   "id": "untitled-12",
+   "slug": "untitled-12",
+   "title": "untitled",
+   "artistId": "travis-morehead",
+   "artistName": "Travis Morehead",
+   "medium": "oil pastel on print reproduction from painting instructional book",
+   "createdAt": "2026-07-13T21:16:49.013056+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/92cf5aaa-1908-4851-6176-d9ff0badd100/public",
+   "year": 2025,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-12",
+   "artistUrl": "https://iris.ooo/artists/travis-morehead"
+  },
+  {
+   "id": "untitled-11",
+   "slug": "untitled-11",
+   "title": "untitled",
+   "artistId": "travis-morehead",
+   "artistName": "Travis Morehead",
+   "medium": "softball",
+   "createdAt": "2025-12-31T23:15:55.800429+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2d0d1783-1b2d-44f2-645f-25f4221cc200/public",
+   "year": 2024,
+   "price": 150,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-11",
+   "artistUrl": "https://iris.ooo/artists/travis-morehead"
+  }
+ ]
+}

@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "untitled-122",
+   "slug": "untitled-122",
+   "title": "untitled",
+   "artistId": "travis-morehead",
+   "artistName": "Travis Morehead",
+   "medium": "duck decoy, styrofoam cooler",
+   "createdAt": "2026-12-19T14:02:41.899385+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4d69ac84-9754-4114-4aea-a91f688c9900/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-122",
+   "artistUrl": "https://iris.ooo/artists/travis-morehead"
+  },
+  {
    "id": "distant-iteration-1123-with-ben-french",
    "slug": "distant-iteration-1123-with-ben-french",
    "title": "Distant Iteration, 11/23 (with Ben French)",
@@ -112,6 +128,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=anatomy-of-a-life-well-spent-elevation-drawing",
    "artistUrl": "https://iris.ooo/artists/victoria-reshetnikov"
+  },
+  {
+   "id": "is-this-heaven",
+   "slug": "is-this-heaven",
+   "title": "is this heaven?",
+   "artistId": "julia-shepherd",
+   "artistName": "Julia Shepherd",
+   "medium": "oil and colored pencil on panel",
+   "createdAt": "2026-12-14T18:31:21.273753+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/83888300-d832-4fd6-76d0-0e09a8130700/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=is-this-heaven",
+   "artistUrl": "https://iris.ooo/artists/julia-shepherd"
   },
   {
    "id": "every-love-story-is-a-ghost-story",
@@ -1314,6 +1346,22 @@
    "artistUrl": "https://iris.ooo/artists/danielleco"
   },
   {
+   "id": "every-image-i-ever-was-07",
+   "slug": "every-image-i-ever-was-07",
+   "title": "Every Image I Ever Was 07",
+   "artistId": "maybekai",
+   "artistName": "Kai Miller",
+   "medium": "pigment print",
+   "createdAt": "2026-11-10T20:17:47.371378+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2a9281bb-522a-4949-14f0-0f37157ddf00/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-07",
+   "artistUrl": "https://iris.ooo/artists/maybekai"
+  },
+  {
    "id": "every-image-i-ever-was-06",
    "slug": "every-image-i-ever-was-06",
    "title": "Every Image I Ever Was 06",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=sweat-i",
    "artistUrl": "https://iris.ooo/artists/amira-priest"
-  },
-  {
-   "id": "three-figures",
-   "slug": "three-figures",
-   "title": "three figures",
-   "artistId": "amira-priest",
-   "artistName": "Amira Priest",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-22T18:05:56.244184+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/d80554ed-577c-46a0-e6f5-9c75e33c3e00/public",
-   "year": 2026,
-   "price": 2890,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=three-figures",
-   "artistUrl": "https://iris.ooo/artists/amira-priest"
-  },
-  {
-   "id": "the-crystal-ship",
-   "slug": "the-crystal-ship",
-   "title": "the crystal ship",
-   "artistId": "raimo-gali-i-munt",
-   "artistName": "raimo galí i munt",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-21T11:39:32.185841+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ebb2f71d-6fcd-4d98-c238-d9c2b514a500/public",
-   "year": 2025,
-   "price": 360,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=the-crystal-ship",
-   "artistUrl": "https://iris.ooo/artists/raimo-gali-i-munt"
-  },
-  {
-   "id": "dog-hunched-over-2",
-   "slug": "dog-hunched-over-2",
-   "title": "Dog Hunched Over 2",
-   "artistId": "jude-larson",
-   "artistName": "Jude Larson",
-   "medium": "Acrylic on panel",
-   "createdAt": "2026-10-20T18:17:48.843681+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ba7053bb-d658-48f8-4d18-cf263e6b4f00/public",
-   "year": 2026,
-   "price": 700,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=dog-hunched-over-2",
-   "artistUrl": "https://iris.ooo/artists/jude-larson"
   }
  ]
 }
