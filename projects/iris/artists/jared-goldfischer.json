@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/jared-goldfischer",
  "pieces": [
   {
+   "id": "pelomyxa-palustris",
+   "slug": "pelomyxa-palustris",
+   "title": "Pelomyxa palustris",
+   "artistId": "jared-goldfischer",
+   "artistName": "Jared Goldfischer",
+   "medium": "ceramic in 1:64 monster jam toy",
+   "createdAt": "2026-12-19T23:43:55.565620+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f293c029-b69b-4de3-5e94-138d67b7b700/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pelomyxa-palustris",
+   "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
+  },
+  {
    "id": "diatom-ii",
    "slug": "diatom-ii",
    "title": "Diatom II",
