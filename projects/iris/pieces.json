@@ -498,6 +498,22 @@
    "artistUrl": "https://iris.ooo/artists/klara-vertes"
   },
   {
+   "id": "audrey",
+   "slug": "audrey",
+   "title": "Audrey",
+   "artistId": "phoebe-s-krebs",
+   "artistName": "Phoebe Krebs",
+   "medium": "Photography",
+   "createdAt": "2026-12-04T21:29:02.836793+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2eca9a84-d816-4787-6492-07fa3ac32900/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=audrey",
+   "artistUrl": "https://iris.ooo/artists/phoebe-s-krebs"
+  },
+  {
    "id": "magnet",
    "slug": "magnet",
    "title": "Magnet",
@@ -911,6 +927,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=play-17",
+   "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
+  },
+  {
+   "id": "rain-shadow-in-kansas",
+   "slug": "rain-shadow-in-kansas",
+   "title": "Rain Shadow in Kansas",
+   "artistId": "elena-aurelia-gonzalez-roblee",
+   "artistName": "Elena Aurelia Gonzalez Roblee",
+   "medium": "Oil pastel and pencil on linen",
+   "createdAt": "2026-11-19T19:35:10.745703+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/aeb1037f-0314-4a10-5f9a-9894f080b700/public",
+   "year": 2026,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=rain-shadow-in-kansas",
    "artistUrl": "https://iris.ooo/artists/elena-aurelia-gonzalez-roblee"
   },
   {
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=cupid-shuffle",
    "artistUrl": "https://iris.ooo/artists/brookeraven"
-  },
-  {
-   "id": "sweat-iii",
-   "slug": "sweat-iii",
-   "title": "sweat (III)",
-   "artistId": "amira-priest",
-   "artistName": "Amira Priest",
-   "medium": "oil on hardboard panel",
-   "createdAt": "2026-10-22T18:23:11.645042+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/bb3efdae-48b4-4c31-efb0-bca12132a400/public",
-   "year": 2026,
-   "price": 800,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=sweat-iii",
-   "artistUrl": "https://iris.ooo/artists/amira-priest"
-  },
-  {
-   "id": "sweat-i",
-   "slug": "sweat-i",
-   "title": "sweat (I)",
-   "artistId": "amira-priest",
-   "artistName": "Amira Priest",
-   "medium": "oil on hardboard panel",
-   "createdAt": "2026-10-22T18:16:27.777185+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/60e792fe-4cdd-42b5-73d6-c7c865e4c100/public",
-   "year": 2026,
-   "price": 800,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=sweat-i",
-   "artistUrl": "https://iris.ooo/artists/amira-priest"
   }
  ]
 }
