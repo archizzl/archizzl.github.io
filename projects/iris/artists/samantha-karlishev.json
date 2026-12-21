@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/samantha-karlishev",
+ "pieces": [
+  {
+   "id": "cornucopia",
+   "slug": "cornucopia",
+   "title": "Cornucopia",
+   "artistId": "samantha-karlishev",
+   "artistName": "Samantha Karlishev",
+   "medium": "glazed ceramic stoneware",
+   "createdAt": "2026-12-16T23:28:53.059275+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e250158c-af54-4cf1-da0a-2f4e180cf600/public",
+   "year": 2025,
+   "price": 1160,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cornucopia",
+   "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
+  },
+  {
+   "id": "ode-to-sound",
+   "slug": "ode-to-sound",
+   "title": "Ode to Sound",
+   "artistId": "samantha-karlishev",
+   "artistName": "Samantha Karlishev",
+   "medium": "glazed ceramic stoneware",
+   "createdAt": "2026-12-16T23:18:22.419905+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/fc336620-9475-44b6-be4c-3b5a0d3cfe00/public",
+   "year": 2025,
+   "price": 1530,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ode-to-sound",
+   "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
+  }
+ ]
+}

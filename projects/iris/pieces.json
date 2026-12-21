@@ -98,6 +98,22 @@
    "artistUrl": "https://iris.ooo/artists/marion-vail"
   },
   {
+   "id": "cornucopia",
+   "slug": "cornucopia",
+   "title": "Cornucopia",
+   "artistId": "samantha-karlishev",
+   "artistName": "Samantha Karlishev",
+   "medium": "glazed ceramic stoneware",
+   "createdAt": "2026-12-16T23:28:53.059275+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e250158c-af54-4cf1-da0a-2f4e180cf600/public",
+   "year": 2025,
+   "price": 1160,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cornucopia",
+   "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
+  },
+  {
    "id": "a-boy",
    "slug": "a-boy",
    "title": "a boy",
@@ -880,6 +896,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=happy-to-be-here",
    "artistUrl": "https://iris.ooo/artists/kate-sherman"
+  },
+  {
+   "id": "rubrik",
+   "slug": "rubrik",
+   "title": "Rubrik",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Oil pastel and collage on paper artists' frame",
+   "createdAt": "2026-11-22T17:31:51.889967+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0d391300-99a7-4d28-fbf4-1d78b9ab1800/public",
+   "year": 2025,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=rubrik",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
   },
   {
    "id": "hole-painting-1",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-prophet",
    "artistUrl": "https://iris.ooo/artists/jake-bowen"
-  },
-  {
-   "id": "stella-and-a-dandelion",
-   "slug": "stella-and-a-dandelion",
-   "title": "Stella and a Dandelion",
-   "artistId": "lula-georgiadis",
-   "artistName": "Lula Georgiadis",
-   "medium": "Oil on Canvas",
-   "createdAt": "2026-10-23T01:21:10.237913+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/711d1cf6-0176-4d6a-d7a5-e97f5fffcc00/public",
-   "year": 2025,
-   "price": 3500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=stella-and-a-dandelion",
-   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
-  },
-  {
-   "id": "orange-sun",
-   "slug": "orange-sun",
-   "title": "Orange Sun",
-   "artistId": "lula-georgiadis",
-   "artistName": "Lula Georgiadis",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-10-23T01:02:07.824782+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/7cf1f00a-7c6e-49f8-e66e-1140b24ac900/public",
-   "year": 2025,
-   "price": 6000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=orange-sun",
-   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
   }
  ]
 }
