@@ -1,0 +1,69 @@
+{
+ "source": "https://iris.ooo/artists/diego-lozano",
+ "pieces": [
+  {
+   "id": "cupid-resting",
+   "slug": "cupid-resting",
+   "title": "Cupid Resting",
+   "artistId": "diego-lozano",
+   "artistName": "Diego Lozano",
+   "medium": "Clay, acrylic paint",
+   "createdAt": "2026-12-18T21:01:24.226521+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f8b54926-886f-43b3-9855-f76e712c4000/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cupid-resting",
+   "artistUrl": "https://iris.ooo/artists/diego-lozano"
+  },
+  {
+   "id": "picnic",
+   "slug": "picnic",
+   "title": "Picnic",
+   "artistId": "diego-lozano",
+   "artistName": "Diego Lozano",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-17T21:00:05.491147+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b22419ea-4f09-4cd4-2aba-31bc5bd17f00/public",
+   "year": 2024,
+   "price": 950,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=picnic",
+   "artistUrl": "https://iris.ooo/artists/diego-lozano"
+  },
+  {
+   "id": "boy-flying",
+   "slug": "boy-flying",
+   "title": "Boy Flying",
+   "artistId": "diego-lozano",
+   "artistName": "Diego Lozano",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-17T20:51:07.963008+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/92b3cac7-703a-4040-ca57-c24a9c44e800/public",
+   "year": 2026,
+   "price": 550,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=boy-flying",
+   "artistUrl": "https://iris.ooo/artists/diego-lozano"
+  },
+  {
+   "id": "pool-hall-1",
+   "slug": "pool-hall-1",
+   "title": "Pool Hall",
+   "artistId": "diego-lozano",
+   "artistName": "Diego Lozano",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-17T20:17:01.293859+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/de8dcbbd-00d0-46ee-ba4f-40a4dd9b7700/public",
+   "year": 2022,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pool-hall-1",
+   "artistUrl": "https://iris.ooo/artists/diego-lozano"
+  }
+ ]
+}

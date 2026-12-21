@@ -50,6 +50,22 @@
    "artistUrl": "https://iris.ooo/artists/juan-huerta-coello"
   },
   {
+   "id": "boy-flying",
+   "slug": "boy-flying",
+   "title": "Boy Flying",
+   "artistId": "diego-lozano",
+   "artistName": "Diego Lozano",
+   "medium": "Acrylic on canvas",
+   "createdAt": "2026-12-17T20:51:07.963008+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/92b3cac7-703a-4040-ca57-c24a9c44e800/public",
+   "year": 2026,
+   "price": 550,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=boy-flying",
+   "artistUrl": "https://iris.ooo/artists/diego-lozano"
+  },
+  {
    "id": "sentience-in-the-jc-penney-parking-lot",
    "slug": "sentience-in-the-jc-penney-parking-lot",
    "title": "Sentience in the JC Penney Parking Lot",
@@ -80,6 +96,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=sasha",
    "artistUrl": "https://iris.ooo/artists/marion-vail"
+  },
+  {
+   "id": "a-boy",
+   "slug": "a-boy",
+   "title": "a boy",
+   "artistId": "eli-weinstein",
+   "artistName": "Eli Weinstein",
+   "medium": "papier-mâché & acrylic paint",
+   "createdAt": "2026-12-16T18:28:57.343101+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5465ee9d-f73f-415a-461c-f06c985bf800/public",
+   "year": 2026,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=a-boy",
+   "artistUrl": "https://iris.ooo/artists/eli-weinstein"
   },
   {
    "id": "yellow-screen",
@@ -480,6 +512,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-truth",
    "artistUrl": "https://iris.ooo/artists/dante-slomp"
+  },
+  {
+   "id": "eagleprint",
+   "slug": "eagleprint",
+   "title": "eagleprint",
+   "artistId": "klara-vertes",
+   "artistName": "Klara Vertes",
+   "medium": "graphite, fingerprints, copper frame, and wax on panel",
+   "createdAt": "2026-12-05T05:49:16.960742+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/07b3223e-9b69-4b2c-a3eb-a76c1fa62e00/public",
+   "year": 2023,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=eagleprint",
+   "artistUrl": "https://iris.ooo/artists/klara-vertes"
   },
   {
    "id": "homemade-pity-transmitter",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=orange-sun",
    "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
-  },
-  {
-   "id": "opal",
-   "slug": "opal",
-   "title": "Opal",
-   "artistId": "lula-georgiadis",
-   "artistName": "Lula Georgiadis",
-   "medium": "Oil on Wood",
-   "createdAt": "2026-10-23T00:48:50.368345+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/45d90f44-7741-44ea-a2c0-fac14442de00/public",
-   "year": 2026,
-   "price": 2500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=opal",
-   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
-  },
-  {
-   "id": "icon",
-   "slug": "icon",
-   "title": "Icon",
-   "artistId": "lula-georgiadis",
-   "artistName": "Lula Georgiadis",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-10-23T00:33:33.769206+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ca5b1ef7-2f64-425e-bb0e-839762dac800/public",
-   "year": 2026,
-   "price": 2000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=icon",
-   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
-  },
-  {
-   "id": "cupid-shuffle",
-   "slug": "cupid-shuffle",
-   "title": "Cupid Shuffle",
-   "artistId": "brookeraven",
-   "artistName": "Brooke Elizabeth Raven",
-   "medium": "oil on canvas",
-   "createdAt": "2026-10-22T20:02:46.423804+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/f9b7f700-a339-4dac-f729-2221c82ead00/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=cupid-shuffle",
-   "artistUrl": "https://iris.ooo/artists/brookeraven"
   }
  ]
 }

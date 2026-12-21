@@ -77,7 +77,7 @@
    "year": 2026,
    "price": 100,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=phytoplankton",
    "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
