@@ -18,22 +18,6 @@
    "artistUrl": "https://iris.ooo/artists/claire-schlaikjer"
   },
   {
-   "id": "thirteen-bears",
-   "slug": "thirteen-bears",
-   "title": "Thirteen Bears",
-   "artistId": "claire-schlaikjer",
-   "artistName": "Claire Schlaikjer",
-   "medium": "Oil on panel",
-   "createdAt": "2025-12-29T04:49:31.339875+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/88dee625-65a5-44e5-7fb4-34d9f3c84e00/public",
-   "year": 2025,
-   "price": 950,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=thirteen-bears",
-   "artistUrl": "https://iris.ooo/artists/claire-schlaikjer"
-  },
-  {
    "id": "exactly-the-same",
    "slug": "exactly-the-same",
    "title": "Exactly The Same",
