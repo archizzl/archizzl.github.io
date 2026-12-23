@@ -18,9 +18,9 @@
    "artistUrl": "https://iris.ooo/artists/ruby-phillips"
   },
   {
-   "id": "untitled-102",
-   "slug": "untitled-102",
-   "title": "Untitled",
+   "id": "riddles",
+   "slug": "riddles",
+   "title": "Riddles",
    "artistId": "ruby-phillips",
    "artistName": "Ruby Phillips",
    "medium": "oil and charcoal on back of mirror",
@@ -30,7 +30,7 @@
    "price": 1380,
    "offersOnly": false,
    "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-102",
+   "url": "https://iris.ooo/artwork?id=riddles",
    "artistUrl": "https://iris.ooo/artists/ruby-phillips"
   }
  ]
