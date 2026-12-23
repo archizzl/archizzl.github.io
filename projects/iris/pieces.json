@@ -1202,6 +1202,22 @@
    "artistUrl": "https://iris.ooo/artists/josh-alford"
   },
   {
+   "id": "target-array",
+   "slug": "target-array",
+   "title": "Target Array",
+   "artistId": "josh-alford",
+   "artistName": "Josh Alford",
+   "medium": "Colored pencil on paper in artists' frame",
+   "createdAt": "2026-11-15T15:45:32.349499+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/af11b5be-aef7-444d-1a63-e647c05e2400/public",
+   "year": 2025,
+   "price": 650,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=target-array",
+   "artistUrl": "https://iris.ooo/artists/josh-alford"
+  },
+  {
    "id": "isaac-wood-singing-say-it-aint-so-by-weezer-at-haldern",
    "slug": "isaac-wood-singing-say-it-aint-so-by-weezer-at-haldern",
    "title": "Isaac Wood singing ''Say It Ain't So'' by Weezer at Haldern",
@@ -1904,22 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=tattoo-1",
    "artistUrl": "https://iris.ooo/artists/primo-ledeboer-gill"
-  },
-  {
-   "id": "mating-rituals",
-   "slug": "mating-rituals",
-   "title": "Mating Rituals",
-   "artistId": "bernara-rustam",
-   "artistName": "Bernara Rustam",
-   "medium": "Acrylics on canvas",
-   "createdAt": "2026-10-25T19:48:20.218868+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/42fb6df8-3dc3-487d-00f1-fc3944d31800/public",
-   "year": 2025,
-   "price": 750,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=mating-rituals",
-   "artistUrl": "https://iris.ooo/artists/bernara-rustam"
   }
  ]
 }
