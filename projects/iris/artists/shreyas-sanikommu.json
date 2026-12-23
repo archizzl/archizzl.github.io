@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/shreyas-sanikommu",
+ "pieces": [
+  {
+   "id": "firework-blue",
+   "slug": "firework-blue",
+   "title": "Firework (Blue)",
+   "artistId": "shreyas-sanikommu",
+   "artistName": "Shreyas Sanikommu",
+   "medium": "Oil on linen",
+   "createdAt": "2026-12-13T23:41:24.465834+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2f0b75e0-ba91-4d4c-cf41-276deeff4900/public",
+   "year": 2026,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=firework-blue",
+   "artistUrl": "https://iris.ooo/artists/shreyas-sanikommu"
+  }
+ ]
+}

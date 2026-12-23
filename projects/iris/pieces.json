@@ -114,6 +114,22 @@
    "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
   },
   {
+   "id": "new-york-nights",
+   "slug": "new-york-nights",
+   "title": "new york nights",
+   "artistId": "eli-weinstein",
+   "artistName": "Eli Weinstein",
+   "medium": "steel wire",
+   "createdAt": "2026-12-16T18:45:36.704404+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8c85df9c-72d2-4b10-0381-b1943ac63000/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=new-york-nights",
+   "artistUrl": "https://iris.ooo/artists/eli-weinstein"
+  },
+  {
    "id": "a-boy",
    "slug": "a-boy",
    "title": "a boy",
@@ -192,6 +208,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=is-this-heaven",
    "artistUrl": "https://iris.ooo/artists/julia-shepherd"
+  },
+  {
+   "id": "firework-blue",
+   "slug": "firework-blue",
+   "title": "Firework (Blue)",
+   "artistId": "shreyas-sanikommu",
+   "artistName": "Shreyas Sanikommu",
+   "medium": "Oil on linen",
+   "createdAt": "2026-12-13T23:41:24.465834+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2f0b75e0-ba91-4d4c-cf41-276deeff4900/public",
+   "year": 2026,
+   "price": 450,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=firework-blue",
+   "artistUrl": "https://iris.ooo/artists/shreyas-sanikommu"
   },
   {
    "id": "every-love-story-is-a-ghost-story",
@@ -288,6 +320,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=tired-yet",
    "artistUrl": "https://iris.ooo/artists/travis-don-warner"
+  },
+  {
+   "id": "the-right-road-all-confounded-with-the-wrong",
+   "slug": "the-right-road-all-confounded-with-the-wrong",
+   "title": "The Right Road All Confounded With The Wrong",
+   "artistId": "maxwell-kane",
+   "artistName": "Maxwell Kane",
+   "medium": "Oil on Wood Panel",
+   "createdAt": "2026-12-10T21:15:09.565176+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3f3eb52a-44a9-4f9b-24fb-c7519a37ab00/public",
+   "year": 2023,
+   "price": 1000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-right-road-all-confounded-with-the-wrong",
+   "artistUrl": "https://iris.ooo/artists/maxwell-kane"
   },
   {
    "id": "croc-lake-cave-path",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=relics-of-the-npce-bank-of-credit-and-commerce-international",
    "artistUrl": "https://iris.ooo/artists/dj-meisner"
-  },
-  {
-   "id": "relics-of-the-npce-alex-jones-signature",
-   "slug": "relics-of-the-npce-alex-jones-signature",
-   "title": "Relics of the N.P.C.E. (Alex Jones’ Signature)",
-   "artistId": "dj-meisner",
-   "artistName": "DJ Meisner",
-   "medium": "Etched platter with patina",
-   "createdAt": "2026-10-31T22:52:32.934309+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0feebd5e-938c-4f78-d184-f0a5e803b400/public",
-   "year": 2022,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-alex-jones-signature",
-   "artistUrl": "https://iris.ooo/artists/dj-meisner"
-  },
-  {
-   "id": "burning-out",
-   "slug": "burning-out",
-   "title": "Burning out",
-   "artistId": "sam-anglum-1",
-   "artistName": "Sam Anglum",
-   "medium": "Acrylic on canvas",
-   "createdAt": "2026-10-27T23:57:28.533056+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/495d58e4-8faa-4bf2-bdfc-8641f7190900/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=burning-out",
-   "artistUrl": "https://iris.ooo/artists/sam-anglum-1"
-  },
-  {
-   "id": "tattoo-1",
-   "slug": "tattoo-1",
-   "title": "Tattoo 1",
-   "artistId": "primo-ledeboer-gill",
-   "artistName": "primo Ledeboer Gill",
-   "medium": "Acrylic on Canvas",
-   "createdAt": "2026-10-27T17:47:10.335875+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ded5404c-b4bf-4cf5-16ce-da4bcf4c1900/public",
-   "year": 2026,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=tattoo-1",
-   "artistUrl": "https://iris.ooo/artists/primo-ledeboer-gill"
   }
  ]
 }

@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/maxwell-kane",
+ "pieces": [
+  {
+   "id": "wings",
+   "slug": "wings",
+   "title": "Wings",
+   "artistId": "maxwell-kane",
+   "artistName": "Maxwell Kane",
+   "medium": "Oil on Wood",
+   "createdAt": "2026-12-11T17:00:54.949143+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/74833438-aefa-40e4-a279-984e6f4a4200/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": true,
+   "url": "https://iris.ooo/artwork?id=wings",
+   "artistUrl": "https://iris.ooo/artists/maxwell-kane"
+  },
+  {
+   "id": "the-right-road-all-confounded-with-the-wrong",
+   "slug": "the-right-road-all-confounded-with-the-wrong",
+   "title": "The Right Road All Confounded With The Wrong",
+   "artistId": "maxwell-kane",
+   "artistName": "Maxwell Kane",
+   "medium": "Oil on Wood Panel",
+   "createdAt": "2026-12-10T21:15:09.565176+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3f3eb52a-44a9-4f9b-24fb-c7519a37ab00/public",
+   "year": 2023,
+   "price": 1000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-right-road-all-confounded-with-the-wrong",
+   "artistUrl": "https://iris.ooo/artists/maxwell-kane"
+  }
+ ]
+}
