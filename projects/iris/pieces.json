@@ -98,6 +98,22 @@
    "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
   {
+   "id": "hospitality",
+   "slug": "hospitality",
+   "title": "Hospitality",
+   "artistId": "alma-reiss-navarre",
+   "artistName": "Alma Reiss-Navarre",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-17T22:30:17.666794+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0692ebd5-f4a2-46f5-78fe-47cd1bd1c600/public",
+   "year": 2025,
+   "price": 900,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=hospitality",
+   "artistUrl": "https://iris.ooo/artists/alma-reiss-navarre"
+  },
+  {
    "id": "boy-flying",
    "slug": "boy-flying",
    "title": "Boy Flying",
@@ -432,6 +448,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-right-road-all-confounded-with-the-wrong",
    "artistUrl": "https://iris.ooo/artists/maxwell-kane"
+  },
+  {
+   "id": "devil-tha-wheel",
+   "slug": "devil-tha-wheel",
+   "title": "devil @ tha wheel",
+   "artistId": "thomas-lewis",
+   "artistName": "Thomas Lewis",
+   "medium": "ceramic",
+   "createdAt": "2026-12-09T22:06:45.340694+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5c52701c-56e3-4866-a27e-d6193884b600/public",
+   "year": 2024,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=devil-tha-wheel",
+   "artistUrl": "https://iris.ooo/artists/thomas-lewis"
   },
   {
    "id": "croc-lake-cave-path",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=soil-from-the-winter-ad-1221",
    "artistUrl": "https://iris.ooo/artists/emptysource"
-  },
-  {
-   "id": "catskills",
-   "slug": "catskills",
-   "title": "catskills",
-   "artistId": "walker-smith",
-   "artistName": "walker smith",
-   "medium": "oil on canvas",
-   "createdAt": "2026-11-04T21:27:48.980514+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4e665183-1fc9-4f1e-0df0-b88689add600/public",
-   "year": 2026,
-   "price": 780,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=catskills",
-   "artistUrl": "https://iris.ooo/artists/walker-smith"
-  },
-  {
-   "id": "vestigial",
-   "slug": "vestigial",
-   "title": "vestigial",
-   "artistId": "walker-smith",
-   "artistName": "walker smith",
-   "medium": "oil and molding paste on sculpted board",
-   "createdAt": "2026-11-04T21:19:58.707407+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ab0279a2-5849-4e7f-2563-338650f27d00/public",
-   "year": 2025,
-   "price": 520,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=vestigial",
-   "artistUrl": "https://iris.ooo/artists/walker-smith"
   }
  ]
 }
