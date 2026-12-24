@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/beau-carnes",
+ "pieces": [
+  {
+   "id": "seance",
+   "slug": "seance",
+   "title": "Seance",
+   "artistId": "beau-carnes",
+   "artistName": "Beau Carnes",
+   "medium": "Oil on Linen",
+   "createdAt": "2026-12-20T19:25:42.754688+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/28ca7766-ec28-485d-f8ec-1b6e4956ab00/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=seance",
+   "artistUrl": "https://iris.ooo/artists/beau-carnes"
+  },
+  {
+   "id": "cascade",
+   "slug": "cascade",
+   "title": "Cascade",
+   "artistId": "beau-carnes",
+   "artistName": "Beau Carnes",
+   "medium": "Oil on Canvas",
+   "createdAt": "2026-12-20T19:23:03.859600+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0f3b021f-4648-4592-0166-06c3e2cd2f00/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cascade",
+   "artistUrl": "https://iris.ooo/artists/beau-carnes"
+  }
+ ]
+}

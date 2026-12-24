@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "cascade",
+   "slug": "cascade",
+   "title": "Cascade",
+   "artistId": "beau-carnes",
+   "artistName": "Beau Carnes",
+   "medium": "Oil on Canvas",
+   "createdAt": "2026-12-20T19:23:03.859600+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0f3b021f-4648-4592-0166-06c3e2cd2f00/public",
+   "year": 2026,
+   "price": 300,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cascade",
+   "artistUrl": "https://iris.ooo/artists/beau-carnes"
+  },
+  {
    "id": "untitled-122",
    "slug": "untitled-122",
    "title": "untitled",
@@ -96,6 +112,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=sasha",
    "artistUrl": "https://iris.ooo/artists/marion-vail"
+  },
+  {
+   "id": "all-can-be-forgotten-1",
+   "slug": "all-can-be-forgotten-1",
+   "title": "All Can Be Forgotten",
+   "artistId": "frazer-james-robertson",
+   "artistName": "Frazer Robertson",
+   "medium": "Pen and ink / toned paper on wooden panel",
+   "createdAt": "2026-12-17T17:33:51.003643+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/b162cc50-995d-4832-bad4-a15e8a32df00/public",
+   "year": 2026,
+   "price": 200,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=all-can-be-forgotten-1",
+   "artistUrl": "https://iris.ooo/artists/frazer-james-robertson"
   },
   {
    "id": "cornucopia",
@@ -207,6 +239,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=is-this-heaven",
+   "artistUrl": "https://iris.ooo/artists/julia-shepherd"
+  },
+  {
+   "id": "healer",
+   "slug": "healer",
+   "title": "healer",
+   "artistId": "julia-shepherd",
+   "artistName": "Julia Shepherd",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-14T18:27:05.309968+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/11e83374-1426-4519-4c9d-8efece7eed00/public",
+   "year": 2026,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=healer",
    "artistUrl": "https://iris.ooo/artists/julia-shepherd"
   },
   {
@@ -447,6 +495,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=american-atrophy",
+   "artistUrl": "https://iris.ooo/artists/diego-pablo-malaga"
+  },
+  {
+   "id": "catnap",
+   "slug": "catnap",
+   "title": "Catnap",
+   "artistId": "diego-pablo-malaga",
+   "artistName": "Diego Pablo Málaga",
+   "medium": "Oil Paint on Printed Canvas",
+   "createdAt": "2026-12-08T23:18:15.892163+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3e550b96-4efb-4c06-e70d-dfa30ec8cb00/public",
+   "year": 2025,
+   "price": 850,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=catnap",
    "artistUrl": "https://iris.ooo/artists/diego-pablo-malaga"
   },
   {
@@ -1856,70 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=behind-you",
    "artistUrl": "https://iris.ooo/artists/jennaferayo"
-  },
-  {
-   "id": "skybody",
-   "slug": "skybody",
-   "title": "sky/body",
-   "artistId": "charlie-lange",
-   "artistName": "Charlie Lange",
-   "medium": "colored pencil on cradled wood panel",
-   "createdAt": "2026-11-02T16:24:55.418050+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/433277e8-4cc1-4138-dbf1-64567898c600/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=skybody",
-   "artistUrl": "https://iris.ooo/artists/charlie-lange"
-  },
-  {
-   "id": "relics-of-the-npce-five-eyes-astroturf-map",
-   "slug": "relics-of-the-npce-five-eyes-astroturf-map",
-   "title": "Relics of the N.P.C.E. (Five Eyes Astroturf Map)",
-   "artistId": "dj-meisner",
-   "artistName": "DJ Meisner",
-   "medium": "Etched platter with patina",
-   "createdAt": "2026-10-31T22:54:04.931192+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ba9451c6-3d87-4ed3-53ba-5e660359aa00/public",
-   "year": 2022,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-five-eyes-astroturf-map",
-   "artistUrl": "https://iris.ooo/artists/dj-meisner"
-  },
-  {
-   "id": "relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
-   "slug": "relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
-   "title": "Relics of the N.P.C.E. (Jeffrey Epstein’s Birth Chart, recovered in Wuhan)",
-   "artistId": "dj-meisner",
-   "artistName": "DJ Meisner",
-   "medium": "Etched platter with patina",
-   "createdAt": "2026-10-31T22:53:28.702626+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ecb3d71d-4f12-4648-7a95-47da05782700/public",
-   "year": 2022,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-jeffrey-epsteins-birth-chart-recovered-in-wuhan",
-   "artistUrl": "https://iris.ooo/artists/dj-meisner"
-  },
-  {
-   "id": "relics-of-the-npce-bank-of-credit-and-commerce-international",
-   "slug": "relics-of-the-npce-bank-of-credit-and-commerce-international",
-   "title": "Relics of the N.P.C.E. (Bank of Credit and Commerce International)",
-   "artistId": "dj-meisner",
-   "artistName": "DJ Meisner",
-   "medium": "Etched platter with patina",
-   "createdAt": "2026-10-31T22:53:00.242339+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/05c54d7a-eb97-42a8-ecb9-d5696de33f00/public",
-   "year": 2022,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=relics-of-the-npce-bank-of-credit-and-commerce-international",
-   "artistUrl": "https://iris.ooo/artists/dj-meisner"
   }
  ]
 }
