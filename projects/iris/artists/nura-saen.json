@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/nura-saen",
+ "pieces": [
+  {
+   "id": "the-work-of-art",
+   "slug": "the-work-of-art",
+   "title": "the work of art",
+   "artistId": "nura-saen",
+   "artistName": "Nura Saen",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-21T22:50:32.010222+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6aea37b5-206f-4569-2048-0f5776b36a00/public",
+   "year": 2026,
+   "price": 199,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-work-of-art",
+   "artistUrl": "https://iris.ooo/artists/nura-saen"
+  }
+ ]
+}

@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "the-work-of-art",
+   "slug": "the-work-of-art",
+   "title": "the work of art",
+   "artistId": "nura-saen",
+   "artistName": "Nura Saen",
+   "medium": "oil on canvas",
+   "createdAt": "2026-12-21T22:50:32.010222+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6aea37b5-206f-4569-2048-0f5776b36a00/public",
+   "year": 2026,
+   "price": 199,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-work-of-art",
+   "artistUrl": "https://iris.ooo/artists/nura-saen"
+  },
+  {
    "id": "cascade",
    "slug": "cascade",
    "title": "Cascade",
@@ -64,6 +80,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=pharmakon",
    "artistUrl": "https://iris.ooo/artists/juan-huerta-coello"
+  },
+  {
+   "id": "diatom-ii",
+   "slug": "diatom-ii",
+   "title": "Diatom II",
+   "artistId": "jared-goldfischer",
+   "artistName": "Jared Goldfischer",
+   "medium": "ceramic on modified 1:64 monster truck toy",
+   "createdAt": "2026-12-18T00:34:30.086461+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/cccb2e9a-6c6b-4a36-db9a-79661f2b5700/public",
+   "year": 2026,
+   "price": 150,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=diatom-ii",
+   "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
   {
    "id": "boy-flying",
@@ -352,6 +384,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=taking-shem-drowne-apart-and-putting-him-back-together-again",
    "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
+  },
+  {
+   "id": "but-caging-communication-is-tradition",
+   "slug": "but-caging-communication-is-tradition",
+   "title": "But Caging Communication is Tradition",
+   "artistId": "travis-don-warner",
+   "artistName": "Travis Don Warner",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-10T22:35:36.859120+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/05b0312e-acec-498d-318a-cda8bcc5f000/public",
+   "year": 2024,
+   "price": 900,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=but-caging-communication-is-tradition",
+   "artistUrl": "https://iris.ooo/artists/travis-don-warner"
   },
   {
    "id": "tired-yet",
@@ -1250,6 +1298,22 @@
    "artistUrl": "https://iris.ooo/artists/ruby-phillips"
   },
   {
+   "id": "riddles",
+   "slug": "riddles",
+   "title": "Riddles",
+   "artistId": "ruby-phillips",
+   "artistName": "Ruby Phillips",
+   "medium": "oil and charcoal on back of mirror",
+   "createdAt": "2026-11-16T22:49:26.327466+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3fc92288-9293-40b6-5256-8adb87b83200/public",
+   "year": 2026,
+   "price": 1380,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=riddles",
+   "artistUrl": "https://iris.ooo/artists/ruby-phillips"
+  },
+  {
    "id": "birthright",
    "slug": "birthright",
    "title": "Birthright",
@@ -1856,70 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=vestigial",
    "artistUrl": "https://iris.ooo/artists/walker-smith"
-  },
-  {
-   "id": "the-station-1",
-   "slug": "the-station-1",
-   "title": "The Station",
-   "artistId": "emerson-gianni-dellaero",
-   "artistName": "Emerson Gianni Dellaero",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-11-04T21:10:55.165614+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2a8d86df-69e7-4f33-2eb8-e62b2f06dc00/public",
-   "year": 2026,
-   "price": 1000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=the-station-1",
-   "artistUrl": "https://iris.ooo/artists/emerson-gianni-dellaero"
-  },
-  {
-   "id": "disobedient-mouths",
-   "slug": "disobedient-mouths",
-   "title": "Disobedient Mouths",
-   "artistId": "siri-burt",
-   "artistName": "Siri Burt",
-   "medium": "Porcelain",
-   "createdAt": "2026-11-03T02:41:38.508988+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/39d0b0f6-c1fc-40d3-d76a-c992efbc5c00/public",
-   "year": 2025,
-   "price": 400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=disobedient-mouths",
-   "artistUrl": "https://iris.ooo/artists/siri-burt"
-  },
-  {
-   "id": "seeing-your-breath-fill-a-room",
-   "slug": "seeing-your-breath-fill-a-room",
-   "title": "Seeing your breath fill a room",
-   "artistId": "siri-burt",
-   "artistName": "Siri Burt",
-   "medium": "Ceramic, Inkjet",
-   "createdAt": "2026-11-03T02:19:20.302044+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/fef17a1d-82a2-49a9-09f7-5421bd241900/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=seeing-your-breath-fill-a-room",
-   "artistUrl": "https://iris.ooo/artists/siri-burt"
-  },
-  {
-   "id": "behind-you",
-   "slug": "behind-you",
-   "title": "Behind You",
-   "artistId": "jennaferayo",
-   "artistName": "Jenna Ferayo",
-   "medium": "acrylic, matte medium, sun dyed laser print transfer on canvas, found frame",
-   "createdAt": "2026-11-02T22:57:38.421714+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c88fed38-f0b6-4785-98fa-6a4856b79600/public",
-   "year": 2026,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=behind-you",
-   "artistUrl": "https://iris.ooo/artists/jennaferayo"
   }
  ]
 }
