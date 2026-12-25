@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/tanner-macarthur",
+ "pieces": [
+  {
+   "id": "dinner-for-three",
+   "slug": "dinner-for-three",
+   "title": "Dinner for Three",
+   "artistId": "tanner-macarthur",
+   "artistName": "Tanner MacArthur",
+   "medium": "Acrylic, canvas, MDF, spray paint, plastic traffic barricade",
+   "createdAt": "2026-12-11T01:37:46.811222+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9065fef0-cbbd-4786-c153-0580d4ec3a00/public",
+   "year": 2025,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=dinner-for-three",
+   "artistUrl": "https://iris.ooo/artists/tanner-macarthur"
+  },
+  {
+   "id": "who-makes-statuettes-appear-at-the-door-of-mystery",
+   "slug": "who-makes-statuettes-appear-at-the-door-of-mystery",
+   "title": "Who Makes Statuettes Appear at the Door of Mystery?",
+   "artistId": "tanner-macarthur",
+   "artistName": "Tanner MacArthur",
+   "medium": "Acrylic, house paint, oil pastel, canvas, polypropylene, MDF, steel, hardware",
+   "createdAt": "2026-12-01T05:16:44.042145+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8824fdc8-5452-428d-ab2c-50ec92da6700/public",
+   "year": 2025,
+   "price": 2500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=who-makes-statuettes-appear-at-the-door-of-mystery",
+   "artistUrl": "https://iris.ooo/artists/tanner-macarthur"
+  }
+ ]
+}
