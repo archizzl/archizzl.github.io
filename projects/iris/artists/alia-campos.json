@@ -1,0 +1,37 @@
+{
+ "source": "https://iris.ooo/artists/alia-campos",
+ "pieces": [
+  {
+   "id": "one-more-miracle",
+   "slug": "one-more-miracle",
+   "title": "One more miracle",
+   "artistId": "alia-campos",
+   "artistName": "Alia Campos",
+   "medium": "charcoal and coffee on paper",
+   "createdAt": "2026-12-24T02:00:29.087593+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/51897acc-8368-4eb2-b8e0-ba1c3b9fc100/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=one-more-miracle",
+   "artistUrl": "https://iris.ooo/artists/alia-campos"
+  },
+  {
+   "id": "i-saw-the-birth-of-new-stars",
+   "slug": "i-saw-the-birth-of-new-stars",
+   "title": "I saw the birth of new stars",
+   "artistId": "alia-campos",
+   "artistName": "Alia Campos",
+   "medium": "graphite on paper in artist's frame",
+   "createdAt": "2026-12-23T20:47:05.909679+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9a4e1721-b734-4630-a14e-1096d40cb800/public",
+   "year": 2026,
+   "price": 950,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=i-saw-the-birth-of-new-stars",
+   "artistUrl": "https://iris.ooo/artists/alia-campos"
+  }
+ ]
+}

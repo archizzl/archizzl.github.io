@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "one-more-miracle",
+   "slug": "one-more-miracle",
+   "title": "One more miracle",
+   "artistId": "alia-campos",
+   "artistName": "Alia Campos",
+   "medium": "charcoal and coffee on paper",
+   "createdAt": "2026-12-24T02:00:29.087593+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/51897acc-8368-4eb2-b8e0-ba1c3b9fc100/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=one-more-miracle",
+   "artistUrl": "https://iris.ooo/artists/alia-campos"
+  },
+  {
    "id": "the-work-of-art",
    "slug": "the-work-of-art",
    "title": "the work of art",
@@ -16,6 +32,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-work-of-art",
    "artistUrl": "https://iris.ooo/artists/nura-saen"
+  },
+  {
+   "id": "seance",
+   "slug": "seance",
+   "title": "Seance",
+   "artistId": "beau-carnes",
+   "artistName": "Beau Carnes",
+   "medium": "Oil on Linen",
+   "createdAt": "2026-12-20T19:25:42.754688+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/28ca7766-ec28-485d-f8ec-1b6e4956ab00/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=seance",
+   "artistUrl": "https://iris.ooo/artists/beau-carnes"
   },
   {
    "id": "cascade",
@@ -463,6 +495,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=devil-tha-wheel",
+   "artistUrl": "https://iris.ooo/artists/thomas-lewis"
+  },
+  {
+   "id": "plastic-jesus",
+   "slug": "plastic-jesus",
+   "title": "plastic jesus",
+   "artistId": "thomas-lewis",
+   "artistName": "Thomas Lewis",
+   "medium": "ceramic",
+   "createdAt": "2026-12-09T21:51:37.988162+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ef8db861-05aa-402d-6e09-6eea19a64000/public",
+   "year": 2024,
+   "price": 400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=plastic-jesus",
    "artistUrl": "https://iris.ooo/artists/thomas-lewis"
   },
   {
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=shopping-flag-ii",
    "artistUrl": "https://iris.ooo/artists/kate-donoghue"
-  },
-  {
-   "id": "shopping-flag-i",
-   "slug": "shopping-flag-i",
-   "title": "Shopping Flag I",
-   "artistId": "kate-donoghue",
-   "artistName": "Kate Donoghue",
-   "medium": "acrylic on canvas",
-   "createdAt": "2026-11-05T15:37:02.444186+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1100160d-33eb-4803-4fd2-191b32557600/public",
-   "year": 2025,
-   "price": 450,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=shopping-flag-i",
-   "artistUrl": "https://iris.ooo/artists/kate-donoghue"
-  },
-  {
-   "id": "the-drinking-well",
-   "slug": "the-drinking-well",
-   "title": "The Drinking Well",
-   "artistId": "emptysource",
-   "artistName": "nick blake",
-   "medium": "oil on panel",
-   "createdAt": "2026-11-05T06:51:57.904278+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2f665b7e-6c06-4af8-e434-400631a20800/public",
-   "year": 2026,
-   "price": 1400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=the-drinking-well",
-   "artistUrl": "https://iris.ooo/artists/emptysource"
-  },
-  {
-   "id": "soil-from-the-winter-ad-1221",
-   "slug": "soil-from-the-winter-ad-1221",
-   "title": "Soil from the Winter; AD 1221",
-   "artistId": "emptysource",
-   "artistName": "nick blake",
-   "medium": "oil on panel",
-   "createdAt": "2026-11-05T06:04:46.157797+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8141417a-6d79-415d-1931-1d40c2b73d00/public",
-   "year": 2026,
-   "price": 1400,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=soil-from-the-winter-ad-1221",
-   "artistUrl": "https://iris.ooo/artists/emptysource"
   }
  ]
 }
