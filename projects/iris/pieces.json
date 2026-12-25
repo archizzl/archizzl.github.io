@@ -1634,6 +1634,22 @@
    "artistUrl": "https://iris.ooo/artists/nico-lown-heitz"
   },
   {
+   "id": "pandas",
+   "slug": "pandas",
+   "title": "pandas",
+   "artistId": "drew-villanueva",
+   "artistName": "Drew Villanueva",
+   "medium": "acrylic on canvas",
+   "createdAt": "2026-11-13T16:06:14.140621+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/30c0ab83-8848-4974-22a9-77f6fdb8bf00/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=pandas",
+   "artistUrl": "https://iris.ooo/artists/drew-villanueva"
+  },
+  {
    "id": "raccoons",
    "slug": "raccoons",
    "title": "raccoons",
@@ -1904,22 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=bird-envy",
    "artistUrl": "https://iris.ooo/artists/olivia-nevins-carbins"
-  },
-  {
-   "id": "to-capture-that-slippery-young-thing",
-   "slug": "to-capture-that-slippery-young-thing",
-   "title": "To Capture That Slippery Young Thing",
-   "artistId": "alice-jean-clarice-barreras",
-   "artistName": "Alice Jean Clarice Barreras",
-   "medium": "pen and paper on slate",
-   "createdAt": "2026-11-05T22:00:43.834990+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5a02fa2c-70af-4260-5ef9-ca1cc5084300/public",
-   "year": 2026,
-   "price": 275,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=to-capture-that-slippery-young-thing",
-   "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
   }
  ]
 }
