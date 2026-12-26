@@ -450,6 +450,22 @@
    "artistUrl": "https://iris.ooo/artists/alice-jean-clarice-barreras"
   },
   {
+   "id": "dinner-for-three",
+   "slug": "dinner-for-three",
+   "title": "Dinner for Three",
+   "artistId": "tanner-macarthur",
+   "artistName": "Tanner MacArthur",
+   "medium": "Acrylic, canvas, MDF, spray paint, plastic traffic barricade",
+   "createdAt": "2026-12-11T01:37:46.811222+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/9065fef0-cbbd-4786-c153-0580d4ec3a00/public",
+   "year": 2025,
+   "price": 1500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=dinner-for-three",
+   "artistUrl": "https://iris.ooo/artists/tanner-macarthur"
+  },
+  {
    "id": "but-caging-communication-is-tradition",
    "slug": "but-caging-communication-is-tradition",
    "title": "But Caging Communication is Tradition",
@@ -1903,22 +1919,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=untitled-90",
-   "artistUrl": "https://iris.ooo/artists/olivia-nevins-carbins"
-  },
-  {
-   "id": "bird-envy",
-   "slug": "bird-envy",
-   "title": "Bird Envy",
-   "artistId": "olivia-nevins-carbins",
-   "artistName": "Olivia Nevins-Carbins",
-   "medium": "oil and acrylic paint on canvas",
-   "createdAt": "2026-11-06T18:23:47.818800+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/7cee18f6-4c48-4f4d-779c-6ce77e480000/public",
-   "year": 2026,
-   "price": 550,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=bird-envy",
    "artistUrl": "https://iris.ooo/artists/olivia-nevins-carbins"
   }
  ]
