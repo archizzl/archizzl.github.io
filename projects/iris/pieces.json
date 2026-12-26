@@ -226,6 +226,22 @@
    "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
   },
   {
+   "id": "i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "slug": "i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "title": "I Measure Time in Bottles of Shampoo This Time I Used None",
+   "artistId": "lola-reed",
+   "artistName": "Lola Reed",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-16T22:03:57.391140+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8bc7a149-22d3-4c68-2e31-57399ad0cf00/public",
+   "year": 2025,
+   "price": 700,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=i-measure-time-in-bottles-of-shampoo-this-time-i-used-none",
+   "artistUrl": "https://iris.ooo/artists/lola-reed"
+  },
+  {
    "id": "new-york-nights",
    "slug": "new-york-nights",
    "title": "new york nights",
@@ -512,6 +528,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-right-road-all-confounded-with-the-wrong",
    "artistUrl": "https://iris.ooo/artists/maxwell-kane"
+  },
+  {
+   "id": "ive-got-a-roman-catholic-right-to-opiates",
+   "slug": "ive-got-a-roman-catholic-right-to-opiates",
+   "title": "i've got a Roman Catholic right to opiates",
+   "artistId": "alex-wettrich",
+   "artistName": "Alex Wettrich",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-10T05:10:41.883008+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4db5e9aa-1516-4ee4-f3d5-7f60d76b0b00/public",
+   "year": 2026,
+   "price": 190,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ive-got-a-roman-catholic-right-to-opiates",
+   "artistUrl": "https://iris.ooo/artists/alex-wettrich"
   },
   {
    "id": "devil-tha-wheel",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=bleeding-ave",
    "artistUrl": "https://iris.ooo/artists/lucien-sann"
-  },
-  {
-   "id": "look-back-side-b",
-   "slug": "look-back-side-b",
-   "title": "Look back (Side B)",
-   "artistId": "kadin-harris",
-   "artistName": "Kadin Harris",
-   "medium": "Acrylic on Canvas",
-   "createdAt": "2026-11-07T00:13:39.031351+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e7f63c92-8486-49d3-836a-dba3bd14d200/public",
-   "year": 2026,
-   "price": 500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=look-back-side-b",
-   "artistUrl": "https://iris.ooo/artists/kadin-harris"
-  },
-  {
-   "id": "untitled-90",
-   "slug": "untitled-90",
-   "title": "Untitled",
-   "artistId": "olivia-nevins-carbins",
-   "artistName": "Olivia Nevins-Carbins",
-   "medium": "oil on canvas",
-   "createdAt": "2026-11-06T18:35:44.606212+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1473d76f-72b2-4026-28d9-f2dc1c652c00/public",
-   "year": 2026,
-   "price": 600,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-90",
-   "artistUrl": "https://iris.ooo/artists/olivia-nevins-carbins"
   }
  ]
 }
