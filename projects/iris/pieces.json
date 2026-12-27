@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "lair-chaud-etourdissant-et-mousseux",
+   "slug": "lair-chaud-etourdissant-et-mousseux",
+   "title": "L'Air Chaud, Étourdissant et Mousseux",
+   "artistId": "margot-leveque-massimiliano-malago",
+   "artistName": "Massimiliano Malagò + Margot Lévêque",
+   "medium": "book",
+   "createdAt": "2026-12-25T14:57:26.198387+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ef9874fa-12ad-4476-1535-db084a975900/public",
+   "year": 2020,
+   "price": 444,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lair-chaud-etourdissant-et-mousseux",
+   "artistUrl": "https://iris.ooo/artists/margot-leveque-massimiliano-malago"
+  },
+  {
    "id": "one-more-miracle",
    "slug": "one-more-miracle",
    "title": "One more miracle",
@@ -143,6 +159,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=diatom-ii",
+   "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
+  },
+  {
+   "id": "diatom-i",
+   "slug": "diatom-i",
+   "title": "Diatom I",
+   "artistId": "jared-goldfischer",
+   "artistName": "Jared Goldfischer",
+   "medium": "ceramic on modified 1:64 monster jam toy",
+   "createdAt": "2026-12-18T00:29:29.962513+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/40ff8220-2d49-4c6e-1f5d-9c6219b20100/public",
+   "year": 2026,
+   "price": 150,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=diatom-i",
    "artistUrl": "https://iris.ooo/artists/jared-goldfischer"
   },
   {
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-05",
    "artistUrl": "https://iris.ooo/artists/maybekai"
-  },
-  {
-   "id": "every-image-i-ever-was-04",
-   "slug": "every-image-i-ever-was-04",
-   "title": "Every Image I Ever Was 04",
-   "artistId": "maybekai",
-   "artistName": "Kai Miller",
-   "medium": "pigment print",
-   "createdAt": "2026-11-10T20:14:32.218116+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/039c61d4-7fe2-4d30-b60f-a259a4361f00/public",
-   "year": 2026,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-04",
-   "artistUrl": "https://iris.ooo/artists/maybekai"
-  },
-  {
-   "id": "if-youre-seeing-this-this-message-is-for-you",
-   "slug": "if-youre-seeing-this-this-message-is-for-you",
-   "title": "if you're seeing this, this message is for you",
-   "artistId": "paola-silva-lizarraga",
-   "artistName": "Paola Silva Lizárraga",
-   "medium": "Electronic interactive sculpture, Raspberry Pi 3B+, acrylic plexiglass frame",
-   "createdAt": "2026-11-10T16:16:28.318728+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/0d8cf026-a488-4e96-f5e7-9a5ddf711e00/public",
-   "year": 2026,
-   "price": 777,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=if-youre-seeing-this-this-message-is-for-you",
-   "artistUrl": "https://iris.ooo/artists/paola-silva-lizarraga"
   }
  ]
 }

@@ -1,0 +1,21 @@
+{
+ "source": "https://iris.ooo/artists/margot-leveque-massimiliano-malago",
+ "pieces": [
+  {
+   "id": "lair-chaud-etourdissant-et-mousseux",
+   "slug": "lair-chaud-etourdissant-et-mousseux",
+   "title": "L'Air Chaud, Étourdissant et Mousseux",
+   "artistId": "margot-leveque-massimiliano-malago",
+   "artistName": "Massimiliano Malagò + Margot Lévêque",
+   "medium": "book",
+   "createdAt": "2026-12-25T14:57:26.198387+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ef9874fa-12ad-4476-1535-db084a975900/public",
+   "year": 2020,
+   "price": 444,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lair-chaud-etourdissant-et-mousseux",
+   "artistUrl": "https://iris.ooo/artists/margot-leveque-massimiliano-malago"
+  }
+ ]
+}
