@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "lifes-a-gag",
+   "slug": "lifes-a-gag",
+   "title": "Lifes a gag",
+   "artistId": "onlygirlonearth",
+   "artistName": "Jane Vigorito",
+   "medium": "pen on paper",
+   "createdAt": "2026-12-26T02:02:54.364777+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/aa3aa7bd-d293-4333-a8cf-3c17d3062000/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lifes-a-gag",
+   "artistUrl": "https://iris.ooo/artists/onlygirlonearth"
+  },
+  {
    "id": "lair-chaud-etourdissant-et-mousseux",
    "slug": "lair-chaud-etourdissant-et-mousseux",
    "title": "L'Air Chaud, Étourdissant et Mousseux",
@@ -146,6 +162,22 @@
    "artistUrl": "https://iris.ooo/artists/juan-huerta-coello"
   },
   {
+   "id": "cold-hand",
+   "slug": "cold-hand",
+   "title": "Cold Hand",
+   "artistId": "juan-huerta-coello",
+   "artistName": "Juan Huerta Coello",
+   "medium": "Oil on canvas",
+   "createdAt": "2026-12-18T04:48:14.600599+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/10d63d49-3174-45a5-bcf6-ec0390022b00/public",
+   "year": 2024,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=cold-hand",
+   "artistUrl": "https://iris.ooo/artists/juan-huerta-coello"
+  },
+  {
    "id": "diatom-ii",
    "slug": "diatom-ii",
    "title": "Diatom II",
@@ -271,6 +303,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=cornucopia",
+   "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
+  },
+  {
+   "id": "ode-to-sound",
+   "slug": "ode-to-sound",
+   "title": "Ode to Sound",
+   "artistId": "samantha-karlishev",
+   "artistName": "Samantha Karlishev",
+   "medium": "glazed ceramic stoneware",
+   "createdAt": "2026-12-16T23:18:22.419905+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/fc336620-9475-44b6-be4c-3b5a0d3cfe00/public",
+   "year": 2025,
+   "price": 1530,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=ode-to-sound",
    "artistUrl": "https://iris.ooo/artists/samantha-karlishev"
   },
   {
@@ -1451,7 +1499,7 @@
    "createdAt": "2026-11-17T21:36:49.359988+00:00",
    "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ad603ee5-df0c-4d14-f18c-5fd304845100/public",
    "year": 2026,
-   "price": 250,
+   "price": 150,
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=the-one-who-knows",
@@ -1872,54 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=butterfly-temple",
    "artistUrl": "https://iris.ooo/artists/ella-shubert"
-  },
-  {
-   "id": "peggy",
-   "slug": "peggy",
-   "title": "Peggy",
-   "artistId": "ella-shubert",
-   "artistName": "Ella Frances Shubert",
-   "medium": "bra straps",
-   "createdAt": "2026-11-12T22:24:14.923495+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/6fe41810-68c9-4c7c-8a0c-66e8862ea000/public",
-   "year": 2026,
-   "price": 480,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=peggy",
-   "artistUrl": "https://iris.ooo/artists/ella-shubert"
-  },
-  {
-   "id": "smile",
-   "slug": "smile",
-   "title": "Smile",
-   "artistId": "lula-georgiadis",
-   "artistName": "Lula Georgiadis",
-   "medium": "Oil on wood",
-   "createdAt": "2026-11-12T15:25:09.078383+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/624cdc40-f423-4251-edc4-2748cdfc5200/public",
-   "year": 2026,
-   "price": 200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=smile",
-   "artistUrl": "https://iris.ooo/artists/lula-georgiadis"
-  },
-  {
-   "id": "untitled-93",
-   "slug": "untitled-93",
-   "title": "untitled",
-   "artistId": "danielleco",
-   "artistName": "danielle cohen",
-   "medium": "oil based ink on mulberry paper and metal",
-   "createdAt": "2026-11-11T20:57:33.664714+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ff388c13-0bd1-4ccb-a59c-324f41b0bf00/public",
-   "year": 2026,
-   "price": 120,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-93",
-   "artistUrl": "https://iris.ooo/artists/danielleco"
   }
  ]
 }

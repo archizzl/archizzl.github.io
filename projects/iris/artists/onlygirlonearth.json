@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/onlygirlonearth",
+ "pieces": [
+  {
+   "id": "sissy",
+   "slug": "sissy",
+   "title": "Sissy",
+   "artistId": "onlygirlonearth",
+   "artistName": "Jane Vigorito",
+   "medium": "pen on paper",
+   "createdAt": "2026-12-26T02:14:49.589358+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1b452a4d-6620-4749-97e4-61dd25b1b200/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sissy",
+   "artistUrl": "https://iris.ooo/artists/onlygirlonearth"
+  },
+  {
+   "id": "blessed",
+   "slug": "blessed",
+   "title": "Blessed",
+   "artistId": "onlygirlonearth",
+   "artistName": "Jane Vigorito",
+   "medium": "pen on paper",
+   "createdAt": "2026-12-26T02:11:30.587923+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4af63a12-7fcf-483d-3925-90eaaa1b2d00/public",
+   "year": 2024,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=blessed",
+   "artistUrl": "https://iris.ooo/artists/onlygirlonearth"
+  },
+  {
+   "id": "lifes-a-gag",
+   "slug": "lifes-a-gag",
+   "title": "Lifes a gag",
+   "artistId": "onlygirlonearth",
+   "artistName": "Jane Vigorito",
+   "medium": "pen on paper",
+   "createdAt": "2026-12-26T02:02:54.364777+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/aa3aa7bd-d293-4333-a8cf-3c17d3062000/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lifes-a-gag",
+   "artistUrl": "https://iris.ooo/artists/onlygirlonearth"
+  }
+ ]
+}
