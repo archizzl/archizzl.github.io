@@ -290,6 +290,22 @@
    "artistUrl": "https://iris.ooo/artists/lola-reed"
   },
   {
+   "id": "tea-set-1",
+   "slug": "tea-set-1",
+   "title": "tea set #1",
+   "artistId": "eli-weinstein",
+   "artistName": "Eli Weinstein",
+   "medium": "papier-mâché + acrylic paint",
+   "createdAt": "2026-12-16T18:50:36.467455+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/04965e5f-5b9a-43e6-614d-5a1635a2f400/public",
+   "year": 2026,
+   "price": 350,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=tea-set-1",
+   "artistUrl": "https://iris.ooo/artists/eli-weinstein"
+  },
+  {
    "id": "new-york-nights",
    "slug": "new-york-nights",
    "title": "new york nights",
@@ -1154,6 +1170,22 @@
    "artistUrl": "https://iris.ooo/artists/sophia-menoche"
   },
   {
+   "id": "watertight-chamber-or-sonoran-sunset",
+   "slug": "watertight-chamber-or-sonoran-sunset",
+   "title": "Watertight Chamber or Sonoran Sunset",
+   "artistId": "sophia-menoche",
+   "artistName": "Sophia L Menoche",
+   "medium": "acrylic paint and paper on wood",
+   "createdAt": "2026-11-27T18:16:28.999506+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/273283e8-a2ec-45e3-c590-f70acc7bdb00/public",
+   "year": 2026,
+   "price": 415,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=watertight-chamber-or-sonoran-sunset",
+   "artistUrl": "https://iris.ooo/artists/sophia-menoche"
+  },
+  {
    "id": "the-highest-male-standard",
    "slug": "the-highest-male-standard",
    "title": "The Highest Male Standard",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=untitled-93",
    "artistUrl": "https://iris.ooo/artists/danielleco"
-  },
-  {
-   "id": "every-image-i-ever-was-07",
-   "slug": "every-image-i-ever-was-07",
-   "title": "Every Image I Ever Was 07",
-   "artistId": "maybekai",
-   "artistName": "Kai Miller",
-   "medium": "pigment print",
-   "createdAt": "2026-11-10T20:17:47.371378+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/2a9281bb-522a-4949-14f0-0f37157ddf00/public",
-   "year": 2026,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-07",
-   "artistUrl": "https://iris.ooo/artists/maybekai"
-  },
-  {
-   "id": "every-image-i-ever-was-06",
-   "slug": "every-image-i-ever-was-06",
-   "title": "Every Image I Ever Was 06",
-   "artistId": "maybekai",
-   "artistName": "Kai Miller",
-   "medium": "pigment print",
-   "createdAt": "2026-11-10T20:16:32.088802+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/53d3ebb0-ac98-4522-9032-820c51471a00/public",
-   "year": 2026,
-   "price": 300,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=every-image-i-ever-was-06",
-   "artistUrl": "https://iris.ooo/artists/maybekai"
   }
  ]
 }
