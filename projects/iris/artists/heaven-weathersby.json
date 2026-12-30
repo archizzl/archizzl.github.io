@@ -1,0 +1,53 @@
+{
+ "source": "https://iris.ooo/artists/heaven-weathersby",
+ "pieces": [
+  {
+   "id": "jesus-is-savior",
+   "slug": "jesus-is-savior",
+   "title": "Jesus-Is-Savior",
+   "artistId": "heaven-weathersby",
+   "artistName": "Heaven Weathersby",
+   "medium": "Oil paint on canvas",
+   "createdAt": "2026-12-28T18:15:15.934511+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/296df569-137f-4788-0f91-d235a2856700/public",
+   "year": 2026,
+   "price": 2000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=jesus-is-savior",
+   "artistUrl": "https://iris.ooo/artists/heaven-weathersby"
+  },
+  {
+   "id": "eternally-obvious",
+   "slug": "eternally-obvious",
+   "title": "Eternally Obvious",
+   "artistId": "heaven-weathersby",
+   "artistName": "Heaven Weathersby",
+   "medium": "oil on cardboard, rope",
+   "createdAt": "2026-12-28T18:07:43.075938+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/4a623453-1140-47ee-2e39-0dc74a6b3800/public",
+   "year": 2025,
+   "price": 500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=eternally-obvious",
+   "artistUrl": "https://iris.ooo/artists/heaven-weathersby"
+  },
+  {
+   "id": "good-girl-gone-bad-1",
+   "slug": "good-girl-gone-bad-1",
+   "title": "Good Girl Gone Bad",
+   "artistId": "heaven-weathersby",
+   "artistName": "Heaven Weathersby",
+   "medium": "Oil paint on cardboard armature",
+   "createdAt": "2026-12-20T20:35:45.806076+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/03d6ddbb-bdb9-4778-0a1b-8f679981a300/public",
+   "year": 2025,
+   "price": 250,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=good-girl-gone-bad-1",
+   "artistUrl": "https://iris.ooo/artists/heaven-weathersby"
+  }
+ ]
+}

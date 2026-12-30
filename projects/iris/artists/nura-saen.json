@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/artists/nura-saen",
  "pieces": [
   {
+   "id": "the-work-of-art-1",
+   "slug": "the-work-of-art-1",
+   "title": "The Work of Art",
+   "artistId": "nura-saen",
+   "artistName": "Nura Saen",
+   "medium": "",
+   "createdAt": "2026-12-30T02:41:49.747858+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e2d48455-a146-40ef-5a0a-a829f217c500/public",
+   "year": 2026,
+   "price": 10,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=the-work-of-art-1",
+   "artistUrl": "https://iris.ooo/artists/nura-saen"
+  },
+  {
    "id": "the-work-of-art",
    "slug": "the-work-of-art",
    "title": "the work of art",
