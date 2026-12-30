@@ -1442,6 +1442,22 @@
    "artistUrl": "https://iris.ooo/artists/kati-kirsch"
   },
   {
+   "id": "feather",
+   "slug": "feather",
+   "title": "Feather",
+   "artistId": "emptysource",
+   "artistName": "nick blake",
+   "medium": "Oil on panel",
+   "createdAt": "2026-11-20T07:23:30.227261+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/32dbd07c-ef6a-4237-dbd5-a2d2bf313000/public",
+   "year": 2026,
+   "price": 1400,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=feather",
+   "artistUrl": "https://iris.ooo/artists/emptysource"
+  },
+  {
    "id": "the-tutorial",
    "slug": "the-tutorial",
    "title": "the tutorial",
@@ -1904,22 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=raccoons",
    "artistUrl": "https://iris.ooo/artists/drew-villanueva"
-  },
-  {
-   "id": "climbing-time",
-   "slug": "climbing-time",
-   "title": "Climbing Time",
-   "artistId": "patrickdimond",
-   "artistName": "Patrick Dimond",
-   "medium": "collage on canvas",
-   "createdAt": "2026-11-13T15:25:36.405056+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/bdd322b1-3541-4b39-c9f1-ca7a46093b00/public",
-   "year": 2025,
-   "price": 750,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=climbing-time",
-   "artistUrl": "https://iris.ooo/artists/patrickdimond"
   }
  ]
 }

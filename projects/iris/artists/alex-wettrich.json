@@ -2,6 +2,38 @@
  "source": "https://iris.ooo/artists/alex-wettrich",
  "pieces": [
   {
+   "id": "4-high-manufactured-from-plaster-of-paris-wire-springs-cotton-and-lithographed-paper",
+   "slug": "4-high-manufactured-from-plaster-of-paris-wire-springs-cotton-and-lithographed-paper",
+   "title": "4” high, manufactured from plaster of Paris, wire springs, cotton, and lithographed paper",
+   "artistId": "alex-wettrich",
+   "artistName": "Alex Wettrich",
+   "medium": "Oil on wood",
+   "createdAt": "2026-12-29T22:20:32.913637+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/44874e94-6088-4faf-52b5-b52469b4bd00/public",
+   "year": 2026,
+   "price": 75,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=4-high-manufactured-from-plaster-of-paris-wire-springs-cotton-and-lithographed-paper",
+   "artistUrl": "https://iris.ooo/artists/alex-wettrich"
+  },
+  {
+   "id": "hunter-s-thompson-at-the-chateau-marmont",
+   "slug": "hunter-s-thompson-at-the-chateau-marmont",
+   "title": "hunter s. thompson at the chateau marmont",
+   "artistId": "alex-wettrich",
+   "artistName": "Alex Wettrich",
+   "medium": "Oil on wood",
+   "createdAt": "2026-12-29T22:17:15.467509+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/89e1e572-d4bc-4b26-cc82-100fc4952100/public",
+   "year": 2026,
+   "price": 75,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=hunter-s-thompson-at-the-chateau-marmont",
+   "artistUrl": "https://iris.ooo/artists/alex-wettrich"
+  },
+  {
    "id": "ive-got-a-roman-catholic-right-to-opiates",
    "slug": "ive-got-a-roman-catholic-right-to-opiates",
    "title": "i've got a Roman Catholic right to opiates",
