@@ -850,6 +850,22 @@
    "artistUrl": "https://iris.ooo/artists/mike-chattem"
   },
   {
+   "id": "misty-goblin",
+   "slug": "misty-goblin",
+   "title": "Misty goblin",
+   "artistId": "mike-chattem",
+   "artistName": "Mike Chattem",
+   "medium": "acrylic on canvas",
+   "createdAt": "2026-12-09T00:32:12.961601+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/87a4fee7-9cd7-4faa-73a7-4fc77cf84f00/public",
+   "year": 2026,
+   "price": 600,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=misty-goblin",
+   "artistUrl": "https://iris.ooo/artists/mike-chattem"
+  },
+  {
    "id": "fuck-up-your-face",
    "slug": "fuck-up-your-face",
    "title": "Fuck Up Your Face",
@@ -943,6 +959,22 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=eilish-and-zane",
+   "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
+  },
+  {
+   "id": "lamp-queen",
+   "slug": "lamp-queen",
+   "title": "lamp queen",
+   "artistId": "helen-lee-robinson",
+   "artistName": "Helen Lee Robinson",
+   "medium": "oil on birch panel",
+   "createdAt": "2026-12-07T21:03:39.001248+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/e58abeed-23d7-460e-23d5-2d8dbcd0ac00/public",
+   "year": 2026,
+   "price": 345,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=lamp-queen",
    "artistUrl": "https://iris.ooo/artists/helen-lee-robinson"
   },
   {
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=pinstripe-duel",
    "artistUrl": "https://iris.ooo/artists/louise-giddings"
-  },
-  {
-   "id": "taxidermists-2",
-   "slug": "taxidermists-2",
-   "title": "Taxidermists",
-   "artistId": "louise-giddings",
-   "artistName": "Louise Giddings",
-   "medium": "oil on canvas",
-   "createdAt": "2026-11-14T20:36:12.401341+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/129ae610-b4bb-4e40-b85a-5d9aa9de6b00/public",
-   "year": 2026,
-   "price": 4500,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=taxidermists-2",
-   "artistUrl": "https://iris.ooo/artists/louise-giddings"
-  },
-  {
-   "id": "a-court-of-my-fellows",
-   "slug": "a-court-of-my-fellows",
-   "title": "A Court Of My Fellows",
-   "artistId": "nico-lown-heitz",
-   "artistName": "Nico Lown heitz",
-   "medium": "acrylic and house paint on canvas",
-   "createdAt": "2026-11-14T20:15:24.224293+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/dbf35a7e-9bce-4f51-a4d7-d59379ddda00/public",
-   "year": 2026,
-   "price": 1200,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=a-court-of-my-fellows",
-   "artistUrl": "https://iris.ooo/artists/nico-lown-heitz"
   }
  ]
 }
