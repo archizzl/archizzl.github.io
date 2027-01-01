@@ -18,6 +18,22 @@
    "artistUrl": "https://iris.ooo/artists/heaven-weathersby"
   },
   {
+   "id": "sissy",
+   "slug": "sissy",
+   "title": "Sissy",
+   "artistId": "onlygirlonearth",
+   "artistName": "Jane Vigorito",
+   "medium": "pen on paper",
+   "createdAt": "2026-12-26T02:14:49.589358+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/1b452a4d-6620-4749-97e4-61dd25b1b200/public",
+   "year": 2026,
+   "price": 100,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=sissy",
+   "artistUrl": "https://iris.ooo/artists/onlygirlonearth"
+  },
+  {
    "id": "lifes-a-gag",
    "slug": "lifes-a-gag",
    "title": "Lifes a gag",
@@ -448,6 +464,22 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=yellow-screen",
    "artistUrl": "https://iris.ooo/artists/jackson-lang-fischbach"
+  },
+  {
+   "id": "into-the-fray",
+   "slug": "into-the-fray",
+   "title": "Into the Fray",
+   "artistId": "hailey-scheff",
+   "artistName": "Hailey Scheff",
+   "medium": "Oil & found rusted objects imprinted on muslin",
+   "createdAt": "2026-12-15T03:17:17.639772+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/50202e69-ad41-4f0e-09b5-11455423a700/public",
+   "year": 2026,
+   "price": 2500,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=into-the-fray",
+   "artistUrl": "https://iris.ooo/artists/hailey-scheff"
   },
   {
    "id": "contradicted",
@@ -1887,38 +1919,6 @@
    "offersOnly": false,
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=landing-on-dry-fly-wings",
-   "artistUrl": "https://iris.ooo/artists/louise-giddings"
-  },
-  {
-   "id": "looker-backer",
-   "slug": "looker-backer",
-   "title": "Looker-backer",
-   "artistId": "louise-giddings",
-   "artistName": "Louise Giddings",
-   "medium": "oil on linen",
-   "createdAt": "2026-11-14T20:44:04.999859+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/5d6bae37-8e96-409e-6455-8232c9c78200/public",
-   "year": 2026,
-   "price": 1000,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=looker-backer",
-   "artistUrl": "https://iris.ooo/artists/louise-giddings"
-  },
-  {
-   "id": "pinstripe-duel",
-   "slug": "pinstripe-duel",
-   "title": "Pinstripe duel",
-   "artistId": "louise-giddings",
-   "artistName": "Louise Giddings",
-   "medium": "oil on canvas",
-   "createdAt": "2026-11-14T20:38:43.327149+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/96712e44-4b25-48d4-2265-f6882578cd00/public",
-   "year": 2026,
-   "price": 1600,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=pinstripe-duel",
    "artistUrl": "https://iris.ooo/artists/louise-giddings"
   }
  ]
