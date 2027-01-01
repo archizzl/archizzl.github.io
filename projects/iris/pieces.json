@@ -2,6 +2,22 @@
  "source": "https://iris.ooo/",
  "pieces": [
   {
+   "id": "poorly-designed-shoe-no4",
+   "slug": "poorly-designed-shoe-no4",
+   "title": "Poorly Designed Shoe No.4",
+   "artistId": "alex-emmons",
+   "artistName": "Alexander Marlowe Emmons",
+   "medium": "Granite, Faux Leather, Leather, Glitter Mesh",
+   "createdAt": "2026-12-29T23:37:07.647220+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/ae7083f3-1e4e-479c-0d7f-d8ac546b7600/public",
+   "year": 2026,
+   "price": 985,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=poorly-designed-shoe-no4",
+   "artistUrl": "https://iris.ooo/artists/alex-emmons"
+  },
+  {
    "id": "jesus-is-savior",
    "slug": "jesus-is-savior",
    "title": "Jesus-Is-Savior",
@@ -978,6 +994,22 @@
    "artistUrl": "https://iris.ooo/artists/brett-stano"
   },
   {
+   "id": "vaporize",
+   "slug": "vaporize",
+   "title": "Vaporize",
+   "artistId": "david-alan-rogers",
+   "artistName": "David Alan Rogers",
+   "medium": "Polyurethane resin, silver leaf, corrotech, image transfer, and shellac on foam.",
+   "createdAt": "2026-12-08T00:33:38.861776+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/7c2403dc-a7fc-49de-d2ee-4546eaff4f00/public",
+   "year": 2025,
+   "price": 1000,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=vaporize",
+   "artistUrl": "https://iris.ooo/artists/david-alan-rogers"
+  },
+  {
    "id": "eilish-and-zane",
    "slug": "eilish-and-zane",
    "title": "eilish and zane",
@@ -1888,38 +1920,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=oxen",
    "artistUrl": "https://iris.ooo/artists/josh-alford"
-  },
-  {
-   "id": "blue-teeth",
-   "slug": "blue-teeth",
-   "title": "Blue Teeth",
-   "artistId": "dante-slomp",
-   "artistName": "Dante Slomp",
-   "medium": "Oil on canvas",
-   "createdAt": "2026-11-15T15:10:58.397050+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/c527bbdf-4ab8-4090-4346-601787798a00/public",
-   "year": 2025,
-   "price": 880,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=blue-teeth",
-   "artistUrl": "https://iris.ooo/artists/dante-slomp"
-  },
-  {
-   "id": "landing-on-dry-fly-wings",
-   "slug": "landing-on-dry-fly-wings",
-   "title": "landing on dry fly wings",
-   "artistId": "louise-giddings",
-   "artistName": "Louise Giddings",
-   "medium": "oil on wood panel",
-   "createdAt": "2026-11-14T20:49:18.471977+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3240ad7f-49f3-40ce-cb4e-cc527122fe00/public",
-   "year": 2025,
-   "price": 700,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=landing-on-dry-fly-wings",
-   "artistUrl": "https://iris.ooo/artists/louise-giddings"
   }
  ]
 }
