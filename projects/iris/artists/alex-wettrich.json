@@ -13,7 +13,7 @@
    "year": 2026,
    "price": 75,
    "offersOnly": false,
-   "isSold": false,
+   "isSold": true,
    "url": "https://iris.ooo/artwork?id=4-high-manufactured-from-plaster-of-paris-wire-springs-cotton-and-lithographed-paper",
    "artistUrl": "https://iris.ooo/artists/alex-wettrich"
   },
