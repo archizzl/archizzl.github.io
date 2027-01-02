@@ -34,6 +34,22 @@
    "artistUrl": "https://iris.ooo/artists/heaven-weathersby"
   },
   {
+   "id": "untitled-102",
+   "slug": "untitled-102",
+   "title": "untitled",
+   "artistId": "olivia-porter",
+   "artistName": "Olivia Porter",
+   "medium": "color pencil, oil pastel on paper",
+   "createdAt": "2026-12-28T17:42:58.033872+00:00",
+   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/8584b8ad-0218-4ee2-9977-a5d2b5e36b00/public",
+   "year": 2026,
+   "price": 395,
+   "offersOnly": false,
+   "isSold": false,
+   "url": "https://iris.ooo/artwork?id=untitled-102",
+   "artistUrl": "https://iris.ooo/artists/olivia-porter"
+  },
+  {
    "id": "sissy",
    "slug": "sissy",
    "title": "Sissy",
@@ -1776,22 +1792,6 @@
    "isSold": false,
    "url": "https://iris.ooo/artwork?id=ill-stay-awake-until-the-light-comes-back-because-it-always-will",
    "artistUrl": "https://iris.ooo/artists/yael-lee-israeli"
-  },
-  {
-   "id": "untitled-102",
-   "slug": "untitled-102",
-   "title": "Untitled",
-   "artistId": "ruby-phillips",
-   "artistName": "Ruby Phillips",
-   "medium": "oil and charcoal on back of mirror",
-   "createdAt": "2026-11-16T22:49:26.327466+00:00",
-   "imageUrl": "https://imagedelivery.net/-6Yk5DaucfcPwhTnPVaQWg/3fc92288-9293-40b6-5256-8adb87b83200/public",
-   "year": 2026,
-   "price": 1380,
-   "offersOnly": false,
-   "isSold": false,
-   "url": "https://iris.ooo/artwork?id=untitled-102",
-   "artistUrl": "https://iris.ooo/artists/ruby-phillips"
   },
   {
    "id": "riddles",
